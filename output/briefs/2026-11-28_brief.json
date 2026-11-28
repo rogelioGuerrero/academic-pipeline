@@ -1,0 +1,79 @@
+{
+  "suggestions": [
+    {
+      "titulo": "El regreso de Jensen Huang a Nvidia y su posible impulso a la IED en América Latina",
+      "noticia_inspiradora": "Jensen Huang is back at Nvidia, but the US still needs a plan B",
+      "afirmacion_noticia": "El regreso del CEO de Nvidia sugiere un reforzamiento de la inversión en tecnología de EE.UU., lo que podría traducirse en mayores flujos de inversión extranjera directa (IED) hacia América Latina.",
+      "verificable_con_datos": "Se puede comprobar si los países latinoamericanos con mayor participación de la manufactura en el PIB (Manufacturing, value added % of GDP) y mayor penetración tecnológica (Internet users, Mobile cellular subscriptions) experimentan mayores tasas de IED neta (% del PIB). No se puede verificar directamente la intención de Nvidia ni la política de EE.UU. a partir de los indicadores disponibles.",
+      "indicadores_respaldan": [
+        "Manufacturing, value added (% of GDP)",
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)",
+        "Foreign direct investment, net inflows (% of GDP)"
+      ],
+      "correlaciones_relevantes": [
+        "Internet users ↔ Foreign direct investment, net inflows",
+        "Manufacturing value added ↔ Foreign direct investment, net inflows"
+      ],
+      "justificacion": "El vínculo entre tecnología y IED está bien documentado; los indicadores de digitalización y de participación manufacturera permiten medir el atractivo de los países para la inversión tecnológica, que es el canal que la noticia sugiere.",
+      "pregunta": "¿Los países latinoamericanos con mayor penetración de internet y suscripciones móviles presentan mayores influjos de IED neta, controlando por la participación de la manufactura en el PIB?",
+      "hipotesis": "Los países latinoamericanos con mayor % de usuarios de internet y suscripciones móviles tienen niveles más altos de IED neta (% del PIB), especialmente cuando la manufactura representa una mayor proporción del PIB.",
+      "keywords_en": "foreign direct investment technology adoption manufacturing value added Latin America"
+    },
+    {
+      "titulo": "Reconfiguración de la cadena de suministro de confección: de Bangladesh a la India y sus efectos en el comercio latinoamericano",
+      "noticia_inspiradora": "Global brands shift hundreds of millions in orders from Bangladesh to India amid unrest",
+      "afirmacion_noticia": "El traslado masivo de pedidos de confección a la India podría alterar los flujos comerciales globales, impactando la participación del comercio en el PIB de América Latina.",
+      "verificable_con_datos": "Se puede analizar si los países latinoamericanos con mayor Trade (% of GDP) han variado su participación comercial en los últimos años, aunque no hay datos específicos de la industria textil. No se puede medir directamente la transferencia de pedidos de Bangladesh a la India.",
+      "indicadores_respaldan": [
+        "Trade (% of GDP)",
+        "Manufacturing, value added (% of GDP)"
+      ],
+      "correlaciones_relevantes": [
+        "Manufacturing value added ↔ Trade (% of GDP)"
+      ],
+      "justificacion": "El comercio y la manufactura son indicadores macro que capturan cambios en la estructura comercial; aunque la noticia es sectorial, su efecto macro se refleja en la proporción de comercio respecto al PIB.",
+      "pregunta": "¿Existe una relación positiva entre la participación de la manufactura en el PIB y la proporción del comercio (% del PIB) en los países latinoamericanos?",
+      "hipotesis": "Los países latinoamericanos con mayor participación de la manufactura en el PIB presentan una mayor proporción de comercio respecto al PIB.",
+      "keywords_en": "trade share manufacturing value added Latin America supply chain shift"
+    },
+    {
+      "titulo": "Impacto de los presupuestos europeos expansivos en el comercio latinoamericano",
+      "noticia_inspiradora": "Germany news: Parliament to vote on €556 billion 2027 budget",
+      "afirmacion_noticia": "El enorme presupuesto alemán para 2027 podría estimular la demanda europea de importaciones, afectando el Trade (% of GDP) de América Latina.",
+      "verificable_con_datos": "Se puede observar la correlación histórica entre los gastos públicos de países europeos (no disponible) y el Trade (% of GDP) latinoamericano, pero no se dispone de indicadores de gasto público europeo en la base. Solo se puede analizar la relación interna entre Trade y otros indicadores en América Latina.",
+      "indicadores_respaldan": [
+        "Trade (% of GDP)",
+        "GDP growth (annual %)"
+      ],
+      "correlaciones_relevantes": [
+        "GDP growth ↔ Trade (% of GDP)"
+      ],
+      "justificacion": "Aunque la noticia es externa, su posible efecto se refleja en el comercio latinoamericano, que está medido por el indicador de Trade (% of GDP).",
+      "pregunta": "¿Los países latinoamericanos con mayor crecimiento del PIB experimentan aumentos en la proporción del comercio (% del PIB)?",
+      "hipotesis": "Un mayor crecimiento del PIB en América Latina está asociado a una mayor participación del comercio en el PIB.",
+      "keywords_en": "GDP growth trade share Latin America economic integration"
+    },
+    {
+      "titulo": "Migración india a Alemania y su reflejo en las tendencias migratorias de América Latina",
+      "noticia_inspiradora": "Indian workers fill Germany's labor gaps but face hurdles and risks",
+      "afirmacion_noticia": "El aumento de trabajadores indios en Alemania evidencia flujos migratorios que podrían tener paralelos en América Latina, afectando el Net migration (total people).",
+      "verificable_con_datos": "Se puede medir el Net migration en América Latina, pero no hay datos sobre la migración india‑alemana en la base, por lo que solo se pueden describir tendencias internas de migración.",
+      "indicadores_respaldan": [
+        "Net migration (total people)",
+        "Urban population (% of total)"
+      ],
+      "correlaciones_relevantes": [
+        "Net migration ↔ Urban population"
+      ],
+      "justificacion": "El indicador de migración total permite explorar cómo los movimientos migratorios influyen en la urbanización, un vínculo plausible aunque la noticia no provee datos directos.",
+      "pregunta": "¿Existe una relación positiva entre el Net migration y la proporción de población urbana en los países latinoamericanos?",
+      "hipotesis": "Los países latinoamericanos con mayores flujos netos de migración presentan una mayor proporción de población urbana.",
+      "keywords_en": "net migration urbanization Latin America demographic change"
+    }
+  ],
+  "topic": "Impacto de la digitalización y la inversión tecnológica en la atracción de inversión extranjera directa en América Latina",
+  "angle": "Analizar cómo la penetración de internet y la adopción de dispositivos móviles, junto con la participación manufacturera, están asociadas a mayores flujos de IED neta en la región, a la luz del regreso de Jensen Huang a Nvidia.",
+  "pregunta": "¿Los países latinoamericanos con mayor penetración de internet, mayor número de suscripciones móviles y una mayor participación de la manufactura en el PIB reciben mayores flujos de inversión extranjera directa neta (% del PIB)?",
+  "hipotesis": "Los países latinoamericanos que presentan mayores niveles de digitalización (Internet users y Mobile cellular subscriptions) y una mayor participación de la manufactura en el PIB experimentan mayores ingresos de IED neta (% del PIB)."
+}

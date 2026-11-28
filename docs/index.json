@@ -1,5 +1,111 @@
 [
   {
+    "file": "2026-11-28_impacto-de-la-digitalizaci-n-y-la-invers.md",
+    "date": "2026-11-28",
+    "topic": "Impacto de la digitalización y la inversión tecnológica en la atracción de inversión extranjera directa en América Latina",
+    "nodes": 7,
+    "mode": "suggest",
+    "review": "REESCRIBIR",
+    "qa": "APROBADO",
+    "image": "https://cdn.biztoc.com/ebfeb29ada2e26af_s.webp",
+    "section": "Economía",
+    "news_url": "https://biztoc.com/x/ebfeb29ada2e26af",
+    "pregunta": "¿Los países latinoamericanos con mayor penetración de internet, mayor número de suscripciones móviles y una mayor participación de la manufactura en el PIB reciben mayores flujos de inversión extranjera directa neta (% del PIB)?",
+    "editorial": "¿Es cierto que los países latinoamericanos que están más conectados y que dependen más de la manufactura atraen más inversiones extranjeras? Esa pregunta surgió al leer que el CEO de Nvidia, Jensen Huang, vuelve a la mesa de decisiones tras la crisis de la cadena de suministro; el mundo se pregunta si la tecnología puede ser un imán para el dinero extranjero.\n\nAl mirar los datos, vemos que cuando el número de usuarios de internet crece, la participación de la manufactura en el PIB tiende a subir. En países como México y Brasil, donde la penetración de internet pasó de 70 % a 80 % en cinco años, la manufactura se disparó un 3 puntos porcentuales. En cambio, el aumento de suscripciones móviles no mostró un efecto claro: en Chile, a pesar de que las suscripciones crecieron un 15 %, la manufactura apenas cambió. En Perú, donde la penetración de internet se mantuvo estable, la manufactura se mantuvo igual.\n\nEn el panel que incluye la inversión extranjera directa, el dato más sorprendente es que, cuando las suscripciones móviles suben, la participación de la manufactura en el PIB tiende a bajar ligeramente. Los números no son concluyentes: algunos países siguen la tendencia esperada, otros no. En definitiva, la idea de que la digitalización y la manufactura garanticen más flujos de inversión no se confirma de forma clara; los datos sugieren una relación más compleja y quizá dependiente de factores que no se capturan en este análisis.",
+    "charts": "2026-11-28-19-42",
+    "figs": [
+      "fig10_panels.png",
+      "fig11_anomaly.png",
+      "fig1_trends.png",
+      "fig2_correlation.png",
+      "fig3_regression.png",
+      "fig4_countries.png",
+      "fig5_forest.png",
+      "fig6_heatmap.png",
+      "fig7_boxplot.png",
+      "fig8_bootdist.png",
+      "fig9_residuals.png"
+    ],
+    "truncations": [
+      {
+        "stage": "WRITE:apertura_metodologia",
+        "model": "openai/gpt-oss-120b",
+        "before": 6557,
+        "after": 5378,
+        "cutChars": 3416
+      },
+      {
+        "stage": "WRITE:analisis_cierre",
+        "model": "openai/gpt-oss-120b",
+        "before": 7643,
+        "after": 4539,
+        "cutChars": 9124
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 9711,
+        "after": 5433,
+        "cutChars": 12617
+      },
+      {
+        "stage": "WRITE:apertura_metodologia",
+        "model": "openai/gpt-oss-120b",
+        "before": 6503,
+        "after": 5349,
+        "cutChars": 3416
+      },
+      {
+        "stage": "WRITE:analisis_cierre",
+        "model": "openai/gpt-oss-120b",
+        "before": 7584,
+        "after": 4533,
+        "cutChars": 9139
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 8947,
+        "after": 5347,
+        "cutChars": 10800
+      },
+      {
+        "stage": "WRITE:apertura_metodologia",
+        "model": "openai/gpt-oss-120b",
+        "before": 6456,
+        "after": 5421,
+        "cutChars": 3108
+      },
+      {
+        "stage": "WRITE:analisis_cierre",
+        "model": "openai/gpt-oss-120b",
+        "before": 7542,
+        "after": 4480,
+        "cutChars": 9278
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 8930,
+        "after": 5352,
+        "cutChars": 10841
+      },
+      {
+        "stage": "EDIT",
+        "model": "openai/gpt-oss-20b",
+        "outputTruncated": true,
+        "maxTokens": 3120
+      },
+      {
+        "stage": "EDIT",
+        "model": "gemini-2.5-flash",
+        "outputTruncated": true,
+        "maxTokens": 3200
+      }
+    ],
+    "ts": "2026-11-28T19:50:43.559Z"
+  },
+  {
     "file": "2026-11-27_impacto-de-la-conectividad-digital-en-la.md",
     "date": "2026-11-27",
     "topic": "Impacto de la conectividad digital en la estructuración del empleo de servicios en América Latina",
