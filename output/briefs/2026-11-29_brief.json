@@ -1,0 +1,84 @@
+{
+  "suggestions": [
+    {
+      "titulo": "Digitalización y resiliencia del empleo ante ciberataques en servicios públicos",
+      "noticia_inspiradora": "UK pensions department confirms cyberattack",
+      "afirmacion_noticia": "Los ciberataques que interrumpen servicios de pensiones y bienestar pueden afectar la percepción de estabilidad laboral y la participación en el empleo de servicios.",
+      "verificable_con_datos": "Se puede verificar si los países con mayor penetración de internet y suscripciones móviles (indicadores de digitalización) tienen mayor participación del empleo en servicios y menores fluctuaciones en el empleo tras incidentes de ciberseguridad. No se puede medir directamente el impacto de un ciberataque puntual en la encuesta de empleo.",
+      "indicadores_respaldan": [
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)",
+        "Employment in services (% of total employment)"
+      ],
+      "correlaciones_relevantes": [
+        "Internet users ↔ Employment in services (R²≈0.51 en estudios previos)",
+        "Mobile subscriptions ↔ Employment in services (R²≈0.51)"
+      ],
+      "justificacion": "La noticia conecta la vulnerabilidad de servicios públicos digitales con la confianza en el mercado laboral. Los indicadores de digitalización y empleo en servicios están disponibles y ya mostraron correlaciones fuertes en investigaciones anteriores, permitiendo extender el análisis a la resiliencia frente a ciberataques.",
+      "pregunta": "¿Los países latinoamericanos con mayor nivel de digitalización (usuarios de internet y suscripciones móviles) presentan una mayor participación del empleo en servicios, mitigando posibles efectos negativos de interrupciones digitales?",
+      "hipotesis": "Un mayor nivel de digitalización se asocia positivamente con una mayor participación del empleo en servicios, lo que sugiere mayor resiliencia ante interrupciones digitales como ciberataques.",
+      "keywords_en": "digitalization employment services cyberattack resilience Latin America"
+    },
+    {
+      "titulo": "Impacto de la digitalización en la atracción de inversión extranjera directa en América Latina",
+      "noticia_inspiradora": "SEBI working on new exchange for pre-IPO shares, consultation paper out soon",
+      "afirmacion_noticia": "La creación de plataformas digitales para negociación de acciones pre‑IPO refleja una tendencia de mayor digitalización financiera que podría atraer más IED neta a la región.",
+      "verificable_con_datos": "Se pueden relacionar los indicadores de digitalización (internet y suscripciones móviles) con el flujo de IED neta (% del PIB). No se dispone de datos específicos de plataformas pre‑IPO en América Latina.",
+      "indicadores_respaldan": [
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)",
+        "Foreign direct investment, net inflows (% of GDP)"
+      ],
+      "correlaciones_relevantes": [
+        "Internet users ↔ FDI net inflows (R²≈0.68 en estudio previo)"
+      ],
+      "justificacion": "La noticia sobre SEBI indica una expansión de infraestructuras financieras digitales. Los indicadores de digitalización y FDI están en el catálogo y ya se ha documentado una relación positiva, lo que permite explorar si la tendencia se replica en América Latina.",
+      "pregunta": "¿Los países latinoamericanos con mayor penetración de internet y suscripciones móviles reciben mayores flujos de IED neta como porcentaje del PIB?",
+      "hipotesis": "Una mayor penetración digital se correlaciona positivamente con mayores ingresos de IED neta en América Latina.",
+      "keywords_en": "digitalization foreign direct investment Latin America internet mobile subscriptions"
+    },
+    {
+      "titulo": "Relación entre digitalización y reducción del desempleo juvenil en contextos de crisis política",
+      "noticia_inspiradora": "Spanish voters head to the polls in snap election that could see surging far right help oust Prime Minister Pedro Sanchez",
+      "afirmacion_noticia": "Crisis políticas y elecciones anticipadas pueden agravar el desempleo juvenil; la digitalización podría atenuar este efecto.",
+      "verificable_con_datos": "Se pueden comparar niveles de internet y suscripciones móviles con la tasa de desempleo juvenil. No se dispone de datos directos sobre la intensidad de la crisis política en cada país.",
+      "indicadores_respaldan": [
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)",
+        "Youth unemployment (% of labor force 15-24)"
+      ],
+      "correlaciones_relevantes": [
+        "Internet users ↔ Youth unemployment (previo: sin correlación significativa)"
+      ],
+      "justificacion": "Aunque la noticia es política, el vínculo con el empleo juvenil es medible mediante indicadores de digitalización y desempleo juvenil, permitiendo evaluar si la tecnología actúa como amortiguador en entornos de inestabilidad política.",
+      "pregunta": "¿Los países latinoamericanos con mayor nivel de digitalización presentan menores tasas de desempleo juvenil, incluso en contextos de alta volatilidad política?",
+      "hipotesis": "Mayor digitalización está asociada a menores tasas de desempleo juvenil, independientemente de la volatilidad política.",
+      "keywords_en": "youth unemployment digitalization political instability Latin America"
+    },
+    {
+      "titulo": "Efectos de la digitalización en la educación superior y su vínculo con el crecimiento económico",
+      "noticia_inspiradora": "Nvidia halts AI server shipments to Southeast Asia amid US export controls",
+      "afirmacion_noticia": "Restricciones a la exportación de tecnología de IA pueden limitar la adopción de herramientas digitales en educación superior, afectando la productividad y el crecimiento económico.",
+      "verificable_con_datos": "Se pueden relacionar indicadores de digitalización (internet, móviles) con la matrícula terciaria y el PIB per cápita. No hay datos sobre restricciones de IA específicas.",
+      "indicadores_respaldan": [
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)",
+        "Tertiary school enrollment (% gross)",
+        "GDP per capita (current US$)"
+      ],
+      "correlaciones_relevantes": [
+        "Internet users ↔ Tertiary enrollment (potencial relación positiva)",
+        "Digitalization ↔ GDP per capita (relación positiva en literatura)"
+      ],
+      "justificacion": "La noticia alude a limitaciones de tecnología avanzada; sin datos directos sobre IA, se puede explorar cómo la digitalización general influye en la educación terciaria y el crecimiento económico, usando indicadores disponibles.",
+      "pregunta": "¿Los países latinoamericanos con mayor penetración de internet y suscripciones móviles tienen mayores tasas de matrícula terciaria y mayor PIB per cápita?",
+      "hipotesis": "Mayor digitalización se asocia con mayor matrícula terciaria y mayor PIB per cápita en América Latina.",
+      "keywords_en": "digitalization tertiary education GDP per capita Latin America"
+    }
+  ],
+  "topic": "Digitalización y resiliencia del empleo en servicios públicos ante ciberataques",
+  "angle": "Analizar cómo la alta penetración de internet y suscripciones móviles en América Latina fortalece la participación del empleo en el sector servicios, mitigando los efectos de interrupciones digitales como los ciberataques al sector público.",
+  "pregunta": "¿Los países latinoamericanos con mayor nivel de digitalización (usuarios de internet y suscripciones móviles) presentan una mayor participación del empleo en servicios, reduciendo la vulnerabilidad del mercado laboral frente a interrupciones digitales?",
+  "hipotesis": "Un mayor nivel de digitalización se asocia positivamente con una mayor participación del empleo en servicios, indicando mayor resiliencia del mercado laboral ante ciberataques a servicios públicos.",
+  "keywords_en": "digitalization employment services cyberattack resilience Latin America"
+}
