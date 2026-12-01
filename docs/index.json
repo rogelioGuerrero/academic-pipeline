@@ -1,5 +1,104 @@
 [
   {
+    "file": "2026-12-01_digitalizaci-n-y-resiliencia-del-empleo-.md",
+    "date": "2026-12-01",
+    "topic": "Digitalización y resiliencia del empleo en servicios públicos ante ciberataques",
+    "nodes": 7,
+    "mode": "suggest",
+    "review": "REESCRIBIR",
+    "qa": "APROBADO",
+    "image": "https://images.pexels.com/photos/7545279/pexels-photo-7545279.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "section": "Internacional",
+    "news_url": "https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-all-1573-rdf",
+    "pregunta": "¿Los países latinoamericanos con mayor nivel de digitalización (usuarios de internet y suscripciones móviles) presentan una mayor participación del empleo en servicios, reduciendo la vulnerabilidad del mercado laboral frente a interrupciones digitales?",
+    "editorial": "¿Y si los países latinoamericanos que usan más internet y tienen más suscripciones móviles son menos vulnerables cuando los ciberataques golpean servicios públicos? Esa pregunta surgió después de que el Departamento de Pensiones del Reino Unido confirmara un ciberataque que paralizó su sistema. Al mirar los datos, vemos que cuando el número de usuarios de internet sube, el empleo en servicios también tiende a subir, aunque la relación no es tan fuerte como esperábamos. En el análisis conjunto de diez países, el empleo en servicios mostró un ligero aumento de casi 11 puntos por cada 10 % de la población que usa internet. En el panel, donde se controla la identidad de cada país a lo largo de los años, esa relación se vuelve más clara: cada 10 % de empleo en servicios se asocia con un aumento de 2,3 puntos en el porcentaje de usuarios de internet. Por otro lado, las suscripciones móviles no parecen influir de manera consistente en ninguno de los dos análisis. En resumen, los datos sugieren que un mayor empleo en servicios puede ayudar a que los países latinoamericanos se mantengan más conectados cuando los ciberataques amenazan sus sistemas, pero la evidencia no es totalmente concluyente y varía según el método de análisis.",
+    "charts": "2026-11-29-20-07",
+    "figs": [
+      "fig10_panels.png",
+      "fig11_anomaly.png",
+      "fig1_trends.png",
+      "fig2_correlation.png",
+      "fig3_regression.png",
+      "fig4_countries.png",
+      "fig5_forest.png",
+      "fig6_heatmap.png",
+      "fig7_boxplot.png",
+      "fig8_bootdist.png",
+      "fig9_residuals.png"
+    ],
+    "truncations": [
+      {
+        "stage": "WRITE:apertura_metodologia",
+        "model": "openai/gpt-oss-120b",
+        "before": 6876,
+        "after": 5499,
+        "cutChars": 3717
+      },
+      {
+        "stage": "WRITE:analisis_cierre",
+        "model": "openai/gpt-oss-120b",
+        "before": 7939,
+        "after": 4504,
+        "cutChars": 9551
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 9646,
+        "after": 5224,
+        "cutChars": 12470
+      },
+      {
+        "stage": "WRITE:apertura_metodologia",
+        "model": "openai/gpt-oss-120b",
+        "before": 6480,
+        "after": 5416,
+        "cutChars": 3040
+      },
+      {
+        "stage": "WRITE:analisis_cierre",
+        "model": "openai/gpt-oss-120b",
+        "before": 7569,
+        "after": 4534,
+        "cutChars": 8835
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 9339,
+        "after": 5395,
+        "cutChars": 11560
+      },
+      {
+        "stage": "WRITE:apertura_metodologia",
+        "model": "openai/gpt-oss-120b",
+        "outputTruncated": true,
+        "maxTokens": 1475
+      },
+      {
+        "stage": "WRITE:apertura_metodologia",
+        "model": "gemini-2.5-flash",
+        "outputTruncated": true,
+        "maxTokens": 2200
+      },
+      {
+        "stage": "WRITE:analisis_cierre",
+        "model": "openai/gpt-oss-120b",
+        "before": 7504,
+        "after": 4502,
+        "cutChars": 8823
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 9721,
+        "after": 5466,
+        "cutChars": 12574
+      }
+    ],
+    "ts": "2026-12-01T01:31:30.487Z"
+  },
+  {
     "file": "2026-11-28_impacto-de-la-digitalizaci-n-y-la-invers.md",
     "date": "2026-11-28",
     "topic": "Impacto de la digitalización y la inversión tecnológica en la atracción de inversión extranjera directa en América Latina",

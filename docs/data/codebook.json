@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T20:16:52+00:00",
+  "generated": "2026-12-01T01:31:38+00:00",
   "window": {
     "from": 2015,
     "to": 2024
@@ -9,7 +9,7 @@
     "countries": 13,
     "series": 387,
     "observations": 3629,
-    "papers": 47
+    "papers": 48
   },
   "countries": [
     {
@@ -67,6 +67,28 @@
   ],
   "papers": [
     {
+      "date": "2026-12-01",
+      "file": "2026-12-01_digitalizaci-n-y-resiliencia-del-empleo-.md",
+      "topic": "Digitalización y resiliencia del empleo en servicios públicos ante ciberataques",
+      "sample_countries": [
+        "ARG",
+        "BRA",
+        "CHL",
+        "COL",
+        "CRI"
+      ],
+      "sample_indicators": [
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)",
+        "Employment in services (% of total employment)"
+      ],
+      "indicators": [
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)",
+        "Employment in services (% of total employment)"
+      ]
+    },
+    {
       "date": "2026-11-28",
       "file": "2026-11-28_impacto-de-la-digitalizaci-n-y-la-invers.md",
       "topic": "Impacto de la digitalización y la inversión tecnológica en la atracción de inversión extranjera directa en América Latina",
@@ -84,9 +106,9 @@
         "Foreign direct investment, net inflows (% of GDP)"
       ],
       "indicators": [
-        "Manufacturing, value added (% of GDP)",
         "Internet users (% of population)",
         "Mobile cellular subscriptions (per 100 people)",
+        "Manufacturing, value added (% of GDP)",
         "Foreign direct investment, net inflows (% of GDP)"
       ]
     },
@@ -1136,6 +1158,11 @@
           "n_observations": 130,
           "n_observations_expected": 130,
           "papers": [
+            {
+              "date": "2026-12-01",
+              "file": "2026-12-01_digitalizaci-n-y-resiliencia-del-empleo-.md",
+              "topic": "Digitalización y resiliencia del empleo en servicios públicos ante ciberataques"
+            },
             {
               "date": "2026-11-27",
               "file": "2026-11-27_impacto-de-la-conectividad-digital-en-la.md",
@@ -2345,6 +2372,11 @@
           "n_observations_expected": 130,
           "papers": [
             {
+              "date": "2026-12-01",
+              "file": "2026-12-01_digitalizaci-n-y-resiliencia-del-empleo-.md",
+              "topic": "Digitalización y resiliencia del empleo en servicios públicos ante ciberataques"
+            },
+            {
               "date": "2026-11-28",
               "file": "2026-11-28_impacto-de-la-digitalizaci-n-y-la-invers.md",
               "topic": "Impacto de la digitalización y la inversión tecnológica en la atracción de inversión extranjera directa en América Latina"
@@ -2465,6 +2497,11 @@
           "n_observations": 129,
           "n_observations_expected": 130,
           "papers": [
+            {
+              "date": "2026-12-01",
+              "file": "2026-12-01_digitalizaci-n-y-resiliencia-del-empleo-.md",
+              "topic": "Digitalización y resiliencia del empleo en servicios públicos ante ciberataques"
+            },
             {
               "date": "2026-11-28",
               "file": "2026-11-28_impacto-de-la-digitalizaci-n-y-la-invers.md",
