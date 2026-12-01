@@ -36,3 +36,4 @@
 2026-11-26_adopci-n-de-ia-de-consumo-y-su-relaci-n-.md
 2026-11-27_impacto-de-la-conectividad-digital-en-la.md
 2026-11-28_impacto-de-la-digitalizaci-n-y-la-invers.md
+2026-12-01_digitalizaci-n-y-resiliencia-del-empleo-.md
