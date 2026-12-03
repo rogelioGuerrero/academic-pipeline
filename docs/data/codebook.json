@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T01:31:38+00:00",
+  "generated": "2026-12-03T14:56:24+00:00",
   "window": {
     "from": 2015,
     "to": 2024
@@ -9,7 +9,7 @@
     "countries": 13,
     "series": 387,
     "observations": 3629,
-    "papers": 48
+    "papers": 49
   },
   "countries": [
     {
@@ -67,6 +67,27 @@
   ],
   "papers": [
     {
+      "date": "2026-12-03",
+      "file": "2026-12-03_relaci-n-entre-la-expansi-n-del-turismo-.md",
+      "topic": "Relación entre la expansión del turismo internacional y la generación de empleo juvenil en América Latina",
+      "sample_countries": [
+        "ARG",
+        "BRA",
+        "CHL",
+        "COL",
+        "CRI"
+      ],
+      "sample_indicators": [
+        "Youth unemployment (% of labor force 15-24)",
+        "Share of youth not in education, employment or training (NEET)",
+        "Employment in services (% of total employment)"
+      ],
+      "indicators": [
+        "Youth unemployment (% of labor force 15-24)",
+        "Employment in services (% of total employment)"
+      ]
+    },
+    {
       "date": "2026-12-01",
       "file": "2026-12-01_digitalizaci-n-y-resiliencia-del-empleo-.md",
       "topic": "Digitalización y resiliencia del empleo en servicios públicos ante ciberataques",
@@ -83,9 +104,9 @@
         "Employment in services (% of total employment)"
       ],
       "indicators": [
+        "Employment in services (% of total employment)",
         "Internet users (% of population)",
-        "Mobile cellular subscriptions (per 100 people)",
-        "Employment in services (% of total employment)"
+        "Mobile cellular subscriptions (per 100 people)"
       ]
     },
     {
@@ -129,9 +150,9 @@
         "Employment in services (% of total employment)"
       ],
       "indicators": [
+        "Employment in services (% of total employment)",
         "Internet users (% of population)",
-        "Mobile cellular subscriptions (per 100 people)",
-        "Employment in services (% of total employment)"
+        "Mobile cellular subscriptions (per 100 people)"
       ]
     },
     {
@@ -151,9 +172,9 @@
         "Employment in services (% of total employment)"
       ],
       "indicators": [
+        "Employment in services (% of total employment)",
         "Internet users (% of population)",
-        "Mobile cellular subscriptions (per 100 people)",
-        "Employment in services (% of total employment)"
+        "Mobile cellular subscriptions (per 100 people)"
       ]
     },
     {
@@ -192,8 +213,8 @@
         "Youth unemployment (% of labor force 15-24)"
       ],
       "indicators": [
-        "Internet users (% of population)",
-        "Youth unemployment (% of labor force 15-24)"
+        "Youth unemployment (% of labor force 15-24)",
+        "Internet users (% of population)"
       ]
     },
     {
@@ -293,9 +314,9 @@
         "Youth unemployment (% of labor force 15-24)"
       ],
       "indicators": [
-        "Internet users (% of population)",
+        "Youth unemployment (% of labor force 15-24)",
         "Employment in services (% of total employment)",
-        "Youth unemployment (% of labor force 15-24)"
+        "Internet users (% of population)"
       ]
     },
     {
@@ -379,9 +400,9 @@
         "Employment in services (% of total employment)"
       ],
       "indicators": [
-        "Internet users (% of population)",
+        "Youth unemployment (% of labor force 15-24)",
         "Employment in services (% of total employment)",
-        "Youth unemployment (% of labor force 15-24)"
+        "Internet users (% of population)"
       ]
     },
     {
@@ -691,8 +712,8 @@
         "Youth unemployment (% of labor force 15-24)"
       ],
       "indicators": [
-        "Internet users (% of population)",
         "Youth unemployment (% of labor force 15-24)",
+        "Internet users (% of population)",
         "Government expenditure on education (% of GDP)"
       ]
     },
@@ -761,8 +782,8 @@
         "Government expenditure on education (% of GDP)"
       ],
       "indicators": [
-        "Internet users (% of population)",
         "Youth unemployment (% of labor force 15-24)",
+        "Internet users (% of population)",
         "Government expenditure on education (% of GDP)"
       ]
     },
@@ -783,9 +804,9 @@
         "Youth unemployment (% of labor force 15-24)"
       ],
       "indicators": [
-        "Internet users (% of population)",
+        "Youth unemployment (% of labor force 15-24)",
         "Employment in services (% of total employment)",
-        "Youth unemployment (% of labor force 15-24)"
+        "Internet users (% of population)"
       ]
     },
     {
@@ -1159,6 +1180,11 @@
           "n_observations_expected": 130,
           "papers": [
             {
+              "date": "2026-12-03",
+              "file": "2026-12-03_relaci-n-entre-la-expansi-n-del-turismo-.md",
+              "topic": "Relación entre la expansión del turismo internacional y la generación de empleo juvenil en América Latina"
+            },
+            {
               "date": "2026-12-01",
               "file": "2026-12-01_digitalizaci-n-y-resiliencia-del-empleo-.md",
               "topic": "Digitalización y resiliencia del empleo en servicios públicos ante ciberataques"
@@ -1476,6 +1502,11 @@
           "n_observations": 130,
           "n_observations_expected": 130,
           "papers": [
+            {
+              "date": "2026-12-03",
+              "file": "2026-12-03_relaci-n-entre-la-expansi-n-del-turismo-.md",
+              "topic": "Relación entre la expansión del turismo internacional y la generación de empleo juvenil en América Latina"
+            },
             {
               "date": "2026-11-21",
               "file": "2026-11-21_digitalizaci-n-y-desempleo-juvenil-en-co.md",

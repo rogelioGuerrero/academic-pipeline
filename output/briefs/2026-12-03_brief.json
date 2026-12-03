@@ -1,0 +1,83 @@
+{
+  "suggestions": [
+    {
+      "titulo": "Impacto de la digitalización en la expansión del empleo de servicios en América Latina",
+      "noticia_inspiradora": "Fans from 94 nations buy 450,000 tickets for '27 Women’s World Cup in Brazil in early hours of sales",
+      "afirmacion_noticia": "El gran éxito de venta de entradas para la Copa Mundial Femenina 2027 en Brasil muestra una mayor adopción de plataformas digitales y un mayor consumo de servicios relacionados con eventos internacionales.",
+      "verificable_con_datos": "Se puede verificar la relación entre la penetración de internet y suscripciones móviles (indicadores de digitalización) y la participación del empleo en servicios; no se pueden medir directamente las ventas de tickets ni la popularidad del evento.",
+      "indicadores_respaldan": [
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)",
+        "Employment in services (% of total employment)"
+      ],
+      "correlaciones_relevantes": [
+        "Internet users ↔ Employment in services",
+        "Mobile cellular subscriptions ↔ Employment in services"
+      ],
+      "justificacion": "Los datos disponibles permiten cuantificar la digitalización y su vínculo con el empleo en servicios, replicando hallazgos previos y extendiéndolos al contexto de un megaevento deportivo que depende de plataformas online para venta y difusión.",
+      "pregunta": "¿En los países latinoamericanos, una mayor penetración de internet y suscripciones móviles está asociada a una mayor participación del empleo en servicios durante el periodo 2015‑2025?",
+      "hipotesis": "Los países con mayor % de usuarios de internet y mayor número de suscripciones móviles presentan una participación más alta del empleo en servicios.",
+      "keywords_en": "digitalization employment services Latin America internet mobile subscriptions"
+    },
+    {
+      "titulo": "Relación entre la expansión del turismo internacional y la generación de empleo juvenil en América Latina",
+      "noticia_inspiradora": "Fans from 94 nations buy 450,000 tickets for '27 Women’s World Cup in Brazil in early hours of sales",
+      "afirmacion_noticia": "El elevado número de compradores internacionales sugiere que el turismo asociado al evento puede crear oportunidades de empleo para jóvenes en el sector servicios.",
+      "verificable_con_datos": "Se pueden analizar la relación entre indicadores de empleo juvenil (Youth unemployment, Youth NEET) y la participación del empleo en servicios; no hay datos directos de turismo o de ventas de tickets.",
+      "indicadores_respaldan": [
+        "Youth unemployment (% of labor force 15-24)",
+        "Share of youth not in education, employment or training (NEET)",
+        "Employment in services (% of total employment)"
+      ],
+      "correlaciones_relevantes": [
+        "Employment in services ↔ Youth unemployment",
+        "Employment in services ↔ NEET"
+      ],
+      "justificacion": "Aunque no disponemos de datos de turismo, los indicadores de empleo juvenil y de empleo en servicios permiten inferir si el crecimiento del sector servicios (potencialmente impulsado por turismo) reduce el desempleo juvenil.",
+      "pregunta": "¿Existe una asociación negativa entre la participación del empleo en servicios y la tasa de desempleo juvenil en América Latina entre 2015 y 2025?",
+      "hipotesis": "Una mayor participación del empleo en servicios se asocia con menores tasas de desempleo juvenil.",
+      "keywords_en": "youth unemployment services employment Latin America tourism"
+    },
+    {
+      "titulo": "Efectos de la digitalización en la atracción de inversión extranjera directa (IED) en América Latina",
+      "noticia_inspiradora": "Fans from 94 nations buy 450,000 tickets for '27 Women’s World Cup in Brazil in early hours of sales",
+      "afirmacion_noticia": "El éxito de la venta de entradas a través de plataformas digitales indica que los países con mayor infraestructura digital pueden atraer más IED neta.",
+      "verificable_con_datos": "Se pueden correlacionar indicadores de digitalización (Internet users, Mobile subscriptions) con IED neta (% del PIB); no se pueden medir directamente los flujos de inversión vinculados al evento.",
+      "indicadores_respaldan": [
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)",
+        "Foreign direct investment, net inflows (% of GDP)"
+      ],
+      "correlaciones_relevantes": [
+        "Internet users ↔ FDI net inflows",
+        "Mobile cellular subscriptions ↔ FDI net inflows"
+      ],
+      "justificacion": "Los estudios previos mostraron una fuerte relación entre digitalización y IED; esta noticia brinda un caso concreto de demanda digital que puede reforzar la hipótesis.",
+      "pregunta": "¿Los niveles más altos de penetración de internet y suscripciones móviles están asociados a mayores flujos de IED neta en los países latinoamericanos (2015‑2025)?",
+      "hipotesis": "Los países con mayor digitalización atraen porcentajes más altos de IED neta.",
+      "keywords_en": "digitalization foreign direct investment Latin America internet mobile"
+    },
+    {
+      "titulo": "Conexión entre la urbanización, gasto en salud y resiliencia frente a eventos masivos en América Latina",
+      "noticia_inspiradora": "Fans from 94 nations buy 450,000 tickets for '27 Women’s World Cup in Brazil in early hours of sales",
+      "afirmacion_noticia": "La concentración de población urbana y la capacidad de gasto en salud son factores críticos para gestionar la afluencia masiva de visitantes durante grandes eventos.",
+      "verificable_con_datos": "Se pueden analizar la correlación entre población urbana y gasto en salud; no hay datos de capacidad logística de eventos ni de gestión sanitaria específica.",
+      "indicadores_respaldan": [
+        "Urban population (% of total)",
+        "Current health expenditure (% of GDP)"
+      ],
+      "correlaciones_relevantes": [
+        "Urban population ↔ Current health expenditure"
+      ],
+      "justificacion": "Los indicadores disponibles permiten validar la relación entre urbanización y gasto en salud, que es un componente clave para la preparación de eventos masivos.",
+      "pregunta": "¿Existe una correlación positiva entre la proporción de población urbana y el gasto en salud pública en los países latinoamericanos (2015‑2025)?",
+      "hipotesis": "Los países con mayor porcentaje de población urbana destinan una mayor proporción del PIB a gasto en salud.",
+      "keywords_en": "urbanization health expenditure Latin America public health"
+    }
+  ],
+  "topic": "Digitalización y empleo de servicios en América Latina frente a la demanda de eventos internacionales",
+  "angle": "Analizar cómo la expansión de la infraestructura digital (internet y suscripciones móviles) impulsa la participación del empleo en servicios, reduciendo el desempleo juvenil y atrayendo IED, en el contexto del auge de eventos masivos como la Copa Mundial Femenina 2027 en Brasil.",
+  "pregunta": "¿En los países latinoamericanos, una mayor penetración de internet y suscripciones móviles está asociada a una mayor participación del empleo en servicios, menores tasas de desempleo juvenil y mayores flujos de IED neta entre 2015 y 2025?",
+  "hipotesis": "Los países latinoamericanos con mayor nivel de digitalización presentan una mayor participación del empleo en servicios, lo que se traduce en menores tasas de desempleo juvenil y mayores ingresos de inversión extranjera directa.",
+  "keywords_en": "digitalization services employment youth unemployment foreign direct investment Latin America"
+}

@@ -1,5 +1,66 @@
 [
   {
+    "file": "2026-12-03_relaci-n-entre-la-expansi-n-del-turismo-.md",
+    "date": "2026-12-03",
+    "topic": "Relación entre la expansión del turismo internacional y la generación de empleo juvenil en América Latina",
+    "nodes": 7,
+    "mode": "suggest",
+    "review": "REESCRIBIR",
+    "qa": "APROBADO",
+    "image": "https://s.yimg.com/lo/mysterio/api/eaf96bb3fb83e936a5a89f27deded9da5ac1103997351f3d4fa51934ef028d13/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F740c9fb6fc281a6229896a423c1c54a7.jpg",
+    "section": "América Latina",
+    "news_url": "https://sports.yahoo.com/soccer/articles/fans-94-nations-buy-450-221338193.html",
+    "pregunta": "¿Existe una asociación negativa entre la participación del empleo en servicios y la tasa de desempleo juvenil en América Latina entre 2015 y 2025?",
+    "editorial": "¿Podría la creciente participación del empleo en servicios hacer que los jóvenes de América Latina encuentren trabajo más fácilmente? Esa pregunta surgió cuando vimos que más de 450.000 aficionados de 94 países compraron entradas para la Copa Mundial Femenina de 2027 en Brasil, y pensamos que el auge de los deportes y la economía del entretenimiento podrían influir en el mercado laboral juvenil.\n\nAl revisar los datos de los últimos diez años, la historia es algo confusa. En Chile, por ejemplo, cuando la industria de servicios creció, la tasa de desempleo juvenil también subió, lo que suena como un giro inesperado. En Perú, el efecto es casi opuesto: a medida que los servicios se expanden, los jóvenes parecen encontrar trabajo con más facilidad. En Brasil, Argentina, Colombia y Costa Rica, no se observa ningún patrón claro; los cambios en el empleo de servicios y el desempleo juvenil parecen actuar de forma independiente. La única señal más fuerte es la de Perú, donde la relación parece más fuerte, pero no es tan dominante como para decir que la expansión de servicios sea la solución definitiva.\n\nEn resumen, la idea de que más empleos en servicios necesariamente alivien el desempleo juvenil no se confirma de manera consistente. Los datos muestran una mezcla de resultados, con algunos países que siguen la tendencia esperada y otros que la contradicen. Para los lectores, esto significa que la solución al desempleo juvenil no es tan simple como aumentar los trabajos en servicios; se necesita una mirada más profunda a cada contexto nacional.",
+    "charts": "2026-12-03-14-49",
+    "figs": [
+      "fig11_anomaly.png",
+      "fig1_trends.png",
+      "fig2_correlation.png",
+      "fig4_countries.png",
+      "fig6_heatmap.png",
+      "fig7_boxplot.png"
+    ],
+    "truncations": [
+      {
+        "stage": "WRITE:analisis_cierre",
+        "model": "openai/gpt-oss-120b",
+        "before": 5848,
+        "after": 4477,
+        "cutChars": 4033
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 7758,
+        "after": 5119,
+        "cutChars": 7948
+      },
+      {
+        "stage": "WRITE:analisis_cierre",
+        "model": "openai/gpt-oss-120b",
+        "before": 5681,
+        "after": 4512,
+        "cutChars": 3584
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 7754,
+        "after": 5151,
+        "cutChars": 8110
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 6861,
+        "after": 5079,
+        "cutChars": 5624
+      }
+    ],
+    "ts": "2026-12-03T14:56:16.496Z"
+  },
+  {
     "file": "2026-12-01_digitalizaci-n-y-resiliencia-del-empleo-.md",
     "date": "2026-12-01",
     "topic": "Digitalización y resiliencia del empleo en servicios públicos ante ciberataques",

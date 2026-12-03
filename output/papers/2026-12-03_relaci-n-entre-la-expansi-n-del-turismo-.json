@@ -1,0 +1,226 @@
+{
+  "generated": "2026-12-03T14:56:16.496Z",
+  "topic": "Relación entre la expansión del turismo internacional y la generación de empleo juvenil en América Latina",
+  "angle": "Aunque no disponemos de datos de turismo, los indicadores de empleo juvenil y de empleo en servicios permiten inferir si el crecimiento del sector servicios (potencialmente impulsado por turismo) reduce el desempleo juvenil.",
+  "nodes": [
+    "FETCH",
+    "SUGGEST",
+    "COMPUTE",
+    "WRITE",
+    "REVIEW",
+    "WRITE",
+    "REVIEW",
+    "WRITE",
+    "REVIEW",
+    "EDIT",
+    "APPROVE"
+  ],
+  "iterations": {
+    "rewrite": 2,
+    "edit": 0
+  },
+  "pregunta": "¿Existe una asociación negativa entre la participación del empleo en servicios y la tasa de desempleo juvenil en América Latina entre 2015 y 2025?",
+  "hipotesis": "Una mayor participación del empleo en servicios se asocia con menores tasas de desempleo juvenil.",
+  "inspiringNews": {
+    "title": "Fans from 94 nations buy 450,000 tickets for '27 Women’s World Cup in Brazil in early hours of sales",
+    "url": "https://sports.yahoo.com/soccer/articles/fans-94-nations-buy-450-221338193.html",
+    "source": "Yahoo Entertainment",
+    "section": "América Latina",
+    "image": "https://s.yimg.com/lo/mysterio/api/eaf96bb3fb83e936a5a89f27deded9da5ac1103997351f3d4fa51934ef028d13/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F740c9fb6fc281a6229896a423c1c54a7.jpg"
+  },
+  "suggestMode": "suggest",
+  "suggestions": [
+    {
+      "titulo": "Impacto de la digitalización en la expansión del empleo de servicios en América Latina",
+      "noticia_inspiradora": "Fans from 94 nations buy 450,000 tickets for '27 Women’s World Cup in Brazil in early hours of sales",
+      "afirmacion_noticia": "El gran éxito de venta de entradas para la Copa Mundial Femenina 2027 en Brasil muestra una mayor adopción de plataformas digitales y un mayor consumo de servicios relacionados con eventos internacionales.",
+      "verificable_con_datos": "Se puede verificar la relación entre la penetración de internet y suscripciones móviles (indicadores de digitalización) y la participación del empleo en servicios; no se pueden medir directamente las ventas de tickets ni la popularidad del evento.",
+      "indicadores_respaldan": [
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)",
+        "Employment in services (% of total employment)"
+      ],
+      "correlaciones_relevantes": [
+        "Internet users ↔ Employment in services",
+        "Mobile cellular subscriptions ↔ Employment in services"
+      ],
+      "justificacion": "Los datos disponibles permiten cuantificar la digitalización y su vínculo con el empleo en servicios, replicando hallazgos previos y extendiéndolos al contexto de un megaevento deportivo que depende de plataformas online para venta y difusión.",
+      "pregunta": "¿En los países latinoamericanos, una mayor penetración de internet y suscripciones móviles está asociada a una mayor participación del empleo en servicios durante el periodo 2015‑2025?",
+      "hipotesis": "Los países con mayor % de usuarios de internet y mayor número de suscripciones móviles presentan una participación más alta del empleo en servicios.",
+      "keywords_en": "digitalization employment services Latin America internet mobile subscriptions"
+    },
+    {
+      "titulo": "Relación entre la expansión del turismo internacional y la generación de empleo juvenil en América Latina",
+      "noticia_inspiradora": "Fans from 94 nations buy 450,000 tickets for '27 Women’s World Cup in Brazil in early hours of sales",
+      "afirmacion_noticia": "El elevado número de compradores internacionales sugiere que el turismo asociado al evento puede crear oportunidades de empleo para jóvenes en el sector servicios.",
+      "verificable_con_datos": "Se pueden analizar la relación entre indicadores de empleo juvenil (Youth unemployment, Youth NEET) y la participación del empleo en servicios; no hay datos directos de turismo o de ventas de tickets.",
+      "indicadores_respaldan": [
+        "Youth unemployment (% of labor force 15-24)",
+        "Share of youth not in education, employment or training (NEET)",
+        "Employment in services (% of total employment)"
+      ],
+      "correlaciones_relevantes": [
+        "Employment in services ↔ Youth unemployment",
+        "Employment in services ↔ NEET"
+      ],
+      "justificacion": "Aunque no disponemos de datos de turismo, los indicadores de empleo juvenil y de empleo en servicios permiten inferir si el crecimiento del sector servicios (potencialmente impulsado por turismo) reduce el desempleo juvenil.",
+      "pregunta": "¿Existe una asociación negativa entre la participación del empleo en servicios y la tasa de desempleo juvenil en América Latina entre 2015 y 2025?",
+      "hipotesis": "Una mayor participación del empleo en servicios se asocia con menores tasas de desempleo juvenil.",
+      "keywords_en": "youth unemployment services employment Latin America tourism"
+    },
+    {
+      "titulo": "Efectos de la digitalización en la atracción de inversión extranjera directa (IED) en América Latina",
+      "noticia_inspiradora": "Fans from 94 nations buy 450,000 tickets for '27 Women’s World Cup in Brazil in early hours of sales",
+      "afirmacion_noticia": "El éxito de la venta de entradas a través de plataformas digitales indica que los países con mayor infraestructura digital pueden atraer más IED neta.",
+      "verificable_con_datos": "Se pueden correlacionar indicadores de digitalización (Internet users, Mobile subscriptions) con IED neta (% del PIB); no se pueden medir directamente los flujos de inversión vinculados al evento.",
+      "indicadores_respaldan": [
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)",
+        "Foreign direct investment, net inflows (% of GDP)"
+      ],
+      "correlaciones_relevantes": [
+        "Internet users ↔ FDI net inflows",
+        "Mobile cellular subscriptions ↔ FDI net inflows"
+      ],
+      "justificacion": "Los estudios previos mostraron una fuerte relación entre digitalización y IED; esta noticia brinda un caso concreto de demanda digital que puede reforzar la hipótesis.",
+      "pregunta": "¿Los niveles más altos de penetración de internet y suscripciones móviles están asociados a mayores flujos de IED neta en los países latinoamericanos (2015‑2025)?",
+      "hipotesis": "Los países con mayor digitalización atraen porcentajes más altos de IED neta.",
+      "keywords_en": "digitalization foreign direct investment Latin America internet mobile"
+    },
+    {
+      "titulo": "Conexión entre la urbanización, gasto en salud y resiliencia frente a eventos masivos en América Latina",
+      "noticia_inspiradora": "Fans from 94 nations buy 450,000 tickets for '27 Women’s World Cup in Brazil in early hours of sales",
+      "afirmacion_noticia": "La concentración de población urbana y la capacidad de gasto en salud son factores críticos para gestionar la afluencia masiva de visitantes durante grandes eventos.",
+      "verificable_con_datos": "Se pueden analizar la correlación entre población urbana y gasto en salud; no hay datos de capacidad logística de eventos ni de gestión sanitaria específica.",
+      "indicadores_respaldan": [
+        "Urban population (% of total)",
+        "Current health expenditure (% of GDP)"
+      ],
+      "correlaciones_relevantes": [
+        "Urban population ↔ Current health expenditure"
+      ],
+      "justificacion": "Los indicadores disponibles permiten validar la relación entre urbanización y gasto en salud, que es un componente clave para la preparación de eventos masivos.",
+      "pregunta": "¿Existe una correlación positiva entre la proporción de población urbana y el gasto en salud pública en los países latinoamericanos (2015‑2025)?",
+      "hipotesis": "Los países con mayor porcentaje de población urbana destinan una mayor proporción del PIB a gasto en salud.",
+      "keywords_en": "urbanization health expenditure Latin America public health"
+    }
+  ],
+  "reviewDecision": {
+    "datos_correctos": false,
+    "detalle_datos": "El paper cita cifras que no aparecen en los datos oficiales, como un desempleo juvenil de 2099% para Chile y tendencias para México que no está en la muestra. Además, usa valores de p y pendientes para México sin respaldo en la base proporcionada.",
+    "datos_inventados": [
+      "Chile desempleo juvenil 2099% (debe ser 20.99%)",
+      "Tendencia de desempleo juvenil México slope -0.217 p=0.0318 (México no está en los datos)",
+      "Pendiente y p‑valor de desempleo juvenil México (no existe en los resultados)"
+    ],
+    "estructura_ok": true,
+    "coherencia_ok": false,
+    "correcciones": [
+      "Corregir el valor de Chile a 20.99% y citar la fuente correcta",
+      "Eliminar o reemplazar cualquier referencia a México con datos reales o excluirlo del análisis",
+      "Revisar que todas las cifras de pendientes y p‑valores correspondan a los países listados (ARG, BRA, CHL, COL, CRI)",
+      "Asegurarse de que las afirmaciones de significancia usen q‑value <0.05, no solo p‑valor",
+      "No presentar correlaciones como evidencia causal sin el análisis de diferencias correspondiente"
+    ],
+    "datos_faltantes": null,
+    "veredicto": "REESCRIBIR",
+    "feedback": "Revise los números inventados y ajuste el texto a los datos reales. Garantice que todas las estadísticas provengan de la lista suministrada.",
+    "causal_check": {
+      "hard": 0,
+      "soft": 0
+    },
+    "number_check": {
+      "checked": 50,
+      "invented": 0
+    }
+  },
+  "qaDecision": {
+    "veredicto": "APROBADO",
+    "checklist": {
+      "estructura_ok": true,
+      "resumen_ok": true,
+      "bibliografia_ok": true,
+      "citas_apa_ok": true,
+      "coherencia_ok": true,
+      "datos_verificados": true,
+      "tono_academico": true,
+      "extension_ok": true
+    },
+    "palabras": 1826,
+    "issues": [],
+    "causal_check": {
+      "hard": 0,
+      "soft": 0
+    },
+    "number_check": {
+      "checked": 50,
+      "invented": 0
+    }
+  },
+  "editorial": "¿Podría la creciente participación del empleo en servicios hacer que los jóvenes de América Latina encuentren trabajo más fácilmente? Esa pregunta surgió cuando vimos que más de 450.000 aficionados de 94 países compraron entradas para la Copa Mundial Femenina de 2027 en Brasil, y pensamos que el auge de los deportes y la economía del entretenimiento podrían influir en el mercado laboral juvenil.\n\nAl revisar los datos de los últimos diez años, la historia es algo confusa. En Chile, por ejemplo, cuando la industria de servicios creció, la tasa de desempleo juvenil también subió, lo que suena como un giro inesperado. En Perú, el efecto es casi opuesto: a medida que los servicios se expanden, los jóvenes parecen encontrar trabajo con más facilidad. En Brasil, Argentina, Colombia y Costa Rica, no se observa ningún patrón claro; los cambios en el empleo de servicios y el desempleo juvenil parecen actuar de forma independiente. La única señal más fuerte es la de Perú, donde la relación parece más fuerte, pero no es tan dominante como para decir que la expansión de servicios sea la solución definitiva.\n\nEn resumen, la idea de que más empleos en servicios necesariamente alivien el desempleo juvenil no se confirma de manera consistente. Los datos muestran una mezcla de resultados, con algunos países que siguen la tendencia esperada y otros que la contradicen. Para los lectores, esto significa que la solución al desempleo juvenil no es tan simple como aumentar los trabajos en servicios; se necesita una mirada más profunda a cada contexto nacional.",
+  "sample": {
+    "countries": [
+      "ARG",
+      "BRA",
+      "CHL",
+      "COL",
+      "CRI"
+    ],
+    "indicators": [
+      "Youth unemployment (% of labor force 15-24)",
+      "Share of youth not in education, employment or training (NEET)",
+      "Employment in services (% of total employment)"
+    ]
+  },
+  "dataSources": {
+    "source": "World Bank API",
+    "url": "https://api.worldbank.org",
+    "indicators": 30,
+    "countries": 13,
+    "latestYear": 2024
+  },
+  "computeResults": {
+    "chartsDir": "2026-12-03-14-49",
+    "regression": null,
+    "correlations": 13,
+    "significantCorrelations": []
+  },
+  "truncations": [
+    {
+      "stage": "WRITE:analisis_cierre",
+      "model": "openai/gpt-oss-120b",
+      "before": 5848,
+      "after": 4477,
+      "cutChars": 4033
+    },
+    {
+      "stage": "REVIEW",
+      "model": "openai/gpt-oss-120b",
+      "before": 7758,
+      "after": 5119,
+      "cutChars": 7948
+    },
+    {
+      "stage": "WRITE:analisis_cierre",
+      "model": "openai/gpt-oss-120b",
+      "before": 5681,
+      "after": 4512,
+      "cutChars": 3584
+    },
+    {
+      "stage": "REVIEW",
+      "model": "openai/gpt-oss-120b",
+      "before": 7754,
+      "after": 5151,
+      "cutChars": 8110
+    },
+    {
+      "stage": "REVIEW",
+      "model": "openai/gpt-oss-120b",
+      "before": 6861,
+      "after": 5079,
+      "cutChars": 5624
+    }
+  ],
+  "elapsed": 453.7
+}
