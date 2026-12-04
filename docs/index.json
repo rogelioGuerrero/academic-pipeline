@@ -1,5 +1,59 @@
 [
   {
+    "file": "2026-12-04_riqueza-concentrada-y-su-relaci-n-con-la.md",
+    "date": "2026-12-04",
+    "topic": "Riqueza concentrada y su relación con la inversión extranjera directa neta",
+    "nodes": 7,
+    "mode": "suggest",
+    "review": "APROBADO",
+    "qa": "APROBADO",
+    "image": "https://images.pexels.com/photos/4386174/pexels-photo-4386174.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "section": "Internacional",
+    "news_url": "https://www.dw.com/en/billionaire-numbers-and-wealth-on-rise-swiss-bank-finds/a-80136557?maca=en-rss-en-all-1573-rdf",
+    "pregunta": "¿Existe una relación significativa entre la desigualdad medida por el Gini index y la proporción de IED neta sobre el PIB en los países latinoamericanos?",
+    "editorial": "¿Y si la brecha que separa a los más ricos de los más pobres también decidiera cuánto dinero extranjero entra en un país? Esa pregunta surgió cuando un banco suizo reveló que los multimillonarios están acumulando más riqueza. Pensé que, tal vez, en América Latina los países con mayor desigualdad recibirían menos inversiones extranjeras netas.\n\nAl revisar los datos, la historia no es sencilla. En Costa Rica, cuando la desigualdad sube, la entrada de capital extranjero tiende a bajar un poco. Pero en Brasil y Ecuador, el patrón se vuelve al revés: a mayor desigualdad, mayor flujo de inversiones. En Colombia y México, los números se mantienen bastante estables, sin un claro movimiento en ninguna dirección. México, sin embargo, muestra una relación muy fuerte: cuando la brecha aumenta, el dinero extranjero se dispara casi por completo. En Panamá y Argentina, los cambios son tan leves que parecen ser solo ruido.\n\nEn resumen, la idea de que “más desigualdad = menos inversión extranjera” no se sostiene de forma consistente. Los datos son mixtos y a veces contradictorios, lo que sugiere que otros factores, quizá políticos o económicos, están influyendo más que la desigualdad por sí sola. No se confirma la hipótesis, y la realidad parece más compleja de lo que la pregunta inicial insinuaba.",
+    "charts": "2026-12-04-20-30",
+    "figs": [
+      "fig11_anomaly.png",
+      "fig1_trends.png",
+      "fig2_correlation.png",
+      "fig4_countries.png",
+      "fig6_heatmap.png",
+      "fig7_boxplot.png"
+    ],
+    "truncations": [
+      {
+        "stage": "WRITE:analisis_cierre",
+        "model": "openai/gpt-oss-120b",
+        "before": 5627,
+        "after": 4469,
+        "cutChars": 3402
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 7690,
+        "after": 5397,
+        "cutChars": 6858
+      },
+      {
+        "stage": "WRITE:analisis_cierre",
+        "model": "openai/gpt-oss-120b",
+        "before": 5570,
+        "after": 4488,
+        "cutChars": 3292
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 7436,
+        "after": 4908,
+        "cutChars": 7801
+      }
+    ],
+    "ts": "2026-12-04T20:35:09.660Z"
+  },
+  {
     "file": "2026-12-03_relaci-n-entre-la-expansi-n-del-turismo-.md",
     "date": "2026-12-03",
     "topic": "Relación entre la expansión del turismo internacional y la generación de empleo juvenil en América Latina",

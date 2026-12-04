@@ -1,0 +1,209 @@
+{
+  "generated": "2026-12-04T20:35:09.660Z",
+  "topic": "Riqueza concentrada y su relación con la inversión extranjera directa neta",
+  "angle": "La noticia menciona la expansión de la riqueza extrema; el Gini index es el mejor indicador disponible para medir desigualdad de ingresos/riqueza. Relacionarlo con IED permite evaluar si la concentración de riqueza atrae o desalienta inversión extranjera.",
+  "nodes": [
+    "FETCH",
+    "SUGGEST",
+    "COMPUTE",
+    "WRITE",
+    "REVIEW",
+    "WRITE",
+    "REVIEW",
+    "APPROVE"
+  ],
+  "iterations": {
+    "rewrite": 1,
+    "edit": 0
+  },
+  "pregunta": "¿Existe una relación significativa entre la desigualdad medida por el Gini index y la proporción de IED neta sobre el PIB en los países latinoamericanos?",
+  "hipotesis": "Los países con mayor desigualdad (Gini index más alto) presentan menores flujos de IED neta (% del PIB) en América Latina.",
+  "inspiringNews": {
+    "title": "Billionaire numbers and wealth on rise, Swiss bank finds",
+    "url": "https://www.dw.com/en/billionaire-numbers-and-wealth-on-rise-swiss-bank-finds/a-80136557?maca=en-rss-en-all-1573-rdf",
+    "source": "DW",
+    "section": "Internacional",
+    "image": "https://images.pexels.com/photos/4386174/pexels-photo-4386174.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  "suggestMode": "suggest",
+  "suggestions": [
+    {
+      "titulo": "Crecimiento económico y la caída de la participación laboral juvenil en América Latina",
+      "noticia_inspiradora": "Who Is—and Who Isn’t—Getting the Biggest Piece of the Booming Economy",
+      "afirmacion_noticia": "A pesar del crecimiento económico reciente, la participación de los trabajadores en la producción total ha disminuido, lo que sugiere que los beneficios del boom no se están traduciendo en empleo para la población joven.",
+      "verificable_con_datos": "Se pueden verificar con los indicadores de Youth unemployment (% of labor force 15-24), Employment to population ratio, 15+, total (%) y Labor force participation rate (% of population ages 15+). No se puede verificar directamente la distribución sectorial de la producción ni la composición de la “parte del boom” sin datos sectoriales específicos.",
+      "indicadores_respaldan": [
+        "Youth unemployment (% of labor force 15-24)",
+        "Employment to population ratio, 15+, total (%)",
+        "Labor force participation rate (% of population ages 15+)"
+      ],
+      "correlaciones_relevantes": [
+        "Youth unemployment vs GDP growth (annual %)",
+        "Employment to population ratio vs GDP per capita (current US$)",
+        "Labor force participation vs GDP growth"
+      ],
+      "justificacion": "La noticia habla de crecimiento del PIB y de una caída en la participación laboral. Los indicadores disponibles permiten medir tanto el desempeño macroeconómico (GDP growth, GDP per capita) como la participación y desempleo juvenil, ofreciendo un puente directo entre la narrativa de la noticia y los datos.",
+      "pregunta": "¿El crecimiento del PIB per cápita está asociado a una reducción del desempleo juvenil en los países de América Latina entre 2010 y 2024?",
+      "hipotesis": "Un mayor crecimiento del PIB per cápita se asocia con una disminución del Youth unemployment (% of labor force 15-24) en América Latina.",
+      "keywords_en": "GDP per capita youth unemployment Latin America economic growth"
+    },
+    {
+      "titulo": "Brecha digital y vulnerabilidad del empleo en servicios públicos frente a ciberataques",
+      "noticia_inspiradora": "Monash IVF in trading halt over 'material' data breach",
+      "afirmacion_noticia": "Los ciberataques a empresas críticas pueden generar interrupciones en la bolsa y potencialmente afectar la estabilidad del empleo en sectores altamente digitalizados.",
+      "verificable_con_datos": "Se pueden medir los niveles de digitalización (Internet users %, Mobile cellular subscriptions per 100) y la participación del empleo en servicios (Employment in services %). No se dispone de datos de incidentes de ciberseguridad ni de su impacto directo sobre empleo, por lo que esa parte queda fuera de alcance.",
+      "indicadores_respaldan": [
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)",
+        "Employment in services (% of total employment)"
+      ],
+      "correlaciones_relevantes": [
+        "Internet users vs Employment in services",
+        "Mobile subscriptions vs Employment in services"
+      ],
+      "justificacion": "Aunque la noticia se centra en un caso puntual de brecha de datos, el tema subyacente es la relación entre digitalización y empleo en servicios. Los indicadores disponibles permiten explorar si los países más digitalizados tienen una mayor participación del empleo en servicios, lo que sugiere mayor exposición pero también potencial resiliencia.",
+      "pregunta": "¿Los países latinoamericanos con mayor penetración de internet y suscripciones móviles presentan una mayor participación del empleo en servicios?",
+      "hipotesis": "Una mayor penetración de internet y suscripciones móviles se asocia positivamente con la participación del empleo en servicios en América Latina.",
+      "keywords_en": "digitalization employment services Latin America internet penetration mobile subscriptions"
+    },
+    {
+      "titulo": "Riqueza concentrada y su relación con la inversión extranjera directa neta",
+      "noticia_inspiradora": "Billionaire numbers and wealth on rise, Swiss bank finds",
+      "afirmacion_noticia": "El aumento del número de multimillonarios y la acumulación de riqueza podrían estar vinculados a mayores flujos de inversión extranjera directa en la región.",
+      "verificable_con_datos": "Se pueden analizar la relación entre la concentración de riqueza (proxy: Gini index) y la entrada de IED neta (% del PIB). No se dispone de datos directos de número de multimillonarios, por lo que esa parte queda fuera de alcance.",
+      "indicadores_respaldan": [
+        "Gini index",
+        "Foreign direct investment, net inflows (% of GDP)"
+      ],
+      "correlaciones_relevantes": [
+        "Gini index vs FDI net inflows",
+        "GDP per capita vs FDI net inflows"
+      ],
+      "justificacion": "La noticia menciona la expansión de la riqueza extrema; el Gini index es el mejor indicador disponible para medir desigualdad de ingresos/riqueza. Relacionarlo con IED permite evaluar si la concentración de riqueza atrae o desalienta inversión extranjera.",
+      "pregunta": "¿Existe una relación significativa entre la desigualdad medida por el Gini index y la proporción de IED neta sobre el PIB en los países latinoamericanos?",
+      "hipotesis": "Los países con mayor desigualdad (Gini index más alto) presentan menores flujos de IED neta (% del PIB) en América Latina.",
+      "keywords_en": "Gini index foreign direct investment inequality Latin America"
+    },
+    {
+      "titulo": "Impacto de la digitalización en la productividad manufacturera y el crecimiento del PIB",
+      "noticia_inspiradora": "Billionaire numbers and wealth on rise, Swiss bank finds",
+      "afirmacion_noticia": "El crecimiento de la riqueza se relaciona con una economía más digital y con sectores manufactureros más productivos.",
+      "verificable_con_datos": "Se pueden cruzar indicadores de digitalización (Internet users %, Mobile cellular subscriptions) con Manufacturing, value added (% of GDP) y GDP growth (annual %). No hay datos directos de riqueza de multimillonarios, por lo que esa parte queda fuera.",
+      "indicadores_respaldan": [
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)",
+        "Manufacturing, value added (% of GDP)",
+        "GDP growth (annual %)"
+      ],
+      "correlaciones_relevantes": [
+        "Internet users vs Manufacturing value added",
+        "Mobile subscriptions vs Manufacturing value added",
+        "Manufacturing value added vs GDP growth"
+      ],
+      "justificacion": "La noticia sugiere una conexión entre riqueza y sectores productivos. Los indicadores permiten evaluar si la digitalización está vinculada a una mayor participación manufacturera y a un mayor crecimiento del PIB, ofreciendo un ángulo económico‑tecnológico.",
+      "pregunta": "¿Los países latinoamericanos con mayor penetración de internet y suscripciones móviles presentan una mayor participación de la manufactura en el PIB y mayores tasas de crecimiento económico?",
+      "hipotesis": "Una mayor digitalización se asocia positivamente con la participación de la manufactura en el PIB y con un mayor crecimiento anual del PIB en América Latina.",
+      "keywords_en": "digitalization manufacturing value added GDP growth Latin America"
+    }
+  ],
+  "reviewDecision": {
+    "datos_correctos": true,
+    "detalle_datos": "El paper reproduce fielmente los porcentajes de IED, índices de Gini, correlaciones y tendencias reportados en los datos reales y resultados estadísticos. No se encontraron discrepancias ni cifras no respaldadas por la fuente autorizada.",
+    "datos_inventados": [],
+    "estructura_ok": true,
+    "coherencia_ok": true,
+    "correcciones": [],
+    "datos_faltantes": null,
+    "veredicto": "APROBADO",
+    "feedback": null,
+    "causal_check": {
+      "hard": 0,
+      "soft": 0
+    },
+    "number_check": {
+      "checked": 67,
+      "invented": 0
+    }
+  },
+  "qaDecision": {
+    "veredicto": "APROBADO",
+    "checklist": {
+      "estructura_ok": true,
+      "resumen_ok": true,
+      "bibliografia_ok": true,
+      "citas_apa_ok": true,
+      "coherencia_ok": true,
+      "datos_verificados": true,
+      "tono_academico": true,
+      "extension_ok": true
+    },
+    "palabras": 2150,
+    "issues": [],
+    "causal_check": {
+      "hard": 0,
+      "soft": 0
+    },
+    "number_check": {
+      "checked": 67,
+      "invented": 0
+    }
+  },
+  "editorial": "¿Y si la brecha que separa a los más ricos de los más pobres también decidiera cuánto dinero extranjero entra en un país? Esa pregunta surgió cuando un banco suizo reveló que los multimillonarios están acumulando más riqueza. Pensé que, tal vez, en América Latina los países con mayor desigualdad recibirían menos inversiones extranjeras netas.\n\nAl revisar los datos, la historia no es sencilla. En Costa Rica, cuando la desigualdad sube, la entrada de capital extranjero tiende a bajar un poco. Pero en Brasil y Ecuador, el patrón se vuelve al revés: a mayor desigualdad, mayor flujo de inversiones. En Colombia y México, los números se mantienen bastante estables, sin un claro movimiento en ninguna dirección. México, sin embargo, muestra una relación muy fuerte: cuando la brecha aumenta, el dinero extranjero se dispara casi por completo. En Panamá y Argentina, los cambios son tan leves que parecen ser solo ruido.\n\nEn resumen, la idea de que “más desigualdad = menos inversión extranjera” no se sostiene de forma consistente. Los datos son mixtos y a veces contradictorios, lo que sugiere que otros factores, quizá políticos o económicos, están influyendo más que la desigualdad por sí sola. No se confirma la hipótesis, y la realidad parece más compleja de lo que la pregunta inicial insinuaba.",
+  "sample": {
+    "countries": [
+      "BRA",
+      "COL",
+      "CRI",
+      "DOM",
+      "ECU"
+    ],
+    "indicators": [
+      "Gini index",
+      "Foreign direct investment, net inflows (% of GDP)"
+    ]
+  },
+  "dataSources": {
+    "source": "World Bank API",
+    "url": "https://api.worldbank.org",
+    "indicators": 30,
+    "countries": 13,
+    "latestYear": 2024
+  },
+  "computeResults": {
+    "chartsDir": "2026-12-04-20-30",
+    "regression": null,
+    "correlations": 11,
+    "significantCorrelations": []
+  },
+  "truncations": [
+    {
+      "stage": "WRITE:analisis_cierre",
+      "model": "openai/gpt-oss-120b",
+      "before": 5627,
+      "after": 4469,
+      "cutChars": 3402
+    },
+    {
+      "stage": "REVIEW",
+      "model": "openai/gpt-oss-120b",
+      "before": 7690,
+      "after": 5397,
+      "cutChars": 6858
+    },
+    {
+      "stage": "WRITE:analisis_cierre",
+      "model": "openai/gpt-oss-120b",
+      "before": 5570,
+      "after": 4488,
+      "cutChars": 3292
+    },
+    {
+      "stage": "REVIEW",
+      "model": "openai/gpt-oss-120b",
+      "before": 7436,
+      "after": 4908,
+      "cutChars": 7801
+    }
+  ],
+  "elapsed": 307.7
+}

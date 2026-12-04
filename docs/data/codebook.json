@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T14:56:24+00:00",
+  "generated": "2026-12-04T20:35:17+00:00",
   "window": {
     "from": 2015,
     "to": 2024
@@ -9,7 +9,7 @@
     "countries": 13,
     "series": 387,
     "observations": 3629,
-    "papers": 49
+    "papers": 50
   },
   "countries": [
     {
@@ -66,6 +66,26 @@
     }
   ],
   "papers": [
+    {
+      "date": "2026-12-04",
+      "file": "2026-12-04_riqueza-concentrada-y-su-relaci-n-con-la.md",
+      "topic": "Riqueza concentrada y su relación con la inversión extranjera directa neta",
+      "sample_countries": [
+        "BRA",
+        "COL",
+        "CRI",
+        "DOM",
+        "ECU"
+      ],
+      "sample_indicators": [
+        "Gini index",
+        "Foreign direct investment, net inflows (% of GDP)"
+      ],
+      "indicators": [
+        "Gini index",
+        "Foreign direct investment, net inflows (% of GDP)"
+      ]
+    },
     {
       "date": "2026-12-03",
       "file": "2026-12-03_relaci-n-entre-la-expansi-n-del-turismo-.md",
@@ -127,10 +147,10 @@
         "Foreign direct investment, net inflows (% of GDP)"
       ],
       "indicators": [
+        "Foreign direct investment, net inflows (% of GDP)",
         "Internet users (% of population)",
         "Mobile cellular subscriptions (per 100 people)",
-        "Manufacturing, value added (% of GDP)",
-        "Foreign direct investment, net inflows (% of GDP)"
+        "Manufacturing, value added (% of GDP)"
       ]
     },
     {
@@ -336,9 +356,9 @@
         "Gini index"
       ],
       "indicators": [
+        "Gini index",
         "Current health expenditure (% of GDP)",
-        "Life expectancy at birth (years)",
-        "Gini index"
+        "Life expectancy at birth (years)"
       ]
     },
     {
@@ -1596,6 +1616,11 @@
           "n_observations_expected": 130,
           "papers": [
             {
+              "date": "2026-12-04",
+              "file": "2026-12-04_riqueza-concentrada-y-su-relaci-n-con-la.md",
+              "topic": "Riqueza concentrada y su relación con la inversión extranjera directa neta"
+            },
+            {
               "date": "2026-11-28",
               "file": "2026-11-28_impacto-de-la-digitalizaci-n-y-la-invers.md",
               "topic": "Impacto de la digitalización y la inversión tecnológica en la atracción de inversión extranjera directa en América Latina"
@@ -2750,6 +2775,11 @@
           "n_observations": 98,
           "n_observations_expected": 120,
           "papers": [
+            {
+              "date": "2026-12-04",
+              "file": "2026-12-04_riqueza-concentrada-y-su-relaci-n-con-la.md",
+              "topic": "Riqueza concentrada y su relación con la inversión extranjera directa neta"
+            },
             {
               "date": "2026-11-14",
               "file": "2026-11-14_relaci-n-entre-digitalizaci-n--sector-se.md",
