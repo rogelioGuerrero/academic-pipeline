@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T20:35:17+00:00",
+  "generated": "2026-12-05T20:10:06+00:00",
   "window": {
     "from": 2015,
     "to": 2024
@@ -9,7 +9,7 @@
     "countries": 13,
     "series": 387,
     "observations": 3629,
-    "papers": 50
+    "papers": 51
   },
   "countries": [
     {
@@ -66,6 +66,28 @@
     }
   ],
   "papers": [
+    {
+      "date": "2026-12-05",
+      "file": "2026-12-05_efectos-de-la-represi-n-de-pandillas-en-.md",
+      "topic": "Efectos de la represión de pandillas en la actividad económica de El Salvador",
+      "sample_countries": [
+        "BRA",
+        "COL",
+        "CRI",
+        "DOM",
+        "ECU"
+      ],
+      "sample_indicators": [
+        "GDP growth (annual %)",
+        "Youth unemployment (% of labor force 15-24)",
+        "Gini index"
+      ],
+      "indicators": [
+        "GDP growth (annual %)",
+        "Youth unemployment (% of labor force 15-24)",
+        "Gini index"
+      ]
+    },
     {
       "date": "2026-12-04",
       "file": "2026-12-04_riqueza-concentrada-y-su-relaci-n-con-la.md",
@@ -273,8 +295,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "Trade (% of GDP)",
-        "GDP growth (annual %)"
+        "GDP growth (annual %)",
+        "Trade (% of GDP)"
       ]
     },
     {
@@ -293,8 +315,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "Trade (% of GDP)",
-        "GDP growth (annual %)"
+        "GDP growth (annual %)",
+        "Trade (% of GDP)"
       ]
     },
     {
@@ -313,8 +335,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "Foreign direct investment, net inflows (% of GDP)",
-        "GDP growth (annual %)"
+        "GDP growth (annual %)",
+        "Foreign direct investment, net inflows (% of GDP)"
       ]
     },
     {
@@ -377,8 +399,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "Foreign direct investment, net inflows (% of GDP)",
-        "GDP growth (annual %)"
+        "GDP growth (annual %)",
+        "Foreign direct investment, net inflows (% of GDP)"
       ]
     },
     {
@@ -464,9 +486,9 @@
         "Trade (% of GDP)"
       ],
       "indicators": [
+        "GDP growth (annual %)",
         "Foreign direct investment, net inflows (% of GDP)",
-        "Trade (% of GDP)",
-        "GDP growth (annual %)"
+        "Trade (% of GDP)"
       ]
     },
     {
@@ -566,8 +588,8 @@
         "Youth unemployment (% of labor force 15-24)"
       ],
       "indicators": [
-        "Youth unemployment (% of labor force 15-24)",
         "GDP growth (annual %)",
+        "Youth unemployment (% of labor force 15-24)",
         "Poverty headcount ratio at $2.15 a day (2017 PPP, % of population)"
       ]
     },
@@ -588,8 +610,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "Internet users (% of population)",
         "GDP growth (annual %)",
+        "Internet users (% of population)",
         "Personal remittances received (current US$)"
       ]
     },
@@ -669,8 +691,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "Trade (% of GDP)",
-        "GDP growth (annual %)"
+        "GDP growth (annual %)",
+        "Trade (% of GDP)"
       ]
     },
     {
@@ -690,8 +712,8 @@
         "Trade (% of GDP)"
       ],
       "indicators": [
-        "Trade (% of GDP)",
         "GDP growth (annual %)",
+        "Trade (% of GDP)",
         "GDP per capita (current US$)"
       ]
     },
@@ -956,9 +978,9 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
+        "GDP growth (annual %)",
         "Manufacturing, value added (% of GDP)",
-        "Trade (% of GDP)",
-        "GDP growth (annual %)"
+        "Trade (% of GDP)"
       ]
     },
     {
@@ -1032,9 +1054,9 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
+        "GDP growth (annual %)",
         "Manufacturing, value added (% of GDP)",
-        "Trade (% of GDP)",
-        "GDP growth (annual %)"
+        "Trade (% of GDP)"
       ]
     },
     {
@@ -1054,8 +1076,8 @@
         "Manufacturing, value added (% of GDP)"
       ],
       "indicators": [
-        "Manufacturing, value added (% of GDP)",
         "GDP growth (annual %)",
+        "Manufacturing, value added (% of GDP)",
         "Electric power consumption (kWh per capita)"
       ]
     },
@@ -1523,6 +1545,11 @@
           "n_observations_expected": 130,
           "papers": [
             {
+              "date": "2026-12-05",
+              "file": "2026-12-05_efectos-de-la-represi-n-de-pandillas-en-.md",
+              "topic": "Efectos de la represión de pandillas en la actividad económica de El Salvador"
+            },
+            {
               "date": "2026-12-03",
               "file": "2026-12-03_relaci-n-entre-la-expansi-n-del-turismo-.md",
               "topic": "Relación entre la expansión del turismo internacional y la generación de empleo juvenil en América Latina"
@@ -1701,6 +1728,11 @@
           "n_observations": 130,
           "n_observations_expected": 130,
           "papers": [
+            {
+              "date": "2026-12-05",
+              "file": "2026-12-05_efectos-de-la-represi-n-de-pandillas-en-.md",
+              "topic": "Efectos de la represión de pandillas en la actividad económica de El Salvador"
+            },
             {
               "date": "2026-11-19",
               "file": "2026-11-19_reconsideraci-n-de-myanmar-de-la-relaci-.md",
@@ -2775,6 +2807,11 @@
           "n_observations": 98,
           "n_observations_expected": 120,
           "papers": [
+            {
+              "date": "2026-12-05",
+              "file": "2026-12-05_efectos-de-la-represi-n-de-pandillas-en-.md",
+              "topic": "Efectos de la represión de pandillas en la actividad económica de El Salvador"
+            },
             {
               "date": "2026-12-04",
               "file": "2026-12-04_riqueza-concentrada-y-su-relaci-n-con-la.md",
