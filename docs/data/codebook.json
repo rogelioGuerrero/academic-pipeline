@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T20:10:06+00:00",
+  "generated": "2026-12-06T20:05:58+00:00",
   "window": {
     "from": 2015,
     "to": 2024
@@ -9,7 +9,7 @@
     "countries": 13,
     "series": 387,
     "observations": 3629,
-    "papers": 51
+    "papers": 52
   },
   "countries": [
     {
@@ -67,6 +67,28 @@
   ],
   "papers": [
     {
+      "date": "2026-12-06",
+      "file": "2026-12-06_efectos-de-la-inseguridad-y-violencia-en.md",
+      "topic": "Efectos de la inseguridad y violencia en la atracción de inversión extranjera directa en la región",
+      "sample_countries": [
+        "ARG",
+        "BRA",
+        "CHL",
+        "COL",
+        "CRI"
+      ],
+      "sample_indicators": [
+        "Foreign direct investment, net inflows (% of GDP)",
+        "GDP growth (annual %)",
+        "Trade (% of GDP)"
+      ],
+      "indicators": [
+        "Foreign direct investment, net inflows (% of GDP)",
+        "GDP growth (annual %)",
+        "Trade (% of GDP)"
+      ]
+    },
+    {
       "date": "2026-12-05",
       "file": "2026-12-05_efectos-de-la-represi-n-de-pandillas-en-.md",
       "topic": "Efectos de la represión de pandillas en la actividad económica de El Salvador",
@@ -104,8 +126,8 @@
         "Foreign direct investment, net inflows (% of GDP)"
       ],
       "indicators": [
-        "Gini index",
-        "Foreign direct investment, net inflows (% of GDP)"
+        "Foreign direct investment, net inflows (% of GDP)",
+        "Gini index"
       ]
     },
     {
@@ -335,8 +357,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "GDP growth (annual %)",
-        "Foreign direct investment, net inflows (% of GDP)"
+        "Foreign direct investment, net inflows (% of GDP)",
+        "GDP growth (annual %)"
       ]
     },
     {
@@ -399,8 +421,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "GDP growth (annual %)",
-        "Foreign direct investment, net inflows (% of GDP)"
+        "Foreign direct investment, net inflows (% of GDP)",
+        "GDP growth (annual %)"
       ]
     },
     {
@@ -486,8 +508,8 @@
         "Trade (% of GDP)"
       ],
       "indicators": [
-        "GDP growth (annual %)",
         "Foreign direct investment, net inflows (% of GDP)",
+        "GDP growth (annual %)",
         "Trade (% of GDP)"
       ]
     },
@@ -979,8 +1001,8 @@
       ],
       "indicators": [
         "GDP growth (annual %)",
-        "Manufacturing, value added (% of GDP)",
-        "Trade (% of GDP)"
+        "Trade (% of GDP)",
+        "Manufacturing, value added (% of GDP)"
       ]
     },
     {
@@ -1055,8 +1077,8 @@
       ],
       "indicators": [
         "GDP growth (annual %)",
-        "Manufacturing, value added (% of GDP)",
-        "Trade (% of GDP)"
+        "Trade (% of GDP)",
+        "Manufacturing, value added (% of GDP)"
       ]
     },
     {
@@ -1643,6 +1665,11 @@
           "n_observations_expected": 130,
           "papers": [
             {
+              "date": "2026-12-06",
+              "file": "2026-12-06_efectos-de-la-inseguridad-y-violencia-en.md",
+              "topic": "Efectos de la inseguridad y violencia en la atracción de inversión extranjera directa en la región"
+            },
+            {
               "date": "2026-12-04",
               "file": "2026-12-04_riqueza-concentrada-y-su-relaci-n-con-la.md",
               "topic": "Riqueza concentrada y su relación con la inversión extranjera directa neta"
@@ -1728,6 +1755,11 @@
           "n_observations": 130,
           "n_observations_expected": 130,
           "papers": [
+            {
+              "date": "2026-12-06",
+              "file": "2026-12-06_efectos-de-la-inseguridad-y-violencia-en.md",
+              "topic": "Efectos de la inseguridad y violencia en la atracción de inversión extranjera directa en la región"
+            },
             {
               "date": "2026-12-05",
               "file": "2026-12-05_efectos-de-la-represi-n-de-pandillas-en-.md",
@@ -2148,6 +2180,11 @@
           "n_observations": 130,
           "n_observations_expected": 130,
           "papers": [
+            {
+              "date": "2026-12-06",
+              "file": "2026-12-06_efectos-de-la-inseguridad-y-violencia-en.md",
+              "topic": "Efectos de la inseguridad y violencia en la atracción de inversión extranjera directa en la región"
+            },
             {
               "date": "2026-11-24",
               "file": "2026-11-24_efectos-macroecon-micos-de-la-captura-de.md",

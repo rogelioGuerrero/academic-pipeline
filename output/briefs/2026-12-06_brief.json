@@ -1,0 +1,91 @@
+{
+  "suggestions": [
+    {
+      "titulo": "Impacto de la digitalización en el empleo de servicios y la vulnerabilidad laboral juvenil en América Latina",
+      "noticia_inspiradora": "Why bitcoin and crypto are falling due to cybersecurity scare",
+      "afirmacion_noticia": "La alerta de ciberseguridad sobre criptomonedas sugiere que los riesgos digitales pueden afectar la confianza y la actividad en sectores tecnológicos.",
+      "verificable_con_datos": "Se puede verificar si mayor digitalización (Internet users, Mobile cellular subscriptions) está asociada a mayor empleo en servicios y menor tasa de NEET; no se pueden medir directamente los efectos de la caída de criptomonedas ni la percepción de riesgo.",
+      "indicadores_respaldan": [
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)",
+        "Employment in services (% of total employment)",
+        "Share of youth not in education, employment or training (NEET, % of youth population)",
+        "Youth unemployment (% of labor force 15-24)"
+      ],
+      "correlaciones_relevantes": [
+        "Internet users ↔ Employment in services",
+        "Mobile cellular subscriptions ↔ Employment in services",
+        "Employment in services ↔ Youth unemployment",
+        "Employment in services ↔ NEET"
+      ],
+      "justificacion": "La noticia trata de ciberseguridad y criptomonedas, un fenómeno digital. El dominio más cercano disponible es la digitalización (Internet y móvil) y su relación con el mercado laboral, que cuenta con indicadores claros en el catálogo.",
+      "pregunta": "¿Los países latinoamericanos con mayor nivel de digitalización presentan mayor participación del empleo en servicios y menores tasas de desempleo juvenil y NEET?",
+      "hipotesis": "Un mayor nivel de digitalización (más usuarios de Internet y suscripciones móviles) está positivamente correlacionado con una mayor participación del empleo en servicios y negativamente correlacionado con la tasa de desempleo juvenil y la proporción de NEET.",
+      "keywords_en": "digitalization employment services youth unemployment NEET Latin America"
+    },
+    {
+      "titulo": "Efectos de la inseguridad y violencia en la atracción de inversión extranjera directa en la región",
+      "noticia_inspiradora": "Ethiopia’s new constitution puts Abiy Ahmed in the presidency, but its quieter changes may matter more",
+      "afirmacion_noticia": "Los cambios constitucionales que fortalecen el poder ejecutivo pueden percibirse como aumento de estabilidad política, lo que potencialmente atrae inversión extranjera.",
+      "verificable_con_datos": "Se puede medir la relación entre indicadores de estabilidad política (no disponibles) y la IED neta; sin embargo, podemos usar la variable de conflicto bélico como proxy (presencia de noticias de violencia) y comparar con IED neta. No se pueden medir directamente los cambios constitucionales.",
+      "indicadores_respaldan": [
+        "Foreign direct investment, net inflows (% of GDP)",
+        "GDP growth (annual %)",
+        "Trade (% of GDP)"
+      ],
+      "correlaciones_relevantes": [
+        "IED net inflows ↔ GDP growth",
+        "IED net inflows ↔ Trade"
+      ],
+      "justificacion": "Aunque la noticia es política, el vínculo más directo con los datos es la posible repercusión de la estabilidad institucional en la IED, que sí disponemos de indicadores para analizar.",
+      "pregunta": "¿Los países latinoamericanos que experimentan cambios institucionales percibidos como aumento de estabilidad presentan mayores flujos de IED neta como porcentaje del PIB?",
+      "hipotesis": "Los países con indicadores de mayor estabilidad institucional (inferidos por ausencia de conflictos reportados) muestran mayores ingresos de IED neta (% del PIB).",
+      "keywords_en": "institutional stability foreign direct investment Latin America"
+    },
+    {
+      "titulo": "Relación entre la expansión del sector manufacturero y la adopción de tecnología en América Latina",
+      "noticia_inspiradora": "Why bitcoin and crypto are falling due to cybersecurity scare",
+      "afirmacion_noticia": "El temor a ciberataques en el sector financiero indica una mayor exposición de economías digitalizadas a riesgos tecnológicos.",
+      "verificable_con_datos": "Podemos evaluar si países con mayor valor agregado manufacturero y mayor digitalización (Internet, móvil) reciben más IED; no podemos medir directamente la exposición a ciberataques en la manufactura.",
+      "indicadores_respaldan": [
+        "Manufacturing, value added (% of GDP)",
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)",
+        "Foreign direct investment, net inflows (% of GDP)"
+      ],
+      "correlaciones_relevantes": [
+        "Manufacturing value added ↔ IED net inflows",
+        "Internet users ↔ IED net inflows",
+        "Mobile subscriptions ↔ IED net inflows"
+      ],
+      "justificacion": "La noticia sugiere riesgos tecnológicos; el puente más sólido con los datos es la relación entre digitalización, manufactura y atracción de IED, tema ya explorado pero con enfoque ampliado a la manufactura.",
+      "pregunta": "¿Los países latinoamericanos con mayor participación de la manufactura en el PIB y mayor nivel de digitalización atraen más IED neta (% del PIB)?",
+      "hipotesis": "Una mayor participación de la manufactura y mayor nivel de digitalización están positivamente asociados con mayores flujos de IED neta (% del PIB).",
+      "keywords_en": "manufacturing digitalization foreign direct investment Latin America"
+    },
+    {
+      "titulo": "Impacto de la urbanización en el gasto público de salud y la esperanza de vida en Chile",
+      "noticia_inspiradora": "US military executes Fort Hood shooter by firing squad",
+      "afirmacion_noticia": "Aunque la noticia es de seguridad, sugiere que la inversión en seguridad pública puede reflejarse en otros ámbitos de gasto público, como salud.",
+      "verificable_con_datos": "Podemos verificar la relación entre urban population y current health expenditure (ya confirmada) y su efecto en life expectancy; no hay datos sobre gasto en seguridad.",
+      "indicadores_respaldan": [
+        "Urban population (% of total)",
+        "Current health expenditure (% of GDP)",
+        "Life expectancy at birth (years)"
+      ],
+      "correlaciones_relevantes": [
+        "Urban population ↔ Current health expenditure",
+        "Current health expenditure ↔ Life expectancy"
+      ],
+      "justificacion": "Los datos existentes ya muestran una correlación fuerte entre urbanización y gasto en salud en Chile; podemos ampliar analizando si esa relación se traduce en mayor esperanza de vida.",
+      "pregunta": "¿En Chile, el mayor grado de urbanización está asociado a mayores gastos en salud y, a su vez, a una mayor esperanza de vida?",
+      "hipotesis": "Un mayor porcentaje de población urbana está positivamente relacionado con un mayor gasto en salud (% del PIB) y con una mayor esperanza de vida al nacer.",
+      "keywords_en": "urbanization health expenditure life expectancy Chile"
+    }
+  ],
+  "topic": "Impacto de la digitalización en el empleo de servicios y la vulnerabilidad laboral juvenil en América Latina",
+  "angle": "Analizar cómo los niveles de digitalización (acceso a Internet y suscripciones móviles) influyen en la estructura del empleo de servicios y en la reducción del desempleo juvenil y la población NEET, utilizando correlaciones entre indicadores macroeconómicos disponibles.",
+  "pregunta": "¿Los países latinoamericanos con mayor nivel de digitalización presentan mayor participación del empleo en servicios y menores tasas de desempleo juvenil y NEET?",
+  "hipotesis": "Un mayor nivel de digitalización está asociado a una mayor participación del empleo en servicios y a menores tasas de desempleo juvenil y de población NEET en América Latina.",
+  "keywords_en": "digitalization services employment youth unemployment NEET Latin America"
+}

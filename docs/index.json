@@ -1,5 +1,50 @@
 [
   {
+    "file": "2026-12-06_efectos-de-la-inseguridad-y-violencia-en.md",
+    "date": "2026-12-06",
+    "topic": "Efectos de la inseguridad y violencia en la atracción de inversión extranjera directa en la región",
+    "nodes": 7,
+    "mode": "suggest",
+    "review": "APROBADO",
+    "qa": "APROBADO",
+    "image": "https://images.theconversation.com/files/776275/original/file-20261204-62-p8hhyg.jpg?ixlib=rb-4.1.1&rect=0%2C31%2C1024%2C512&q=45&auto=format&w=1356&h=668&fit=crop",
+    "section": "Política",
+    "news_url": "https://theconversation.com/ethiopias-new-constitution-puts-abiy-ahmed-in-the-presidency-but-its-quieter-changes-may-matter-more-298400",
+    "pregunta": "¿Los países latinoamericanos que experimentan cambios institucionales percibidos como aumento de estabilidad presentan mayores flujos de IED neta como porcentaje del PIB?",
+    "editorial": "¿Si los países latinoamericanos que parecen más estables atraen más inversión extranjera? Esa pregunta surgió al leer la noticia sobre la nueva constitución de Etiopía, que coloca al presidente en un papel más sólido y, según algunos, sugiere que cambios tranquilos pueden ser más importantes que los grandes golpes de estado.  \n\nAl mirar los datos de los diez países de la región, el panorama no es tan claro. Cuando el crecimiento del PIB se dispara, la entrada de capital extranjero no se dispara de forma consistente; en algunos casos el aumento es apenas un parpadeo y en otros no se ve nada. Lo mismo pasa con el comercio: en ciertos años un mayor intercambio no se traduce en más flujos netos de inversión.  \n\nSin embargo, cuando se analiza cada país a lo largo del tiempo, una señal más fuerte emerge: los que logran mantener el comercio estable tienden a recibir más dinero de inversores extranjeros. En otras palabras, la estabilidad que se mide por la ausencia de conflictos parece ayudar, pero solo cuando se ve dentro de cada nación, no cuando se compara entre ellas.  \n\nEn definitiva, la idea de que la estabilidad institucional garantiza una mayor inversión extranjera no se confirma de forma firme. Los datos muestran una mezcla de resultados, y la relación parece más compleja de lo que la pregunta inicial sugería.",
+    "charts": "2026-12-06-20-03",
+    "figs": [
+      "fig10_panels.png",
+      "fig11_anomaly.png",
+      "fig1_trends.png",
+      "fig2_correlation.png",
+      "fig3_regression.png",
+      "fig4_countries.png",
+      "fig5_forest.png",
+      "fig6_heatmap.png",
+      "fig7_boxplot.png",
+      "fig8_bootdist.png",
+      "fig9_residuals.png"
+    ],
+    "truncations": [
+      {
+        "stage": "WRITE:analisis_cierre",
+        "model": "openai/gpt-oss-120b",
+        "before": 6477,
+        "after": 4531,
+        "cutChars": 5649
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 8577,
+        "after": 4964,
+        "cutChars": 10691
+      }
+    ],
+    "ts": "2026-12-06T20:05:49.927Z"
+  },
+  {
     "file": "2026-12-05_efectos-de-la-represi-n-de-pandillas-en-.md",
     "date": "2026-12-05",
     "topic": "Efectos de la represión de pandillas en la actividad económica de El Salvador",

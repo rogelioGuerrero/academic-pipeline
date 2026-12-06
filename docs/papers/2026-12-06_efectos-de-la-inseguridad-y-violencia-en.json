@@ -1,0 +1,212 @@
+{
+  "generated": "2026-12-06T20:05:49.927Z",
+  "topic": "Efectos de la inseguridad y violencia en la atracción de inversión extranjera directa en la región",
+  "angle": "Aunque la noticia es política, el vínculo más directo con los datos es la posible repercusión de la estabilidad institucional en la IED, que sí disponemos de indicadores para analizar.",
+  "nodes": [
+    "FETCH",
+    "SUGGEST",
+    "COMPUTE",
+    "WRITE",
+    "REVIEW",
+    "APPROVE"
+  ],
+  "iterations": {
+    "rewrite": 0,
+    "edit": 0
+  },
+  "pregunta": "¿Los países latinoamericanos que experimentan cambios institucionales percibidos como aumento de estabilidad presentan mayores flujos de IED neta como porcentaje del PIB?",
+  "hipotesis": "Los países con indicadores de mayor estabilidad institucional (inferidos por ausencia de conflictos reportados) muestran mayores ingresos de IED neta (% del PIB).",
+  "inspiringNews": {
+    "title": "Ethiopia’s new constitution puts Abiy Ahmed in the presidency, but its quieter changes may matter more",
+    "url": "https://theconversation.com/ethiopias-new-constitution-puts-abiy-ahmed-in-the-presidency-but-its-quieter-changes-may-matter-more-298400",
+    "source": "The Conversation Africa",
+    "section": "Política",
+    "image": "https://images.theconversation.com/files/776275/original/file-20261204-62-p8hhyg.jpg?ixlib=rb-4.1.1&rect=0%2C31%2C1024%2C512&q=45&auto=format&w=1356&h=668&fit=crop"
+  },
+  "suggestMode": "suggest",
+  "suggestions": [
+    {
+      "titulo": "Impacto de la digitalización en el empleo de servicios y la vulnerabilidad laboral juvenil en América Latina",
+      "noticia_inspiradora": "Why bitcoin and crypto are falling due to cybersecurity scare",
+      "afirmacion_noticia": "La alerta de ciberseguridad sobre criptomonedas sugiere que los riesgos digitales pueden afectar la confianza y la actividad en sectores tecnológicos.",
+      "verificable_con_datos": "Se puede verificar si mayor digitalización (Internet users, Mobile cellular subscriptions) está asociada a mayor empleo en servicios y menor tasa de NEET; no se pueden medir directamente los efectos de la caída de criptomonedas ni la percepción de riesgo.",
+      "indicadores_respaldan": [
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)",
+        "Employment in services (% of total employment)",
+        "Share of youth not in education, employment or training (NEET, % of youth population)",
+        "Youth unemployment (% of labor force 15-24)"
+      ],
+      "correlaciones_relevantes": [
+        "Internet users ↔ Employment in services",
+        "Mobile cellular subscriptions ↔ Employment in services",
+        "Employment in services ↔ Youth unemployment",
+        "Employment in services ↔ NEET"
+      ],
+      "justificacion": "La noticia trata de ciberseguridad y criptomonedas, un fenómeno digital. El dominio más cercano disponible es la digitalización (Internet y móvil) y su relación con el mercado laboral, que cuenta con indicadores claros en el catálogo.",
+      "pregunta": "¿Los países latinoamericanos con mayor nivel de digitalización presentan mayor participación del empleo en servicios y menores tasas de desempleo juvenil y NEET?",
+      "hipotesis": "Un mayor nivel de digitalización (más usuarios de Internet y suscripciones móviles) está positivamente correlacionado con una mayor participación del empleo en servicios y negativamente correlacionado con la tasa de desempleo juvenil y la proporción de NEET.",
+      "keywords_en": "digitalization employment services youth unemployment NEET Latin America"
+    },
+    {
+      "titulo": "Efectos de la inseguridad y violencia en la atracción de inversión extranjera directa en la región",
+      "noticia_inspiradora": "Ethiopia’s new constitution puts Abiy Ahmed in the presidency, but its quieter changes may matter more",
+      "afirmacion_noticia": "Los cambios constitucionales que fortalecen el poder ejecutivo pueden percibirse como aumento de estabilidad política, lo que potencialmente atrae inversión extranjera.",
+      "verificable_con_datos": "Se puede medir la relación entre indicadores de estabilidad política (no disponibles) y la IED neta; sin embargo, podemos usar la variable de conflicto bélico como proxy (presencia de noticias de violencia) y comparar con IED neta. No se pueden medir directamente los cambios constitucionales.",
+      "indicadores_respaldan": [
+        "Foreign direct investment, net inflows (% of GDP)",
+        "GDP growth (annual %)",
+        "Trade (% of GDP)"
+      ],
+      "correlaciones_relevantes": [
+        "IED net inflows ↔ GDP growth",
+        "IED net inflows ↔ Trade"
+      ],
+      "justificacion": "Aunque la noticia es política, el vínculo más directo con los datos es la posible repercusión de la estabilidad institucional en la IED, que sí disponemos de indicadores para analizar.",
+      "pregunta": "¿Los países latinoamericanos que experimentan cambios institucionales percibidos como aumento de estabilidad presentan mayores flujos de IED neta como porcentaje del PIB?",
+      "hipotesis": "Los países con indicadores de mayor estabilidad institucional (inferidos por ausencia de conflictos reportados) muestran mayores ingresos de IED neta (% del PIB).",
+      "keywords_en": "institutional stability foreign direct investment Latin America"
+    },
+    {
+      "titulo": "Relación entre la expansión del sector manufacturero y la adopción de tecnología en América Latina",
+      "noticia_inspiradora": "Why bitcoin and crypto are falling due to cybersecurity scare",
+      "afirmacion_noticia": "El temor a ciberataques en el sector financiero indica una mayor exposición de economías digitalizadas a riesgos tecnológicos.",
+      "verificable_con_datos": "Podemos evaluar si países con mayor valor agregado manufacturero y mayor digitalización (Internet, móvil) reciben más IED; no podemos medir directamente la exposición a ciberataques en la manufactura.",
+      "indicadores_respaldan": [
+        "Manufacturing, value added (% of GDP)",
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)",
+        "Foreign direct investment, net inflows (% of GDP)"
+      ],
+      "correlaciones_relevantes": [
+        "Manufacturing value added ↔ IED net inflows",
+        "Internet users ↔ IED net inflows",
+        "Mobile subscriptions ↔ IED net inflows"
+      ],
+      "justificacion": "La noticia sugiere riesgos tecnológicos; el puente más sólido con los datos es la relación entre digitalización, manufactura y atracción de IED, tema ya explorado pero con enfoque ampliado a la manufactura.",
+      "pregunta": "¿Los países latinoamericanos con mayor participación de la manufactura en el PIB y mayor nivel de digitalización atraen más IED neta (% del PIB)?",
+      "hipotesis": "Una mayor participación de la manufactura y mayor nivel de digitalización están positivamente asociados con mayores flujos de IED neta (% del PIB).",
+      "keywords_en": "manufacturing digitalization foreign direct investment Latin America"
+    },
+    {
+      "titulo": "Impacto de la urbanización en el gasto público de salud y la esperanza de vida en Chile",
+      "noticia_inspiradora": "US military executes Fort Hood shooter by firing squad",
+      "afirmacion_noticia": "Aunque la noticia es de seguridad, sugiere que la inversión en seguridad pública puede reflejarse en otros ámbitos de gasto público, como salud.",
+      "verificable_con_datos": "Podemos verificar la relación entre urban population y current health expenditure (ya confirmada) y su efecto en life expectancy; no hay datos sobre gasto en seguridad.",
+      "indicadores_respaldan": [
+        "Urban population (% of total)",
+        "Current health expenditure (% of GDP)",
+        "Life expectancy at birth (years)"
+      ],
+      "correlaciones_relevantes": [
+        "Urban population ↔ Current health expenditure",
+        "Current health expenditure ↔ Life expectancy"
+      ],
+      "justificacion": "Los datos existentes ya muestran una correlación fuerte entre urbanización y gasto en salud en Chile; podemos ampliar analizando si esa relación se traduce en mayor esperanza de vida.",
+      "pregunta": "¿En Chile, el mayor grado de urbanización está asociado a mayores gastos en salud y, a su vez, a una mayor esperanza de vida?",
+      "hipotesis": "Un mayor porcentaje de población urbana está positivamente relacionado con un mayor gasto en salud (% del PIB) y con una mayor esperanza de vida al nacer.",
+      "keywords_en": "urbanization health expenditure life expectancy Chile"
+    }
+  ],
+  "reviewDecision": {
+    "datos_correctos": true,
+    "detalle_datos": "El paper reproduce fielmente los valores de crecimiento del PIB, comercio e IED regionales y por país, así como los resultados de la regresión OLS, la regresión de panel y las correlaciones con sus q‑values. No se hallan cifras que no aparezcan en los datos y resultados proporcionados.",
+    "datos_inventados": [],
+    "estructura_ok": true,
+    "coherencia_ok": true,
+    "correcciones": [],
+    "datos_faltantes": null,
+    "veredicto": "APROBADO",
+    "feedback": null,
+    "causal_check": {
+      "hard": 0,
+      "soft": 0
+    },
+    "number_check": {
+      "checked": 64,
+      "invented": 0
+    }
+  },
+  "qaDecision": {
+    "veredicto": "APROBADO",
+    "checklist": {
+      "estructura_ok": true,
+      "resumen_ok": true,
+      "bibliografia_ok": true,
+      "citas_apa_ok": true,
+      "coherencia_ok": true,
+      "datos_verificados": true,
+      "tono_academico": true,
+      "extension_ok": true
+    },
+    "palabras": 2008,
+    "issues": [],
+    "causal_check": {
+      "hard": 0,
+      "soft": 0
+    },
+    "number_check": {
+      "checked": 64,
+      "invented": 0
+    }
+  },
+  "editorial": "¿Si los países latinoamericanos que parecen más estables atraen más inversión extranjera? Esa pregunta surgió al leer la noticia sobre la nueva constitución de Etiopía, que coloca al presidente en un papel más sólido y, según algunos, sugiere que cambios tranquilos pueden ser más importantes que los grandes golpes de estado.  \n\nAl mirar los datos de los diez países de la región, el panorama no es tan claro. Cuando el crecimiento del PIB se dispara, la entrada de capital extranjero no se dispara de forma consistente; en algunos casos el aumento es apenas un parpadeo y en otros no se ve nada. Lo mismo pasa con el comercio: en ciertos años un mayor intercambio no se traduce en más flujos netos de inversión.  \n\nSin embargo, cuando se analiza cada país a lo largo del tiempo, una señal más fuerte emerge: los que logran mantener el comercio estable tienden a recibir más dinero de inversores extranjeros. En otras palabras, la estabilidad que se mide por la ausencia de conflictos parece ayudar, pero solo cuando se ve dentro de cada nación, no cuando se compara entre ellas.  \n\nEn definitiva, la idea de que la estabilidad institucional garantiza una mayor inversión extranjera no se confirma de forma firme. Los datos muestran una mezcla de resultados, y la relación parece más compleja de lo que la pregunta inicial sugería.",
+  "sample": {
+    "countries": [
+      "ARG",
+      "BRA",
+      "CHL",
+      "COL",
+      "CRI"
+    ],
+    "indicators": [
+      "Foreign direct investment, net inflows (% of GDP)",
+      "GDP growth (annual %)",
+      "Trade (% of GDP)"
+    ]
+  },
+  "dataSources": {
+    "source": "World Bank API",
+    "url": "https://api.worldbank.org",
+    "indicators": 30,
+    "countries": 13,
+    "latestYear": 2024
+  },
+  "computeResults": {
+    "chartsDir": "2026-12-06-20-03",
+    "regression": {
+      "r_squared": 0.089273435196213,
+      "n": 10
+    },
+    "correlations": 39,
+    "significantCorrelations": [
+      {
+        "x": "Foreign direct investment, net inflows (% of GDP) [CRI]",
+        "y": "Trade (% of GDP) [CRI]",
+        "r": 0.8874385344162695,
+        "p": 0.0006118354661090855,
+        "q": 0.023861583178254334,
+        "diff_r": 0.941458769952208,
+        "diff_p": 0.00015089430835110718,
+        "country": "CRI"
+      }
+    ]
+  },
+  "truncations": [
+    {
+      "stage": "WRITE:analisis_cierre",
+      "model": "openai/gpt-oss-120b",
+      "before": 6477,
+      "after": 4531,
+      "cutChars": 5649
+    },
+    {
+      "stage": "REVIEW",
+      "model": "openai/gpt-oss-120b",
+      "before": 8577,
+      "after": 4964,
+      "cutChars": 10691
+    }
+  ],
+  "elapsed": 184.6
+}
