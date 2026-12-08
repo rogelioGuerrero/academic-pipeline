@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T20:05:58+00:00",
+  "generated": "2026-12-08T01:39:58+00:00",
   "window": {
     "from": 2015,
     "to": 2024
@@ -9,7 +9,7 @@
     "countries": 13,
     "series": 387,
     "observations": 3629,
-    "papers": 52
+    "papers": 53
   },
   "countries": [
     {
@@ -66,6 +66,26 @@
     }
   ],
   "papers": [
+    {
+      "date": "2026-12-08",
+      "file": "2026-12-08_costos-de-medicamentos-glp-1-y-su-relaci.md",
+      "topic": "Costos de medicamentos GLP‑1 y su relación con el gasto público en salud",
+      "sample_countries": [
+        "CHL",
+        "COL",
+        "ARG",
+        "BRA",
+        "CRI"
+      ],
+      "sample_indicators": [
+        "Current health expenditure (% of GDP)",
+        "GDP per capita (current US$)"
+      ],
+      "indicators": [
+        "Current health expenditure (% of GDP)",
+        "GDP per capita (current US$)"
+      ]
+    },
     {
       "date": "2026-12-06",
       "file": "2026-12-06_efectos-de-la-inseguridad-y-violencia-en.md",
@@ -400,8 +420,8 @@
         "Gini index"
       ],
       "indicators": [
-        "Gini index",
         "Current health expenditure (% of GDP)",
+        "Gini index",
         "Life expectancy at birth (years)"
       ]
     },
@@ -734,9 +754,9 @@
         "Trade (% of GDP)"
       ],
       "indicators": [
+        "GDP per capita (current US$)",
         "GDP growth (annual %)",
-        "Trade (% of GDP)",
-        "GDP per capita (current US$)"
+        "Trade (% of GDP)"
       ]
     },
     {
@@ -823,10 +843,10 @@
         "GDP per capita (current US$)"
       ],
       "indicators": [
+        "GDP per capita (current US$)",
         "Internet users (% of population)",
         "Net migration (total people)",
-        "Personal remittances received (current US$)",
-        "GDP per capita (current US$)"
+        "Personal remittances received (current US$)"
       ]
     },
     {
@@ -1022,9 +1042,9 @@
         "GDP per capita (current US$)"
       ],
       "indicators": [
+        "GDP per capita (current US$)",
         "Internet users (% of population)",
-        "Personal remittances received (current US$)",
-        "GDP per capita (current US$)"
+        "Personal remittances received (current US$)"
       ]
     },
     {
@@ -1906,6 +1926,11 @@
           "n_observations": 130,
           "n_observations_expected": 130,
           "papers": [
+            {
+              "date": "2026-12-08",
+              "file": "2026-12-08_costos-de-medicamentos-glp-1-y-su-relaci.md",
+              "topic": "Costos de medicamentos GLP‑1 y su relación con el gasto público en salud"
+            },
             {
               "date": "2026-10-18",
               "file": "2026-10-18_relaci-n-entre-la-disminuci-n-de-la-defo.md",
@@ -3012,6 +3037,11 @@
           "n_observations": 119,
           "n_observations_expected": 130,
           "papers": [
+            {
+              "date": "2026-12-08",
+              "file": "2026-12-08_costos-de-medicamentos-glp-1-y-su-relaci.md",
+              "topic": "Costos de medicamentos GLP‑1 y su relación con el gasto público en salud"
+            },
             {
               "date": "2026-11-20",
               "file": "2026-11-20_impacto-de-la-expansi-n-de-la-cooperaci-.md",

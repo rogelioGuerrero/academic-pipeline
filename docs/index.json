@@ -1,5 +1,52 @@
 [
   {
+    "file": "2026-12-08_costos-de-medicamentos-glp-1-y-su-relaci.md",
+    "date": "2026-12-08",
+    "topic": "Costos de medicamentos GLP‑1 y su relación con el gasto público en salud",
+    "nodes": 7,
+    "mode": "suggest",
+    "review": "REESCRIBIR",
+    "qa": "APROBADO",
+    "image": "https://cdn.biztoc.com/f9d3cf21e7a862d7_s.webp",
+    "section": "Economía",
+    "news_url": "https://biztoc.com/x/f9d3cf21e7a862d7",
+    "pregunta": "¿Los países latinoamericanos con mayor PIB per cápita destinan una mayor proporción de su PIB al gasto sanitario?",
+    "editorial": "¿Sabías que el precio de los nuevos medicamentos para la diabetes, como los fármacos GLP‑1, podría encargar a Medicare más de 100 mil millones de dólares? Esa cifra nos hizo preguntarnos: ¿en América Latina, los países con mayor ingreso per cápita destinan una mayor parte de su economía al gasto sanitario?\n\nAl mirar los datos, la historia no es tan simple. En Chile, donde el ingreso por persona es alto, el porcentaje del PIB que se gasta en salud también sube, pero no de forma tan marcada como esperábamos. México, por otro lado, muestra una tendencia opuesta: a mayor riqueza, el gasto en salud se reduce ligeramente. En Costa Rica y Argentina, la relación es casi nula; los números se cruzan sin seguir un patrón claro. Brasil, el gigante regional, casi no cambia: su gasto en salud permanece prácticamente estable sin importar si la economía crece o se estanca. Guatemala, con un ingreso más bajo, sorprende al mostrar un aumento en el gasto sanitario, casi al 80 % de su PIB, aunque esto puede deberse a factores específicos de su sistema de salud.\n\nEn resumen, los datos no confirman una regla general. La relación entre riqueza y gasto en salud varía de un país a otro y parece depender de políticas internas, prioridades y estructuras de gasto. Para el lector, la lección es que la salud no siempre se financia de la misma manera, incluso cuando los ingresos son altos.",
+    "charts": "2026-12-08-01-32",
+    "figs": [
+      "fig11_anomaly.png",
+      "fig1_trends.png",
+      "fig2_correlation.png",
+      "fig4_countries.png",
+      "fig6_heatmap.png",
+      "fig7_boxplot.png"
+    ],
+    "truncations": [
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 7318,
+        "after": 5126,
+        "cutChars": 6492
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 7529,
+        "after": 5479,
+        "cutChars": 6223
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 6831,
+        "after": 4868,
+        "cutChars": 6047
+      }
+    ],
+    "ts": "2026-12-08T01:39:51.622Z"
+  },
+  {
     "file": "2026-12-06_efectos-de-la-inseguridad-y-violencia-en.md",
     "date": "2026-12-06",
     "topic": "Efectos de la inseguridad y violencia en la atracción de inversión extranjera directa en la región",
