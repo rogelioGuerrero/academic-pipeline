@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T01:39:58+00:00",
+  "generated": "2026-12-08T23:20:42+00:00",
   "window": {
     "from": 2015,
     "to": 2024
@@ -9,7 +9,7 @@
     "countries": 13,
     "series": 387,
     "observations": 3629,
-    "papers": 53
+    "papers": 54
   },
   "countries": [
     {
@@ -68,6 +68,28 @@
   "papers": [
     {
       "date": "2026-12-08",
+      "file": "2026-12-08_seguridad-mar-tima-y-su-efecto-en-la-inv.md",
+      "topic": "Seguridad marítima y su efecto en la inversión extranjera en el Caribe",
+      "sample_countries": [
+        "ARG",
+        "BRA",
+        "CHL",
+        "COL",
+        "CRI"
+      ],
+      "sample_indicators": [
+        "Foreign direct investment, net inflows (% of GDP)",
+        "Trade (% of GDP)",
+        "GDP growth (annual %)"
+      ],
+      "indicators": [
+        "Foreign direct investment, net inflows (% of GDP)",
+        "Trade (% of GDP)",
+        "GDP growth (annual %)"
+      ]
+    },
+    {
+      "date": "2026-12-08",
       "file": "2026-12-08_costos-de-medicamentos-glp-1-y-su-relaci.md",
       "topic": "Costos de medicamentos GLP‑1 y su relación con el gasto público en salud",
       "sample_countries": [
@@ -104,8 +126,8 @@
       ],
       "indicators": [
         "Foreign direct investment, net inflows (% of GDP)",
-        "GDP growth (annual %)",
-        "Trade (% of GDP)"
+        "Trade (% of GDP)",
+        "GDP growth (annual %)"
       ]
     },
     {
@@ -337,8 +359,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "GDP growth (annual %)",
-        "Trade (% of GDP)"
+        "Trade (% of GDP)",
+        "GDP growth (annual %)"
       ]
     },
     {
@@ -357,8 +379,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "GDP growth (annual %)",
-        "Trade (% of GDP)"
+        "Trade (% of GDP)",
+        "GDP growth (annual %)"
       ]
     },
     {
@@ -529,8 +551,8 @@
       ],
       "indicators": [
         "Foreign direct investment, net inflows (% of GDP)",
-        "GDP growth (annual %)",
-        "Trade (% of GDP)"
+        "Trade (% of GDP)",
+        "GDP growth (annual %)"
       ]
     },
     {
@@ -733,8 +755,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "GDP growth (annual %)",
-        "Trade (% of GDP)"
+        "Trade (% of GDP)",
+        "GDP growth (annual %)"
       ]
     },
     {
@@ -754,9 +776,9 @@
         "Trade (% of GDP)"
       ],
       "indicators": [
-        "GDP per capita (current US$)",
+        "Trade (% of GDP)",
         "GDP growth (annual %)",
-        "Trade (% of GDP)"
+        "GDP per capita (current US$)"
       ]
     },
     {
@@ -1020,8 +1042,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "GDP growth (annual %)",
         "Trade (% of GDP)",
+        "GDP growth (annual %)",
         "Manufacturing, value added (% of GDP)"
       ]
     },
@@ -1096,8 +1118,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "GDP growth (annual %)",
         "Trade (% of GDP)",
+        "GDP growth (annual %)",
         "Manufacturing, value added (% of GDP)"
       ]
     },
@@ -1685,6 +1707,11 @@
           "n_observations_expected": 130,
           "papers": [
             {
+              "date": "2026-12-08",
+              "file": "2026-12-08_seguridad-mar-tima-y-su-efecto-en-la-inv.md",
+              "topic": "Seguridad marítima y su efecto en la inversión extranjera en el Caribe"
+            },
+            {
               "date": "2026-12-06",
               "file": "2026-12-06_efectos-de-la-inseguridad-y-violencia-en.md",
               "topic": "Efectos de la inseguridad y violencia en la atracción de inversión extranjera directa en la región"
@@ -1775,6 +1802,11 @@
           "n_observations": 130,
           "n_observations_expected": 130,
           "papers": [
+            {
+              "date": "2026-12-08",
+              "file": "2026-12-08_seguridad-mar-tima-y-su-efecto-en-la-inv.md",
+              "topic": "Seguridad marítima y su efecto en la inversión extranjera en el Caribe"
+            },
             {
               "date": "2026-12-06",
               "file": "2026-12-06_efectos-de-la-inseguridad-y-violencia-en.md",
@@ -2205,6 +2237,11 @@
           "n_observations": 130,
           "n_observations_expected": 130,
           "papers": [
+            {
+              "date": "2026-12-08",
+              "file": "2026-12-08_seguridad-mar-tima-y-su-efecto-en-la-inv.md",
+              "topic": "Seguridad marítima y su efecto en la inversión extranjera en el Caribe"
+            },
             {
               "date": "2026-12-06",
               "file": "2026-12-06_efectos-de-la-inseguridad-y-violencia-en.md",

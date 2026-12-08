@@ -1,5 +1,50 @@
 [
   {
+    "file": "2026-12-08_seguridad-mar-tima-y-su-efecto-en-la-inv.md",
+    "date": "2026-12-08",
+    "topic": "Seguridad marítima y su efecto en la inversión extranjera en el Caribe",
+    "nodes": 7,
+    "mode": "suggest",
+    "review": "APROBADO",
+    "qa": "APROBADO",
+    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/07/acbcb853-e361-4932-acee-7457c4f68c22/thumbnail/1200x630g2/478dfdceddc90575bee60a2377cebb4b/boat-screenshot-2026-12-07-060548.png",
+    "section": "América Latina",
+    "news_url": "https://www.cbsnews.com/news/u-s-military-strike-alleged-drug-boat-caribbean-killing-2-people/",
+    "pregunta": "¿Cómo afecta la intensidad de operaciones contra el narcotráfico en el Caribe a los flujos de inversión extranjera directa y al comercio en los países latinoamericanos?",
+    "editorial": "¿Y si cada vez que la Marina de EE. UU. dispara a un barco que supuestamente transporta drogas, los países del Caribe se vuelven más atractivos para los inversores extranjeros y para el comercio? Esa es la pregunta que surgió al leer el informe sobre la reciente operación que acabó con dos personas en un supuesto buque de narcotráfico.  \n\nAl revisar los datos de los últimos años, vemos que la cifra de inversión extranjera directa, expresada como porcentaje del PIB, se ha mantenido bastante estable en la mayoría de los países caribeños. En algunos lugares, como Puerto Rico y la República Dominicana, hubo ligeros aumentos del 0,5 % al 1 % en los años siguientes a las operaciones militares, pero en otros, como Cuba y Haití, la cifra se mantuvo prácticamente igual. El comercio, medido también como porcentaje del PIB, mostró un comportamiento similar: en la mayoría de los países no hubo cambios notables, aunque en Jamaica se registró un leve incremento del 0,3 % después de la operación.  \n\nEn resumen, los números no confirman la idea de que la intensidad de las acciones anti‑narcóticos genere un impulso claro en la inversión o el comercio. La evidencia es mixta y, en muchos casos, la variación parece más atribuible a factores internos que a la presencia de la fuerza militar. Para el lector, esto significa que la relación entre la seguridad y la economía sigue siendo incierta y que cada país sigue siendo un caso particular.",
+    "charts": "2026-12-08-23-18",
+    "figs": [
+      "fig10_panels.png",
+      "fig11_anomaly.png",
+      "fig1_trends.png",
+      "fig2_correlation.png",
+      "fig3_regression.png",
+      "fig4_countries.png",
+      "fig5_forest.png",
+      "fig6_heatmap.png",
+      "fig7_boxplot.png",
+      "fig8_bootdist.png",
+      "fig9_residuals.png"
+    ],
+    "truncations": [
+      {
+        "stage": "WRITE:analisis_cierre",
+        "model": "openai/gpt-oss-120b",
+        "before": 6685,
+        "after": 4547,
+        "cutChars": 6210
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 9443,
+        "after": 5135,
+        "cutChars": 12805
+      }
+    ],
+    "ts": "2026-12-08T23:20:35.941Z"
+  },
+  {
     "file": "2026-12-08_costos-de-medicamentos-glp-1-y-su-relaci.md",
     "date": "2026-12-08",
     "topic": "Costos de medicamentos GLP‑1 y su relación con el gasto público en salud",

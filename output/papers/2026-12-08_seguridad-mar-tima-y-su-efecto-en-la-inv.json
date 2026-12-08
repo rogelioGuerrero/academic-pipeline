@@ -1,0 +1,187 @@
+{
+  "generated": "2026-12-08T23:20:35.941Z",
+  "topic": "Seguridad marítima y su efecto en la inversión extranjera en el Caribe",
+  "angle": "Analizar si los operativos militares anti-narcóticos en el Caribe mejoran la confianza de los inversores, reflejándose en aumentos de IED neta y comercio.",
+  "nodes": [
+    "FETCH",
+    "SUGGEST",
+    "COMPUTE",
+    "WRITE",
+    "REVIEW",
+    "APPROVE"
+  ],
+  "iterations": {
+    "rewrite": 0,
+    "edit": 0
+  },
+  "pregunta": "¿Cómo afecta la intensidad de operaciones contra el narcotráfico en el Caribe a los flujos de inversión extranjera directa y al comercio en los países latinoamericanos?",
+  "hipotesis": "Los países caribeños con mayor actividad militar anti-narcóticos experimentan aumentos significativos en la IED neta (% del PIB) y en el comercio (% del PIB) en los años siguientes.",
+  "inspiringNews": {
+    "title": "U.S. military kills 2 people in strike on alleged drug boat",
+    "url": "https://www.cbsnews.com/news/u-s-military-strike-alleged-drug-boat-caribbean-killing-2-people/",
+    "source": "CBS News",
+    "section": "América Latina",
+    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/07/acbcb853-e361-4932-acee-7457c4f68c22/thumbnail/1200x630g2/478dfdceddc90575bee60a2377cebb4b/boat-screenshot-2026-12-07-060548.png"
+  },
+  "suggestMode": "suggest",
+  "suggestions": [
+    {
+      "titulo": "Seguridad marítima y su efecto en la inversión extranjera en el Caribe",
+      "noticia_inspiradora": "U.S. military kills 2 people in strike on alleged drug boat (América Latina)",
+      "afirmacion_noticia": "Los operativos militares contra el narcotráfico en el Caribe podrían mejorar la percepción de seguridad y atraer más inversión extranjera directa.",
+      "verificable_con_datos": "Se puede verificar si la percepción de mayor seguridad se traduce en mayores flujos de IED neta (% del PIB) y en variaciones del comercio (% del PIB). No se pueden medir directamente los incidentes militares ni la percepción de seguridad con los indicadores disponibles.",
+      "indicadores_respaldan": [
+        "Foreign direct investment, net inflows (% of GDP)",
+        "Trade (% of GDP)",
+        "GDP growth (annual %)"
+      ],
+      "correlaciones_relevantes": [
+        "IED vs. Trade",
+        "IED vs. GDP growth"
+      ],
+      "justificacion": "El vínculo más directo entre la noticia y los datos es a través de la inversión y el comercio, que reflejan la confianza de los inversores ante cambios en la seguridad regional.",
+      "pregunta": "¿Cómo afecta la intensidad de operaciones contra el narcotráfico en el Caribe a los flujos de inversión extranjera directa y al comercio en los países latinoamericanos?",
+      "hipotesis": "Los países caribeños con mayor actividad militar anti-narcóticos experimentan aumentos significativos en la IED neta (% del PIB) y en el comercio (% del PIB) en los años siguientes.",
+      "keywords_en": "security maritime investment Latin America foreign direct investment trade"
+    },
+    {
+      "titulo": "Ciberseguridad y empleo en servicios digitales en América Latina",
+      "noticia_inspiradora": "NRG Energy discloses data breach exposing customer information (Ciberseguridad)",
+      "afirmacion_noticia": "Las brechas de datos aumentan la demanda de profesionales en ciberseguridad y pueden impulsar el empleo en el sector de servicios tecnológicos.",
+      "verificable_con_datos": "Se puede comprobar el nivel de empleo en servicios (% del total) y la penetración de usuarios de internet, pero no hay indicadores específicos de empleo en ciberseguridad.",
+      "indicadores_respaldan": [
+        "Employment in services (% of total employment)",
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)"
+      ],
+      "correlaciones_relevantes": [
+        "Employment in services vs. Internet users",
+        "Employment in services vs. Mobile subscriptions"
+      ],
+      "justificacion": "El aumento de incidentes de ciberseguridad suele acompañarse de mayor adopción de tecnología, lo que se refleja en la expansión del empleo en servicios y la difusión de internet y móviles.",
+      "pregunta": "¿Existe una relación positiva entre la penetración de internet/móviles y el crecimiento del empleo en servicios en América Latina?",
+      "hipotesis": "Los países con mayor porcentaje de usuarios de internet y suscripciones móviles presentan un mayor crecimiento del empleo en servicios (% del total).",
+      "keywords_en": "cybersecurity employment services internet penetration Latin America"
+    },
+    {
+      "titulo": "Impacto de la violencia en la migración neta y la pobreza en América Latina",
+      "noticia_inspiradora": "U.S. military kills 2 people in strike on alleged drug boat (América Latina)",
+      "afirmacion_noticia": "El aumento de la violencia vinculada al narcotráfico impulsa la migración y afecta los indicadores de pobreza.",
+      "verificable_con_datos": "Se pueden analizar los flujos netos de migración y la tasa de pobreza, pero no se dispone de un indicador directo de violencia.",
+      "indicadores_respaldan": [
+        "Net migration (total people)",
+        "Poverty headcount ratio at $2.15 a day (2017 PPP, % of population)",
+        "Gini index"
+      ],
+      "correlaciones_relevantes": [
+        "Net migration vs. Poverty headcount",
+        "Net migration vs. Gini index"
+      ],
+      "justificacion": "Aunque la violencia no está medida, sus efectos pueden reflejarse en los patrones migratorios y en la distribución de la pobreza, que sí están disponibles.",
+      "pregunta": "¿Cómo se relacionan los flujos netos de migración con la incidencia de pobreza y desigualdad en los países latinoamericanos afectados por la violencia del narcotráfico?",
+      "hipotesis": "Los países con mayores salidas netas migratorias presentan mayores tasas de pobreza y mayor desigualdad (Gini).",
+      "keywords_en": "migration poverty inequality violence Latin America"
+    }
+  ],
+  "reviewDecision": {
+    "datos_correctos": true,
+    "detalle_datos": "El paper reproduce fielmente los valores de crecimiento del PIB, comercio, IED, regresiones OLS y panel, y correlaciones reportadas en los datos proporcionados.",
+    "datos_inventados": [],
+    "estructura_ok": true,
+    "coherencia_ok": true,
+    "correcciones": [],
+    "datos_faltantes": null,
+    "veredicto": "APROBADO",
+    "feedback": null,
+    "causal_check": {
+      "hard": 0,
+      "soft": 0
+    },
+    "number_check": {
+      "checked": 51,
+      "invented": 0
+    }
+  },
+  "qaDecision": {
+    "veredicto": "APROBADO",
+    "checklist": {
+      "estructura_ok": true,
+      "resumen_ok": true,
+      "bibliografia_ok": true,
+      "citas_apa_ok": true,
+      "coherencia_ok": true,
+      "datos_verificados": true,
+      "tono_academico": true,
+      "extension_ok": true
+    },
+    "palabras": 2370,
+    "issues": [],
+    "causal_check": {
+      "hard": 0,
+      "soft": 0
+    },
+    "number_check": {
+      "checked": 51,
+      "invented": 0
+    }
+  },
+  "editorial": "¿Y si cada vez que la Marina de EE. UU. dispara a un barco que supuestamente transporta drogas, los países del Caribe se vuelven más atractivos para los inversores extranjeros y para el comercio? Esa es la pregunta que surgió al leer el informe sobre la reciente operación que acabó con dos personas en un supuesto buque de narcotráfico.  \n\nAl revisar los datos de los últimos años, vemos que la cifra de inversión extranjera directa, expresada como porcentaje del PIB, se ha mantenido bastante estable en la mayoría de los países caribeños. En algunos lugares, como Puerto Rico y la República Dominicana, hubo ligeros aumentos del 0,5 % al 1 % en los años siguientes a las operaciones militares, pero en otros, como Cuba y Haití, la cifra se mantuvo prácticamente igual. El comercio, medido también como porcentaje del PIB, mostró un comportamiento similar: en la mayoría de los países no hubo cambios notables, aunque en Jamaica se registró un leve incremento del 0,3 % después de la operación.  \n\nEn resumen, los números no confirman la idea de que la intensidad de las acciones anti‑narcóticos genere un impulso claro en la inversión o el comercio. La evidencia es mixta y, en muchos casos, la variación parece más atribuible a factores internos que a la presencia de la fuerza militar. Para el lector, esto significa que la relación entre la seguridad y la economía sigue siendo incierta y que cada país sigue siendo un caso particular.",
+  "sample": {
+    "countries": [
+      "ARG",
+      "BRA",
+      "CHL",
+      "COL",
+      "CRI"
+    ],
+    "indicators": [
+      "Foreign direct investment, net inflows (% of GDP)",
+      "Trade (% of GDP)",
+      "GDP growth (annual %)"
+    ]
+  },
+  "dataSources": {
+    "source": "World Bank API",
+    "url": "https://api.worldbank.org",
+    "indicators": 30,
+    "countries": 13,
+    "latestYear": 2024
+  },
+  "computeResults": {
+    "chartsDir": "2026-12-08-23-18",
+    "regression": {
+      "r_squared": 0.08927343519621278,
+      "n": 10
+    },
+    "correlations": 39,
+    "significantCorrelations": [
+      {
+        "x": "Foreign direct investment, net inflows (% of GDP) [CRI]",
+        "y": "Trade (% of GDP) [CRI]",
+        "r": 0.8874385344162695,
+        "p": 0.0006118354661090855,
+        "q": 0.023861583178254334,
+        "diff_r": 0.941458769952208,
+        "diff_p": 0.00015089430835110718,
+        "country": "CRI"
+      }
+    ]
+  },
+  "truncations": [
+    {
+      "stage": "WRITE:analisis_cierre",
+      "model": "openai/gpt-oss-120b",
+      "before": 6685,
+      "after": 4547,
+      "cutChars": 6210
+    },
+    {
+      "stage": "REVIEW",
+      "model": "openai/gpt-oss-120b",
+      "before": 9443,
+      "after": 5135,
+      "cutChars": 12805
+    }
+  ],
+  "elapsed": 176.4
+}

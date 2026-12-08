@@ -1,81 +1,66 @@
 {
   "suggestions": [
     {
-      "titulo": "Impacto de la digitalización en el empleo de servicios en América Latina",
-      "noticia_inspiradora": "Indonesia strengthens chip ecosystem following OECD recommendations",
-      "afirmacion_noticia": "Indonesia está impulsando un ecosistema de semiconductores que debería aumentar la demanda de empleo en sectores de alta tecnología y servicios digitales.",
-      "verificable_con_datos": "Se pueden verificar cambios en el empleo en servicios (% del total) y en indicadores de digitalización (Internet users %, Mobile cellular subscriptions per 100). No se puede medir directamente la producción de semiconductores ni la política específica de Indonesia.",
+      "titulo": "Seguridad marítima y su efecto en la inversión extranjera en el Caribe",
+      "noticia_inspiradora": "U.S. military kills 2 people in strike on alleged drug boat (América Latina)",
+      "afirmacion_noticia": "Los operativos militares contra el narcotráfico en el Caribe podrían mejorar la percepción de seguridad y atraer más inversión extranjera directa.",
+      "verificable_con_datos": "Se puede verificar si la percepción de mayor seguridad se traduce en mayores flujos de IED neta (% del PIB) y en variaciones del comercio (% del PIB). No se pueden medir directamente los incidentes militares ni la percepción de seguridad con los indicadores disponibles.",
+      "indicadores_respaldan": [
+        "Foreign direct investment, net inflows (% of GDP)",
+        "Trade (% of GDP)",
+        "GDP growth (annual %)"
+      ],
+      "correlaciones_relevantes": [
+        "IED vs. Trade",
+        "IED vs. GDP growth"
+      ],
+      "justificacion": "El vínculo más directo entre la noticia y los datos es a través de la inversión y el comercio, que reflejan la confianza de los inversores ante cambios en la seguridad regional.",
+      "pregunta": "¿Cómo afecta la intensidad de operaciones contra el narcotráfico en el Caribe a los flujos de inversión extranjera directa y al comercio en los países latinoamericanos?",
+      "hipotesis": "Los países caribeños con mayor actividad militar anti-narcóticos experimentan aumentos significativos en la IED neta (% del PIB) y en el comercio (% del PIB) en los años siguientes.",
+      "keywords_en": "security maritime investment Latin America foreign direct investment trade"
+    },
+    {
+      "titulo": "Ciberseguridad y empleo en servicios digitales en América Latina",
+      "noticia_inspiradora": "NRG Energy discloses data breach exposing customer information (Ciberseguridad)",
+      "afirmacion_noticia": "Las brechas de datos aumentan la demanda de profesionales en ciberseguridad y pueden impulsar el empleo en el sector de servicios tecnológicos.",
+      "verificable_con_datos": "Se puede comprobar el nivel de empleo en servicios (% del total) y la penetración de usuarios de internet, pero no hay indicadores específicos de empleo en ciberseguridad.",
       "indicadores_respaldan": [
         "Employment in services (% of total employment)",
         "Internet users (% of population)",
         "Mobile cellular subscriptions (per 100 people)"
       ],
       "correlaciones_relevantes": [
-        "Internet users ↔ Employment in services",
-        "Mobile subscriptions ↔ Employment in services"
+        "Employment in services vs. Internet users",
+        "Employment in services vs. Mobile subscriptions"
       ],
-      "justificacion": "La noticia conecta la política de desarrollo de chips con la digitalización de la economía. Los indicadores disponibles permiten cuantificar la digitalización y la participación del empleo en servicios, lo que permite probar si mayor digitalización se asocia a mayor empleo en servicios en la región.",
-      "pregunta": "¿Está la mayor penetración de internet y de suscripciones móviles asociada a un mayor porcentaje de empleo en servicios en los países latinoamericanos?",
-      "hipotesis": "Los países latinoamericanos con mayor porcentaje de usuarios de internet y suscripciones móviles presentan un mayor empleo en servicios.",
-      "keywords_en": "digitalization employment services Latin America internet penetration mobile subscriptions"
+      "justificacion": "El aumento de incidentes de ciberseguridad suele acompañarse de mayor adopción de tecnología, lo que se refleja en la expansión del empleo en servicios y la difusión de internet y móviles.",
+      "pregunta": "¿Existe una relación positiva entre la penetración de internet/móviles y el crecimiento del empleo en servicios en América Latina?",
+      "hipotesis": "Los países con mayor porcentaje de usuarios de internet y suscripciones móviles presentan un mayor crecimiento del empleo en servicios (% del total).",
+      "keywords_en": "cybersecurity employment services internet penetration Latin America"
     },
     {
-      "titulo": "Costos de medicamentos GLP‑1 y su relación con el gasto público en salud",
-      "noticia_inspiradora": "‘It’s already in our taxes’: GLP‑1 drugs could cost Medicare $107 billion",
-      "afirmacion_noticia": "Los nuevos fármacos GLP‑1 podrían multiplicar el gasto de los sistemas de salud pública, presionando los presupuestos sanitarios.",
-      "verificable_con_datos": "Se puede observar el gasto público en salud (% del PIB) y la relación con indicadores de ingreso (GDP per capita) que condicionan la capacidad de financiar nuevos tratamientos. No se dispone de datos específicos de precios de GLP‑1 ni de gasto farmacéutico por país.",
+      "titulo": "Impacto de la violencia en la migración neta y la pobreza en América Latina",
+      "noticia_inspiradora": "U.S. military kills 2 people in strike on alleged drug boat (América Latina)",
+      "afirmacion_noticia": "El aumento de la violencia vinculada al narcotráfico impulsa la migración y afecta los indicadores de pobreza.",
+      "verificable_con_datos": "Se pueden analizar los flujos netos de migración y la tasa de pobreza, pero no se dispone de un indicador directo de violencia.",
       "indicadores_respaldan": [
-        "Current health expenditure (% of GDP)",
-        "GDP per capita (current US$)"
+        "Net migration (total people)",
+        "Poverty headcount ratio at $2.15 a day (2017 PPP, % of population)",
+        "Gini index"
       ],
       "correlaciones_relevantes": [
-        "GDP per capita ↔ Current health expenditure"
+        "Net migration vs. Poverty headcount",
+        "Net migration vs. Gini index"
       ],
-      "justificacion": "Aunque la noticia es de EE.UU., el tema es relevante para América Latina donde los sistemas de salud tienen recursos limitados. Los indicadores permiten analizar si los países con mayor capacidad económica gastan proporcionalmente más en salud, lo que sugiere mayor capacidad para absorber costos de nuevos fármacos.",
-      "pregunta": "¿Los países latinoamericanos con mayor PIB per cápita destinan una mayor proporción de su PIB al gasto sanitario?",
-      "hipotesis": "En América Latina, a mayor PIB per cápita, mayor es el gasto en salud como porcentaje del PIB.",
-      "keywords_en": "GLP-1 drugs health expenditure GDP per capita Latin America"
-    },
-    {
-      "titulo": "Retiro de Burkina Faso del EITI y su posible efecto en la inversión extranjera directa",
-      "noticia_inspiradora": "Burkina Faso Exits Extractive Industries Transparency Initiative to Establish Domestic Mining Oversight Body",
-      "afirmacion_noticia": "La salida del EITI podría reducir la confianza de los inversionistas y disminuir los flujos de IED neta en el sector minero.",
-      "verificable_con_datos": "Se pueden observar los niveles de IED neta (% del PIB) y su relación con la actividad económica (GDP growth, Trade % of GDP). No hay datos específicos de la percepción de riesgo ni de inversión minera por país en la base.",
-      "indicadores_respaldan": [
-        "Foreign direct investment, net inflows (% of GDP)",
-        "GDP growth (annual %)",
-        "Trade (% of GDP)"
-      ],
-      "correlaciones_relevantes": [
-        "FDI inflows ↔ GDP growth",
-        "FDI inflows ↔ Trade % of GDP"
-      ],
-      "justificacion": "Aunque la noticia es de África, el patrón de cómo la transparencia afecta la IED es comparable en América Latina, donde varios países forman parte del EITI. Los indicadores permiten probar la relación entre IED y desempeño macroeconómico.",
-      "pregunta": "¿Los países latinoamericanos que participan en el EITI reciben mayores flujos de IED neta (% del PIB) que los que no participan?",
-      "hipotesis": "La participación en el EITI está positivamente asociada a mayores ingresos de IED neta como porcentaje del PIB en América Latina.",
-      "keywords_en": "EITI foreign direct investment transparency Latin America"
-    },
-    {
-      "titulo": "Relación entre la urbanización y el gasto en salud pública en América Latina",
-      "noticia_inspiradora": "Ninguna noticia directa; se usa evidencia empírica previa y la tendencia de urbanización en la región.",
-      "afirmacion_noticia": "El rápido crecimiento urbano puede generar mayores demandas de servicios de salud, incrementando el gasto público en salud.",
-      "verificable_con_datos": "Se dispone de datos de Urban population % y Current health expenditure % del PIB, que permiten medir la relación directamente. No se cuenta con datos de calidad de servicios ni de resultados de salud.",
-      "indicadores_respaldan": [
-        "Urban population (% of total)",
-        "Current health expenditure (% of GDP)"
-      ],
-      "correlaciones_relevantes": [
-        "Urban population ↔ Current health expenditure"
-      ],
-      "justificacion": "Los indicadores están directamente disponibles y una correlación muy alta ya se ha documentado (r=0.99 en Chile). Extender el análisis a toda América Latina permite validar si la relación se mantiene a nivel regional.",
-      "pregunta": "¿Existe una correlación positiva entre la proporción de población urbana y el gasto en salud pública en los países latinoamericanos?",
-      "hipotesis": "En América Latina, una mayor proporción de población urbana se asocia a un mayor gasto público en salud como porcentaje del PIB.",
-      "keywords_en": "urbanization health expenditure Latin America correlation"
+      "justificacion": "Aunque la violencia no está medida, sus efectos pueden reflejarse en los patrones migratorios y en la distribución de la pobreza, que sí están disponibles.",
+      "pregunta": "¿Cómo se relacionan los flujos netos de migración con la incidencia de pobreza y desigualdad en los países latinoamericanos afectados por la violencia del narcotráfico?",
+      "hipotesis": "Los países con mayores salidas netas migratorias presentan mayores tasas de pobreza y mayor desigualdad (Gini).",
+      "keywords_en": "migration poverty inequality violence Latin America"
     }
   ],
-  "topic": "Digitalización y empleo en servicios en América Latina",
-  "angle": "Analizar si la mayor penetración de internet y de suscripciones móviles está vinculada a un aumento del empleo en el sector de servicios, como indicador de resiliencia y transformación digital de la economía latinoamericana.",
-  "pregunta": "¿Está la mayor penetración de internet y de suscripciones móviles asociada a un mayor porcentaje de empleo en servicios en los países latinoamericanos?",
-  "hipotesis": "Los países latinoamericanos con mayor porcentaje de usuarios de internet y suscripciones móviles presentan un mayor empleo en servicios.",
-  "keywords_en": "digitalization employment services Latin America internet mobile penetration"
+  "topic": "Seguridad marítima y su efecto en la inversión extranjera en el Caribe",
+  "angle": "Analizar si los operativos militares anti-narcóticos en el Caribe mejoran la confianza de los inversores, reflejándose en aumentos de IED neta y comercio.",
+  "pregunta": "¿Cómo afecta la intensidad de operaciones contra el narcotráfico en el Caribe a los flujos de inversión extranjera directa y al comercio en los países latinoamericanos?",
+  "hipotesis": "Los países caribeños con mayor actividad militar anti-narcóticos experimentan aumentos significativos en la IED neta (% del PIB) y en el comercio (% del PIB) en los años siguientes.",
+  "keywords_en": "maritime security foreign direct investment trade Caribbean Latin America"
 }
