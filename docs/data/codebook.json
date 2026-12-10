@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T23:20:42+00:00",
+  "generated": "2026-12-10T02:47:06+00:00",
   "window": {
     "from": 2015,
     "to": 2024
@@ -9,7 +9,7 @@
     "countries": 13,
     "series": 387,
     "observations": 3629,
-    "papers": 54
+    "papers": 55
   },
   "countries": [
     {
@@ -67,6 +67,30 @@
   ],
   "papers": [
     {
+      "date": "2026-12-10",
+      "file": "2026-12-10_impacto-de-la-regulaci-n-de-publicidad-d.md",
+      "topic": "Impacto de la regulación de publicidad digital en la adopción tecnológica y el crecimiento económico en América Latina",
+      "sample_countries": [
+        "ARG",
+        "BRA",
+        "CHL",
+        "COL",
+        "CRI"
+      ],
+      "sample_indicators": [
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)",
+        "GDP per capita (current US$)",
+        "GDP growth (annual %)"
+      ],
+      "indicators": [
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)",
+        "GDP per capita (current US$)",
+        "GDP growth (annual %)"
+      ]
+    },
+    {
       "date": "2026-12-08",
       "file": "2026-12-08_seguridad-mar-tima-y-su-efecto-en-la-inv.md",
       "topic": "Seguridad marítima y su efecto en la inversión extranjera en el Caribe",
@@ -83,9 +107,9 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
+        "GDP growth (annual %)",
         "Foreign direct investment, net inflows (% of GDP)",
-        "Trade (% of GDP)",
-        "GDP growth (annual %)"
+        "Trade (% of GDP)"
       ]
     },
     {
@@ -104,8 +128,8 @@
         "GDP per capita (current US$)"
       ],
       "indicators": [
-        "Current health expenditure (% of GDP)",
-        "GDP per capita (current US$)"
+        "GDP per capita (current US$)",
+        "Current health expenditure (% of GDP)"
       ]
     },
     {
@@ -125,9 +149,9 @@
         "Trade (% of GDP)"
       ],
       "indicators": [
+        "GDP growth (annual %)",
         "Foreign direct investment, net inflows (% of GDP)",
-        "Trade (% of GDP)",
-        "GDP growth (annual %)"
+        "Trade (% of GDP)"
       ]
     },
     {
@@ -210,9 +234,9 @@
         "Employment in services (% of total employment)"
       ],
       "indicators": [
-        "Employment in services (% of total employment)",
         "Internet users (% of population)",
-        "Mobile cellular subscriptions (per 100 people)"
+        "Mobile cellular subscriptions (per 100 people)",
+        "Employment in services (% of total employment)"
       ]
     },
     {
@@ -233,9 +257,9 @@
         "Foreign direct investment, net inflows (% of GDP)"
       ],
       "indicators": [
-        "Foreign direct investment, net inflows (% of GDP)",
         "Internet users (% of population)",
         "Mobile cellular subscriptions (per 100 people)",
+        "Foreign direct investment, net inflows (% of GDP)",
         "Manufacturing, value added (% of GDP)"
       ]
     },
@@ -256,9 +280,9 @@
         "Employment in services (% of total employment)"
       ],
       "indicators": [
-        "Employment in services (% of total employment)",
         "Internet users (% of population)",
-        "Mobile cellular subscriptions (per 100 people)"
+        "Mobile cellular subscriptions (per 100 people)",
+        "Employment in services (% of total employment)"
       ]
     },
     {
@@ -278,9 +302,9 @@
         "Employment in services (% of total employment)"
       ],
       "indicators": [
-        "Employment in services (% of total employment)",
         "Internet users (% of population)",
-        "Mobile cellular subscriptions (per 100 people)"
+        "Mobile cellular subscriptions (per 100 people)",
+        "Employment in services (% of total employment)"
       ]
     },
     {
@@ -319,8 +343,8 @@
         "Youth unemployment (% of labor force 15-24)"
       ],
       "indicators": [
-        "Youth unemployment (% of labor force 15-24)",
-        "Internet users (% of population)"
+        "Internet users (% of population)",
+        "Youth unemployment (% of labor force 15-24)"
       ]
     },
     {
@@ -359,8 +383,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "Trade (% of GDP)",
-        "GDP growth (annual %)"
+        "GDP growth (annual %)",
+        "Trade (% of GDP)"
       ]
     },
     {
@@ -379,8 +403,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "Trade (% of GDP)",
-        "GDP growth (annual %)"
+        "GDP growth (annual %)",
+        "Trade (% of GDP)"
       ]
     },
     {
@@ -399,8 +423,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "Foreign direct investment, net inflows (% of GDP)",
-        "GDP growth (annual %)"
+        "GDP growth (annual %)",
+        "Foreign direct investment, net inflows (% of GDP)"
       ]
     },
     {
@@ -420,9 +444,9 @@
         "Youth unemployment (% of labor force 15-24)"
       ],
       "indicators": [
+        "Internet users (% of population)",
         "Youth unemployment (% of labor force 15-24)",
-        "Employment in services (% of total employment)",
-        "Internet users (% of population)"
+        "Employment in services (% of total employment)"
       ]
     },
     {
@@ -463,8 +487,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "Foreign direct investment, net inflows (% of GDP)",
-        "GDP growth (annual %)"
+        "GDP growth (annual %)",
+        "Foreign direct investment, net inflows (% of GDP)"
       ]
     },
     {
@@ -506,9 +530,9 @@
         "Employment in services (% of total employment)"
       ],
       "indicators": [
+        "Internet users (% of population)",
         "Youth unemployment (% of labor force 15-24)",
-        "Employment in services (% of total employment)",
-        "Internet users (% of population)"
+        "Employment in services (% of total employment)"
       ]
     },
     {
@@ -550,9 +574,9 @@
         "Trade (% of GDP)"
       ],
       "indicators": [
+        "GDP growth (annual %)",
         "Foreign direct investment, net inflows (% of GDP)",
-        "Trade (% of GDP)",
-        "GDP growth (annual %)"
+        "Trade (% of GDP)"
       ]
     },
     {
@@ -674,8 +698,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "GDP growth (annual %)",
         "Internet users (% of population)",
+        "GDP growth (annual %)",
         "Personal remittances received (current US$)"
       ]
     },
@@ -755,8 +779,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "Trade (% of GDP)",
-        "GDP growth (annual %)"
+        "GDP growth (annual %)",
+        "Trade (% of GDP)"
       ]
     },
     {
@@ -776,9 +800,9 @@
         "Trade (% of GDP)"
       ],
       "indicators": [
-        "Trade (% of GDP)",
+        "GDP per capita (current US$)",
         "GDP growth (annual %)",
-        "GDP per capita (current US$)"
+        "Trade (% of GDP)"
       ]
     },
     {
@@ -818,8 +842,8 @@
         "Youth unemployment (% of labor force 15-24)"
       ],
       "indicators": [
-        "Youth unemployment (% of labor force 15-24)",
         "Internet users (% of population)",
+        "Youth unemployment (% of labor force 15-24)",
         "Government expenditure on education (% of GDP)"
       ]
     },
@@ -865,8 +889,8 @@
         "GDP per capita (current US$)"
       ],
       "indicators": [
-        "GDP per capita (current US$)",
         "Internet users (% of population)",
+        "GDP per capita (current US$)",
         "Net migration (total people)",
         "Personal remittances received (current US$)"
       ]
@@ -888,8 +912,8 @@
         "Government expenditure on education (% of GDP)"
       ],
       "indicators": [
-        "Youth unemployment (% of labor force 15-24)",
         "Internet users (% of population)",
+        "Youth unemployment (% of labor force 15-24)",
         "Government expenditure on education (% of GDP)"
       ]
     },
@@ -910,9 +934,9 @@
         "Youth unemployment (% of labor force 15-24)"
       ],
       "indicators": [
+        "Internet users (% of population)",
         "Youth unemployment (% of labor force 15-24)",
-        "Employment in services (% of total employment)",
-        "Internet users (% of population)"
+        "Employment in services (% of total employment)"
       ]
     },
     {
@@ -1042,8 +1066,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "Trade (% of GDP)",
         "GDP growth (annual %)",
+        "Trade (% of GDP)",
         "Manufacturing, value added (% of GDP)"
       ]
     },
@@ -1064,8 +1088,8 @@
         "GDP per capita (current US$)"
       ],
       "indicators": [
-        "GDP per capita (current US$)",
         "Internet users (% of population)",
+        "GDP per capita (current US$)",
         "Personal remittances received (current US$)"
       ]
     },
@@ -1118,8 +1142,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "Trade (% of GDP)",
         "GDP growth (annual %)",
+        "Trade (% of GDP)",
         "Manufacturing, value added (% of GDP)"
       ]
     },
@@ -1803,6 +1827,11 @@
           "n_observations_expected": 130,
           "papers": [
             {
+              "date": "2026-12-10",
+              "file": "2026-12-10_impacto-de-la-regulaci-n-de-publicidad-d.md",
+              "topic": "Impacto de la regulación de publicidad digital en la adopción tecnológica y el crecimiento económico en América Latina"
+            },
+            {
               "date": "2026-12-08",
               "file": "2026-12-08_seguridad-mar-tima-y-su-efecto-en-la-inv.md",
               "topic": "Seguridad marítima y su efecto en la inversión extranjera en el Caribe"
@@ -1958,6 +1987,11 @@
           "n_observations": 130,
           "n_observations_expected": 130,
           "papers": [
+            {
+              "date": "2026-12-10",
+              "file": "2026-12-10_impacto-de-la-regulaci-n-de-publicidad-d.md",
+              "topic": "Impacto de la regulación de publicidad digital en la adopción tecnológica y el crecimiento económico en América Latina"
+            },
             {
               "date": "2026-12-08",
               "file": "2026-12-08_costos-de-medicamentos-glp-1-y-su-relaci.md",
@@ -2559,6 +2593,11 @@
           "n_observations_expected": 130,
           "papers": [
             {
+              "date": "2026-12-10",
+              "file": "2026-12-10_impacto-de-la-regulaci-n-de-publicidad-d.md",
+              "topic": "Impacto de la regulación de publicidad digital en la adopción tecnológica y el crecimiento económico en América Latina"
+            },
+            {
               "date": "2026-12-01",
               "file": "2026-12-01_digitalizaci-n-y-resiliencia-del-empleo-.md",
               "topic": "Digitalización y resiliencia del empleo en servicios públicos ante ciberataques"
@@ -2684,6 +2723,11 @@
           "n_observations": 129,
           "n_observations_expected": 130,
           "papers": [
+            {
+              "date": "2026-12-10",
+              "file": "2026-12-10_impacto-de-la-regulaci-n-de-publicidad-d.md",
+              "topic": "Impacto de la regulación de publicidad digital en la adopción tecnológica y el crecimiento económico en América Latina"
+            },
             {
               "date": "2026-12-01",
               "file": "2026-12-01_digitalizaci-n-y-resiliencia-del-empleo-.md",

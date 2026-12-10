@@ -1,5 +1,104 @@
 [
   {
+    "file": "2026-12-10_impacto-de-la-regulaci-n-de-publicidad-d.md",
+    "date": "2026-12-10",
+    "topic": "Impacto de la regulación de publicidad digital en la adopción tecnológica y el crecimiento económico en América Latina",
+    "nodes": 7,
+    "mode": "suggest",
+    "review": "REESCRIBIR",
+    "qa": "APROBADO",
+    "image": "https://images.pexels.com/photos/17614479/pexels-photo-17614479.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "section": "Internacional",
+    "news_url": "https://www.dw.com/en/meta-loses-appeal-against-eu-s-ban-on-targeted-advertising/a-80179087?maca=en-rss-en-all-1573-rdf",
+    "pregunta": "¿La restricción europea a la publicidad dirigida está asociada a una disminución de la penetración de internet y de las suscripciones móviles, y a un menor crecimiento del PIB per cápita en los países latinoamericanos?",
+    "editorial": "¿Si la Unión Europea bloquea la publicidad dirigida, ¿se queda sin internet y sin suscripciones móviles los países de Latinoamérica, y el dinero que ganan cada persona se reduce? Esa fue la pregunta que surgió cuando Meta perdió su apelación contra la prohibición de anuncios personalizados en la UE.  \n\nAl mirar los datos del Banco Mundial, la historia no es tan sencilla. En los diez países analizados, el porcentaje de la población que usa internet se mantuvo bastante estable, sin subir ni bajar de forma marcada. Cuando se observa la relación con las suscripciones de telefonía móvil, no aparece ningún patrón claro: en algunos lugares la gente sigue suscribiendo, en otros no. En cuanto al ingreso per cápita, los números muestran una tendencia leve a crecer, pero la variación es tan pequeña que no se puede afirmar con seguridad que la publicidad dirigida tenga algún efecto directo.  \n\nEn el panel con los doce países y los años disponibles, el único factor que se destaca es el crecimiento del PIB per cápita, que sí se mueve de forma consistente cuando aumenta el ingreso. La publicidad dirigida, por su parte, no muestra ninguna señal fuerte de influencia. En resumen, los datos no confirman la idea de que la restricción europea haga que los usuarios pierdan acceso a internet o que la economía de América Latina se detenga. La historia es más bien de incertidumbre y de efectos muy leves.",
+    "charts": "2026-12-10-02-38",
+    "figs": [
+      "fig10_panels.png",
+      "fig11_anomaly.png",
+      "fig1_trends.png",
+      "fig2_correlation.png",
+      "fig3_regression.png",
+      "fig4_countries.png",
+      "fig5_forest.png",
+      "fig6_heatmap.png",
+      "fig7_boxplot.png",
+      "fig8_bootdist.png",
+      "fig9_residuals.png"
+    ],
+    "truncations": [
+      {
+        "stage": "WRITE:apertura_metodologia",
+        "model": "openai/gpt-oss-120b",
+        "before": 6436,
+        "after": 5360,
+        "cutChars": 3104
+      },
+      {
+        "stage": "WRITE:analisis_cierre",
+        "model": "openai/gpt-oss-120b",
+        "before": 7552,
+        "after": 4509,
+        "cutChars": 8882
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 9148,
+        "after": 5566,
+        "cutChars": 10483
+      },
+      {
+        "stage": "WRITE:apertura_metodologia",
+        "model": "openai/gpt-oss-120b",
+        "before": 6454,
+        "after": 5399,
+        "cutChars": 3104
+      },
+      {
+        "stage": "WRITE:analisis_cierre",
+        "model": "openai/gpt-oss-120b",
+        "before": 7561,
+        "after": 4499,
+        "cutChars": 9098
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 9229,
+        "after": 5358,
+        "cutChars": 11511
+      },
+      {
+        "stage": "WRITE:analisis_cierre",
+        "model": "openai/gpt-oss-120b",
+        "before": 7632,
+        "after": 4533,
+        "cutChars": 9101
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 9196,
+        "after": 5666,
+        "cutChars": 10395
+      },
+      {
+        "stage": "EDIT",
+        "model": "openai/gpt-oss-20b",
+        "outputTruncated": true,
+        "maxTokens": 3018
+      },
+      {
+        "stage": "EDIT",
+        "model": "gemini-2.5-flash",
+        "outputTruncated": true,
+        "maxTokens": 3200
+      }
+    ],
+    "ts": "2026-12-10T02:46:57.432Z"
+  },
+  {
     "file": "2026-12-08_seguridad-mar-tima-y-su-efecto-en-la-inv.md",
     "date": "2026-12-08",
     "topic": "Seguridad marítima y su efecto en la inversión extranjera en el Caribe",

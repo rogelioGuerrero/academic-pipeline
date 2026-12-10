@@ -1,0 +1,66 @@
+{
+  "suggestions": [
+    {
+      "titulo": "Impacto de la regulación de publicidad digital en la adopción tecnológica y el crecimiento económico en América Latina",
+      "noticia_inspiradora": "Meta loses appeal against EU's ban on targeted advertising",
+      "afirmacion_noticia": "La prohibición europea a la publicidad dirigida limitará el modelo de negocio de plataformas digitales y podría reducir la inversión en tecnología en la región.",
+      "verificable_con_datos": "Se pueden medir cambios en el número de usuarios de internet y suscripciones móviles (indicadores de adopción tecnológica) y su relación con la variación del PIB per cápita o del crecimiento del PIB (indicadores económicos). No se puede medir directamente la inversión publicitaria ni la rentabilidad de Meta con los indicadores disponibles.",
+      "indicadores_respaldan": [
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)",
+        "GDP per capita (current US$)",
+        "GDP growth (annual %)"
+      ],
+      "correlaciones_relevantes": [
+        "Internet users ↔ GDP per capita",
+        "Mobile subscriptions ↔ GDP growth"
+      ],
+      "justificacion": "La noticia trata de una política de publicidad digital que afecta directamente a la actividad de plataformas en línea; los indicadores de tecnología y macroeconomía permiten evaluar si la restricción se asocia a menores niveles de adopción tecnológica y a un menor desempeño económico en América Latina.",
+      "pregunta": "¿La restricción europea a la publicidad dirigida está asociada a una disminución de la penetración de internet y de las suscripciones móviles, y a un menor crecimiento del PIB per cápita en los países latinoamericanos?",
+      "hipotesis": "Los países latinoamericanos con mayor exposición a la publicidad digital europea experimentan menores tasas de crecimiento del PIB per cápita cuando se implementan restricciones a la publicidad dirigida.",
+      "keywords_en": "digital advertising regulation, internet penetration, mobile subscriptions, GDP growth, Latin America"
+    },
+    {
+      "titulo": "Sanciones financieras a exchanges de criptomonedas y sus efectos en la inversión extranjera y el comercio en América Latina",
+      "noticia_inspiradora": "EU weighs KuCoin transaction ban in new Russia sanctions package",
+      "afirmacion_noticia": "Prohibir transacciones con el exchange KuCoin podría reducir flujos financieros internacionales y afectar la inversión extranjera y el comercio en la región.",
+      "verificable_con_datos": "Se pueden observar variaciones en la IED neta (% del PIB) y en el comercio (% del PIB) antes y después de la medida; no se dispone de indicadores que midan directamente el uso de exchanges de criptomonedas en la región.",
+      "indicadores_respaldan": [
+        "Foreign direct investment, net inflows (% of GDP)",
+        "Trade (% of GDP)",
+        "GDP growth (annual %)"
+      ],
+      "correlaciones_relevantes": [
+        "FDI net inflows ↔ Trade",
+        "FDI net inflows ↔ GDP growth"
+      ],
+      "justificacion": "La noticia se refiere a una sanción financiera que podría afectar la circulación de capitales; los indicadores de IED y comercio permiten evaluar si hay un impacto observable en la economía real de los países latinoamericanos.",
+      "pregunta": "¿La imposición de sanciones que prohíben transacciones con exchanges de criptomonedas se relaciona con una disminución de la IED neta y del comercio como porcentaje del PIB en América Latina?",
+      "hipotesis": "Los países latinoamericanos que dependen más del flujo de capitales a través de exchanges de criptomonedas experimentan una caída de la IED neta y del comercio (% del PIB) tras la imposición de sanciones a dichos exchanges.",
+      "keywords_en": "cryptocurrency sanctions, foreign direct investment, trade balance, Latin America, financial flows"
+    },
+    {
+      "titulo": "Relación entre la expansión urbana y el gasto en salud pública en América Latina",
+      "noticia_inspiradora": "Cancer alarms blare after massive toxic release into Mississippi River flies under radar",
+      "afirmacion_noticia": "Eventos ambientales graves aumentan la presión sobre los sistemas de salud, lo que podría traducirse en mayores gastos sanitarios en áreas urbanas.",
+      "verificable_con_datos": "Se pueden comparar la proporción de población urbana con el gasto público en salud (% del PIB); no se dispone de datos específicos sobre incidentes ambientales o su gravedad.",
+      "indicadores_respaldan": [
+        "Urban population (% of total)",
+        "Current health expenditure (% of GDP)",
+        "GDP per capita (current US$)"
+      ],
+      "correlaciones_relevantes": [
+        "Urban population ↔ Current health expenditure",
+        "Urban population ↔ GDP per capita"
+      ],
+      "justificacion": "Aunque la noticia es de EE. UU., el argumento subyacente (impacto ambiental sobre salud) se puede explorar en América Latina usando la fuerte correlación empírica ya encontrada entre urbanización y gasto en salud.",
+      "pregunta": "¿Los países latinoamericanos con mayor porcentaje de población urbana destinan una mayor proporción del PIB al gasto en salud?",
+      "hipotesis": "Un mayor nivel de urbanización está positivamente asociado con un mayor gasto público en salud como porcentaje del PIB en América Latina.",
+      "keywords_en": "urbanization, health expenditure, environmental health, Latin America, public spending"
+    }
+  ],
+  "topic": "Impacto de la regulación de publicidad digital en la adopción tecnológica y el crecimiento económico en América Latina",
+  "angle": "Analizar si la reciente prohibición europea a la publicidad dirigida está vinculada a una desaceleración de la penetración de internet y de las suscripciones móviles, y a un menor crecimiento del PIB per cápita en los países latinoamericanos.",
+  "pregunta": "¿La restricción europea a la publicidad dirigida está asociada a una disminución de la penetración de internet y de las suscripciones móviles, y a un menor crecimiento del PIB per cápita en los países latinoamericanos?",
+  "hipotesis": "Los países latinoamericanos con mayor exposición a la publicidad digital europea experimentan menores tasas de crecimiento del PIB per cápita cuando se implementan restricciones a la publicidad dirigida."
+}
