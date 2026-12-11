@@ -1,5 +1,73 @@
 [
   {
+    "file": "2026-12-11_impacto-del-calor-extremo-de-noviembre-e.md",
+    "date": "2026-12-11",
+    "topic": "Paper",
+    "nodes": 7,
+    "mode": "suggest",
+    "review": "REESCRIBIR",
+    "qa": "APROBADO",
+    "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/ATrjHrw9PQ0wpoZSM__VKZhcMjo=/0x0:2048x1152/2048x0/images/secheresse-rechauffement-climatique-1652801.jpg",
+    "section": "Amérique Latine",
+    "news_url": "https://www.bfmtv.com/environnement/climat/pres-d-un-milliard-de-personnes-ont-connu-leur-mois-de-novembre-le-plus-chaud-sous-l-effet-du-dereglement-climatique_AD-202612090410.html",
+    "pregunta": "¿Los países latinoamericanos con mayor proporción de población urbana destinan una mayor parte del PIB al gasto público en salud?",
+    "editorial": "¿Es cierto que los países latinoamericanos con más gente viviendo en ciudades gastan más su riqueza en salud? Esa pregunta surgió cuando la noticia sobre el noviembre más caluroso del mundo recordó que el clima y la salud están más ligados de lo que pensamos.\n\nAl mirar los datos, la historia se vuelve clara en algunos lugares y confusa en otros. En Chile, la relación es tan fuerte que casi todas las ciudades que crecen también aumentan su gasto sanitario; la cifra parece casi perfecta. Brasil y Guatemala también muestran una tendencia firme: cuando el número de habitantes urbanos sube, el presupuesto destinado a salud se dispara. En Panamá la relación es algo más débil pero sigue apuntando en la misma dirección. En cambio, en Colombia, Argentina y especialmente en la Costa Rica, la historia cambia. Allí el gasto en salud no sigue el ritmo de la urbanización; en algunos casos incluso se mueve en sentido contrario o no muestra ningún patrón claro.\n\nEn resumen, la idea de que “más ciudades = más salud” no se sostiene de manera uniforme. En algunos países la evidencia es fuerte, pero en otros es débil o inexistente. Para el lector, esto significa que la relación entre urbanización y gasto en salud es compleja y depende de factores que aún no comprendemos completamente.",
+    "charts": "2026-12-11-05-31",
+    "figs": [
+      "fig11_anomaly.png",
+      "fig1_trends.png",
+      "fig2_correlation.png",
+      "fig4_countries.png",
+      "fig6_heatmap.png",
+      "fig7_boxplot.png"
+    ],
+    "truncations": [
+      {
+        "stage": "WRITE:analisis_cierre",
+        "model": "openai/gpt-oss-120b",
+        "before": 5827,
+        "after": 4523,
+        "cutChars": 3820
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 8013,
+        "after": 5501,
+        "cutChars": 7540
+      },
+      {
+        "stage": "WRITE:analisis_cierre",
+        "model": "openai/gpt-oss-120b",
+        "before": 5653,
+        "after": 4510,
+        "cutChars": 3487
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 6911,
+        "after": 4960,
+        "cutChars": 6053
+      },
+      {
+        "stage": "WRITE:analisis_cierre",
+        "model": "openai/gpt-oss-120b",
+        "before": 5623,
+        "after": 4504,
+        "cutChars": 3487
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 7694,
+        "after": 5159,
+        "cutChars": 8005
+      }
+    ],
+    "ts": "2026-12-11T05:39:33.150Z"
+  },
+  {
     "file": "2026-12-10_impacto-de-la-regulaci-n-de-publicidad-d.md",
     "date": "2026-12-10",
     "topic": "Impacto de la regulación de publicidad digital en la adopción tecnológica y el crecimiento económico en América Latina",

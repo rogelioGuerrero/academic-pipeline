@@ -1,0 +1,70 @@
+{
+  "suggestions": [
+    {
+      "titulo": "Impacto del calor extremo de noviembre en la salud pública y la urbanización en América Latina",
+      "noticia_inspiradora": "Près d’un milliard de personnes ont connu leur mois de novembre le plus chaud, sous l’effet du dérèglement climatique",
+      "afirmacion_noticia": "El récord de calor en noviembre incrementa la presión sobre los sistemas de salud, especialmente en áreas urbanas densas.",
+      "verificable_con_datos": "Se pueden verificar relaciones entre la proporción de población urbana y el gasto público en salud; no se dispone de datos directos de temperaturas ni de indicadores de morbilidad por calor.",
+      "indicadores_respaldan": [
+        "Urban population (% of total)",
+        "Current health expenditure (% of GDP)"
+      ],
+      "correlaciones_relevantes": [
+        "Urban population ↔ Current health expenditure (r=0.99 en Chile, se explorará a nivel regional)",
+        "Urban population ↔ GDP per capita (potencial correlación positiva)",
+        "Current health expenditure ↔ Life expectancy at birth (potencial correlación positiva)"
+      ],
+      "justificacion": "El dominio de salud y demografía conecta directamente con los indicadores disponibles, permitiendo analizar si los países con mayor urbanización destinan más recursos sanitarios ante eventos climáticos extremos.",
+      "pregunta": "¿Los países latinoamericanos con mayor proporción de población urbana presentan mayores gastos públicos en salud, lo que podría indicar una mayor capacidad de respuesta ante olas de calor?",
+      "hipotesis": "En América Latina, una mayor proporción de población urbana está asociada a un mayor gasto público en salud (% del PIB).",
+      "keywords_en": "urban population health expenditure climate heat Latin America"
+    },
+    {
+      "titulo": "Efectos de la subida de tipos de la Fed en la inflación y la inversión extranjera de América Latina",
+      "noticia_inspiradora": "Trump lashes out at Fed after US interest rate hike",
+      "afirmacion_noticia": "El aumento de tasas de la Fed genera presiones inflacionarias y afecta la entrada de inversión extranjera en la región.",
+      "verificable_con_datos": "Se pueden observar variaciones en la inflación y en la IED neta (% del PIB) tras cambios en la política monetaria estadounidense; no se dispone de datos de tipos de interés locales ni de flujos de capital específicos de EE.UU.",
+      "indicadores_respaldan": [
+        "Inflation, consumer prices (annual %)",
+        "Foreign direct investment, net inflows (% of GDP)",
+        "GDP growth (annual %)",
+        "Trade (% of GDP)"
+      ],
+      "correlaciones_relevantes": [
+        "Inflation ↔ GDP growth (posible relación inversa)",
+        "FDI net inflows ↔ Trade (% of GDP) (posible relación positiva)",
+        "Inflation ↔ Trade (% of GDP) (posible relación negativa)"
+      ],
+      "justificacion": "Los indicadores macroeconómicos disponibles permiten evaluar cómo la política monetaria externa se refleja en la inflación y la atracción de inversión, dominios clave para la economía latinoamericana.",
+      "pregunta": "¿El aumento de la tasa de interés de la Fed se asocia a mayores tasas de inflación y menores flujos de IED neta en los países latinoamericanos?",
+      "hipotesis": "Los aumentos de la tasa de interés de la Fed están correlacionados con incrementos de la inflación y disminuciones de la IED neta (% del PIB) en América Latina.",
+      "keywords_en": "Fed interest rate inflation foreign direct investment Latin America"
+    },
+    {
+      "titulo": "Relación entre la digitalización móvil y el crecimiento del PIB per cápita en América Latina",
+      "noticia_inspiradora": "DiversifyEU: Brussels proposes faster tariffs and a shake-up of EU supply chains",
+      "afirmacion_noticia": "Las nuevas políticas de la UE para acelerar la digitalización de cadenas de suministro pueden estimular la adopción tecnológica en América Latina, impulsando el crecimiento económico.",
+      "verificable_con_datos": "Se pueden contrastar la penetración de suscripciones móviles y usuarios de internet con el PIB per cápita; no se dispone de datos sobre políticas específicas de la UE en la región.",
+      "indicadores_respaldan": [
+        "Mobile cellular subscriptions (per 100 people)",
+        "Internet users (% of population)",
+        "GDP per capita (current US$)",
+        "GDP growth (annual %)"
+      ],
+      "correlaciones_relevantes": [
+        "Mobile subscriptions ↔ GDP per capita (positiva)",
+        "Internet users ↔ GDP growth (positiva)",
+        "Mobile subscriptions ↔ Internet users (alta correlación)"
+      ],
+      "justificacion": "El puente entre tecnología y crecimiento económico está bien cubierto por los indicadores de adopción digital y desempeño macroeconómico, permitiendo un análisis cuantitativo sólido.",
+      "pregunta": "¿Los países latinoamericanos con mayor número de suscripciones móviles y usuarios de internet presentan mayores niveles de PIB per cápita y tasas de crecimiento económico?",
+      "hipotesis": "En América Latina, una mayor penetración de suscripciones móviles y usuarios de internet está asociada a un mayor PIB per cápita y a una mayor tasa de crecimiento anual del PIB.",
+      "keywords_en": "mobile subscriptions internet penetration GDP per capita economic growth Latin America"
+    }
+  ],
+  "topic": "Impacto del calor extremo de noviembre en la salud pública y la urbanización en América Latina",
+  "angle": "Analizar si la alta concentración urbana en América Latina se traduce en mayores gastos de salud pública, como posible respuesta estructural a eventos climáticos extremos cada vez más frecuentes.",
+  "pregunta": "¿Los países latinoamericanos con mayor proporción de población urbana destinan una mayor parte del PIB al gasto público en salud?",
+  "hipotesis": "En América Latina, una mayor proporción de población urbana está asociada a un mayor gasto público en salud (% del PIB).",
+  "keywords_en": "urbanization health expenditure climate heat Latin America"
+}

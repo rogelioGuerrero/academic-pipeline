@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T02:47:06+00:00",
+  "generated": "2026-12-11T05:39:41+00:00",
   "window": {
     "from": 2015,
     "to": 2024
@@ -9,7 +9,7 @@
     "countries": 13,
     "series": 387,
     "observations": 3629,
-    "papers": 55
+    "papers": 56
   },
   "countries": [
     {
@@ -66,6 +66,26 @@
     }
   ],
   "papers": [
+    {
+      "date": "2026-12-11",
+      "file": "2026-12-11_impacto-del-calor-extremo-de-noviembre-e.md",
+      "topic": "Impacto del calor extremo de noviembre en la salud pública y la urbanización en América Latina",
+      "sample_countries": [
+        "CHL",
+        "COL",
+        "ARG",
+        "BRA",
+        "CRI"
+      ],
+      "sample_indicators": [
+        "Urban population (% of total)",
+        "Current health expenditure (% of GDP)"
+      ],
+      "indicators": [
+        "Urban population (% of total)",
+        "Current health expenditure (% of GDP)"
+      ]
+    },
     {
       "date": "2026-12-10",
       "file": "2026-12-10_impacto-de-la-regulaci-n-de-publicidad-d.md",
@@ -128,8 +148,8 @@
         "GDP per capita (current US$)"
       ],
       "indicators": [
-        "GDP per capita (current US$)",
-        "Current health expenditure (% of GDP)"
+        "Current health expenditure (% of GDP)",
+        "GDP per capita (current US$)"
       ]
     },
     {
@@ -508,8 +528,8 @@
         "Net migration (total people)"
       ],
       "indicators": [
-        "Current health expenditure (% of GDP)",
         "Urban population (% of total)",
+        "Current health expenditure (% of GDP)",
         "Net migration (total people)"
       ]
     },
@@ -552,9 +572,9 @@
         "Urban population (% of total)"
       ],
       "indicators": [
+        "Urban population (% of total)",
         "Current health expenditure (% of GDP)",
-        "Life expectancy at birth (years)",
-        "Urban population (% of total)"
+        "Life expectancy at birth (years)"
       ]
     },
     {
@@ -616,9 +636,9 @@
         "Life expectancy at birth (years)"
       ],
       "indicators": [
+        "Urban population (% of total)",
         "Current health expenditure (% of GDP)",
-        "Life expectancy at birth (years)",
-        "Urban population (% of total)"
+        "Life expectancy at birth (years)"
       ]
     },
     {
@@ -865,9 +885,9 @@
         "Urban population (% of total)"
       ],
       "indicators": [
+        "Urban population (% of total)",
         "Current health expenditure (% of GDP)",
         "Life expectancy at birth (years)",
-        "Urban population (% of total)",
         "Net migration (total people)"
       ]
     },
@@ -2873,6 +2893,11 @@
           "n_observations_expected": 130,
           "papers": [
             {
+              "date": "2026-12-11",
+              "file": "2026-12-11_impacto-del-calor-extremo-de-noviembre-e.md",
+              "topic": "Impacto del calor extremo de noviembre en la salud pública y la urbanización en América Latina"
+            },
+            {
               "date": "2026-11-12",
               "file": "2026-11-12_impacto-de-los-flujos-migratorios-netos-.md",
               "topic": "Impacto de los flujos migratorios netos en la urbanización y el gasto en salud en América Latina"
@@ -3118,6 +3143,11 @@
           "n_observations": 119,
           "n_observations_expected": 130,
           "papers": [
+            {
+              "date": "2026-12-11",
+              "file": "2026-12-11_impacto-del-calor-extremo-de-noviembre-e.md",
+              "topic": "Impacto del calor extremo de noviembre en la salud pública y la urbanización en América Latina"
+            },
             {
               "date": "2026-12-08",
               "file": "2026-12-08_costos-de-medicamentos-glp-1-y-su-relaci.md",
