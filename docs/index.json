@@ -1,5 +1,57 @@
 [
   {
+    "file": "2026-12-12_tecnolog-a-y-empleo-juvenil---los-avance.md",
+    "date": "2026-12-12",
+    "topic": "Tecnología y empleo juvenil: ¿Los avances en IA y semiconductores impulsan la inserción laboral de los jóvenes en América Latina?",
+    "nodes": 7,
+    "mode": "suggest",
+    "review": "APROBADO",
+    "qa": "APROBADO",
+    "image": "https://macdailynews.com/wp-content/uploads/2024/05/240523_tsmc.png",
+    "section": "IA & Tech",
+    "news_url": "https://macdailynews.com/2026/12/10/tsmc-arizonas-apple-silicon-production-hits-100-million-milestone-as-fifth-fab-breaks-ground/",
+    "pregunta": "¿Existe una asociación negativa entre la adopción tecnológica (usuarios de internet y suscripciones móviles) y la tasa de desempleo juvenil en América Latina?",
+    "editorial": "¿Es verdad que cuando más gente usa internet y suscripciones móviles, los jóvenes tienen menos trabajo en América Latina? Esa pregunta surgió al escuchar que TSMC en Arizona ya produjo 100 millones de chips de Apple Silicon y se abre una nueva fábrica. La idea de que la tecnología abra puertas al empleo juvenil parecía lógica, pero los datos del Banco Mundial nos cuentan otra historia.\n\nAl mirar los números de diez países, vemos que el número de suscripciones móviles por cada 100 personas se ha disparado en los últimos años, mientras que el desempleo juvenil se ha mantenido alto. Cuando las suscripciones móviles aumentan, el empleo vulnerable tiende a bajar un poco, pero la señal no es fuerte: en algunos países el cambio es casi nulo, y en otros la relación se vuelve casi insignificante. Por otro lado, el uso de internet, que también creció, no muestra una tendencia clara; en algunos lugares la brecha de empleo juvenil se mantiene igual.\n\nEn un análisis más amplio, con datos de 12 países y varios años, el efecto de las suscripciones móviles se vuelve más evidente, aunque todavía apenas alcanza la frontera de lo confiable. En general, la historia que cuentan los números es de incertidumbre: la tecnología no garantiza automáticamente que los jóvenes encuentren trabajo. Los datos no confirman de manera concluyente la idea inicial, y la realidad parece más heterogénea de lo que la teoría sugiere.",
+    "charts": "2026-12-12-05-24",
+    "figs": [
+      "fig10_panels.png",
+      "fig11_anomaly.png",
+      "fig1_trends.png",
+      "fig2_correlation.png",
+      "fig3_regression.png",
+      "fig4_countries.png",
+      "fig5_forest.png",
+      "fig6_heatmap.png",
+      "fig7_boxplot.png",
+      "fig8_bootdist.png",
+      "fig9_residuals.png"
+    ],
+    "truncations": [
+      {
+        "stage": "WRITE:apertura_metodologia",
+        "model": "openai/gpt-oss-120b",
+        "before": 6406,
+        "after": 5328,
+        "cutChars": 3117
+      },
+      {
+        "stage": "WRITE:analisis_cierre",
+        "model": "openai/gpt-oss-120b",
+        "before": 7533,
+        "after": 4515,
+        "cutChars": 8806
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 9405,
+        "after": 5708,
+        "cutChars": 10820
+      }
+    ],
+    "ts": "2026-12-12T05:28:06.131Z"
+  },
+  {
     "file": "2026-12-11_impacto-del-calor-extremo-de-noviembre-e.md",
     "date": "2026-12-11",
     "topic": "Paper",

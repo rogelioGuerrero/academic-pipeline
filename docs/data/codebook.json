@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T05:39:41+00:00",
+  "generated": "2026-12-12T05:28:15+00:00",
   "window": {
     "from": 2015,
     "to": 2024
@@ -9,7 +9,7 @@
     "countries": 13,
     "series": 387,
     "observations": 3629,
-    "papers": 56
+    "papers": 57
   },
   "countries": [
     {
@@ -66,6 +66,32 @@
     }
   ],
   "papers": [
+    {
+      "date": "2026-12-12",
+      "file": "2026-12-12_tecnolog-a-y-empleo-juvenil---los-avance.md",
+      "topic": "Tecnología y empleo juvenil: ¿Los avances en IA y semiconductores impulsan la inserción laboral de los jóvenes en América Latina?",
+      "sample_countries": [
+        "ARG",
+        "BRA",
+        "CHL",
+        "COL",
+        "CRI"
+      ],
+      "sample_indicators": [
+        "Youth unemployment (% of labor force 15-24)",
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)",
+        "GDP per capita (current US$)",
+        "GDP growth (annual %)"
+      ],
+      "indicators": [
+        "Youth unemployment (% of labor force 15-24)",
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)",
+        "GDP per capita (current US$)",
+        "GDP growth (annual %)"
+      ]
+    },
     {
       "date": "2026-12-11",
       "file": "2026-12-11_impacto-del-calor-extremo-de-noviembre-e.md",
@@ -148,8 +174,8 @@
         "GDP per capita (current US$)"
       ],
       "indicators": [
-        "Current health expenditure (% of GDP)",
-        "GDP per capita (current US$)"
+        "GDP per capita (current US$)",
+        "Current health expenditure (% of GDP)"
       ]
     },
     {
@@ -191,8 +217,8 @@
         "Gini index"
       ],
       "indicators": [
-        "GDP growth (annual %)",
         "Youth unemployment (% of labor force 15-24)",
+        "GDP growth (annual %)",
         "Gini index"
       ]
     },
@@ -363,8 +389,8 @@
         "Youth unemployment (% of labor force 15-24)"
       ],
       "indicators": [
-        "Internet users (% of population)",
-        "Youth unemployment (% of labor force 15-24)"
+        "Youth unemployment (% of labor force 15-24)",
+        "Internet users (% of population)"
       ]
     },
     {
@@ -464,8 +490,8 @@
         "Youth unemployment (% of labor force 15-24)"
       ],
       "indicators": [
-        "Internet users (% of population)",
         "Youth unemployment (% of labor force 15-24)",
+        "Internet users (% of population)",
         "Employment in services (% of total employment)"
       ]
     },
@@ -550,8 +576,8 @@
         "Employment in services (% of total employment)"
       ],
       "indicators": [
-        "Internet users (% of population)",
         "Youth unemployment (% of labor force 15-24)",
+        "Internet users (% of population)",
         "Employment in services (% of total employment)"
       ]
     },
@@ -696,8 +722,8 @@
         "Youth unemployment (% of labor force 15-24)"
       ],
       "indicators": [
-        "GDP growth (annual %)",
         "Youth unemployment (% of labor force 15-24)",
+        "GDP growth (annual %)",
         "Poverty headcount ratio at $2.15 a day (2017 PPP, % of population)"
       ]
     },
@@ -862,8 +888,8 @@
         "Youth unemployment (% of labor force 15-24)"
       ],
       "indicators": [
-        "Internet users (% of population)",
         "Youth unemployment (% of labor force 15-24)",
+        "Internet users (% of population)",
         "Government expenditure on education (% of GDP)"
       ]
     },
@@ -932,8 +958,8 @@
         "Government expenditure on education (% of GDP)"
       ],
       "indicators": [
-        "Internet users (% of population)",
         "Youth unemployment (% of labor force 15-24)",
+        "Internet users (% of population)",
         "Government expenditure on education (% of GDP)"
       ]
     },
@@ -954,8 +980,8 @@
         "Youth unemployment (% of labor force 15-24)"
       ],
       "indicators": [
-        "Internet users (% of population)",
         "Youth unemployment (% of labor force 15-24)",
+        "Internet users (% of population)",
         "Employment in services (% of total employment)"
       ]
     },
@@ -1653,6 +1679,11 @@
           "n_observations_expected": 130,
           "papers": [
             {
+              "date": "2026-12-12",
+              "file": "2026-12-12_tecnolog-a-y-empleo-juvenil---los-avance.md",
+              "topic": "Tecnología y empleo juvenil: ¿Los avances en IA y semiconductores impulsan la inserción laboral de los jóvenes en América Latina?"
+            },
+            {
               "date": "2026-12-05",
               "file": "2026-12-05_efectos-de-la-represi-n-de-pandillas-en-.md",
               "topic": "Efectos de la represión de pandillas en la actividad económica de El Salvador"
@@ -1847,6 +1878,11 @@
           "n_observations_expected": 130,
           "papers": [
             {
+              "date": "2026-12-12",
+              "file": "2026-12-12_tecnolog-a-y-empleo-juvenil---los-avance.md",
+              "topic": "Tecnología y empleo juvenil: ¿Los avances en IA y semiconductores impulsan la inserción laboral de los jóvenes en América Latina?"
+            },
+            {
               "date": "2026-12-10",
               "file": "2026-12-10_impacto-de-la-regulaci-n-de-publicidad-d.md",
               "topic": "Impacto de la regulación de publicidad digital en la adopción tecnológica y el crecimiento económico en América Latina"
@@ -2007,6 +2043,11 @@
           "n_observations": 130,
           "n_observations_expected": 130,
           "papers": [
+            {
+              "date": "2026-12-12",
+              "file": "2026-12-12_tecnolog-a-y-empleo-juvenil---los-avance.md",
+              "topic": "Tecnología y empleo juvenil: ¿Los avances en IA y semiconductores impulsan la inserción laboral de los jóvenes en América Latina?"
+            },
             {
               "date": "2026-12-10",
               "file": "2026-12-10_impacto-de-la-regulaci-n-de-publicidad-d.md",
@@ -2613,6 +2654,11 @@
           "n_observations_expected": 130,
           "papers": [
             {
+              "date": "2026-12-12",
+              "file": "2026-12-12_tecnolog-a-y-empleo-juvenil---los-avance.md",
+              "topic": "Tecnología y empleo juvenil: ¿Los avances en IA y semiconductores impulsan la inserción laboral de los jóvenes en América Latina?"
+            },
+            {
               "date": "2026-12-10",
               "file": "2026-12-10_impacto-de-la-regulaci-n-de-publicidad-d.md",
               "topic": "Impacto de la regulación de publicidad digital en la adopción tecnológica y el crecimiento económico en América Latina"
@@ -2743,6 +2789,11 @@
           "n_observations": 129,
           "n_observations_expected": 130,
           "papers": [
+            {
+              "date": "2026-12-12",
+              "file": "2026-12-12_tecnolog-a-y-empleo-juvenil---los-avance.md",
+              "topic": "Tecnología y empleo juvenil: ¿Los avances en IA y semiconductores impulsan la inserción laboral de los jóvenes en América Latina?"
+            },
             {
               "date": "2026-12-10",
               "file": "2026-12-10_impacto-de-la-regulaci-n-de-publicidad-d.md",

@@ -1,0 +1,283 @@
+{
+  "generated": "2026-12-12T05:28:06.131Z",
+  "topic": "Tecnología y empleo juvenil: ¿Los avances en IA y semiconductores impulsan la inserción laboral de los jóvenes en América Latina?",
+  "angle": "Los indicadores de adopción tecnológica son proxies razonables de la capacidad de absorción de la economía para empleos de alta tecnología; combinados con datos de desempleo juvenil permiten explorar si la digitalización se traduce en mejores perspectivas laborales para los jóvenes.",
+  "nodes": [
+    "FETCH",
+    "SUGGEST",
+    "COMPUTE",
+    "WRITE",
+    "REVIEW",
+    "APPROVE"
+  ],
+  "iterations": {
+    "rewrite": 0,
+    "edit": 0
+  },
+  "pregunta": "¿Existe una asociación negativa entre la adopción tecnológica (usuarios de internet y suscripciones móviles) y la tasa de desempleo juvenil en América Latina?",
+  "hipotesis": "Los países latinoamericanos con mayor penetración de internet y suscripciones móviles presentan menores tasas de desempleo juvenil.",
+  "inspiringNews": {
+    "title": "TSMC Arizona’s Apple Silicon production hits 100 million milestone as fifth fab breaks ground",
+    "url": "https://macdailynews.com/2026/12/10/tsmc-arizonas-apple-silicon-production-hits-100-million-milestone-as-fifth-fab-breaks-ground/",
+    "source": "Macdailynews.com",
+    "section": "IA & Tech",
+    "image": "https://macdailynews.com/wp-content/uploads/2024/05/240523_tsmc.png"
+  },
+  "suggestMode": "suggest",
+  "suggestions": [
+    {
+      "titulo": "Impacto de la violencia organizada en la salud pública y la inversión en América Latina",
+      "noticia_inspiradora": "VIDEO -- Officials: Ten Crocodiles Discovered at Ecuadorean Gang's Alleged 'Torture Center' Were Used to 'Dispose of Their Victims' Remains'",
+      "afirmacion_noticia": "La presencia de bandas criminales violentas genera entornos de inseguridad que pueden obligar a los gobiernos a destinar más recursos al sector salud para atender lesiones y traumas.",
+      "verificable_con_datos": "Se puede verificar la relación entre niveles de violencia y gasto público en salud (% del PIB) usando indicadores de gasto en salud y urbanización como proxy de exposición a violencia; no se dispone de un indicador directo de violencia criminal.",
+      "indicadores_respaldan": [
+        "Current health expenditure (% of GDP)",
+        "Urban population (% of total)"
+      ],
+      "correlaciones_relevantes": [
+        "Urban population ↔ Current health expenditure (r≈0.99 en Chile)"
+      ],
+      "justificacion": "Aunque no hay un indicador de violencia, la urbanización está correlacionada con mayores desafíos de seguridad y, a su vez, con mayor gasto en salud; este puente permite analizar si los países con mayor urbanización (y presumible mayor violencia) destinan más recursos sanitarios.",
+      "pregunta": "¿Los países latinoamericanos con mayor proporción de población urbana destinan una mayor proporción del PIB al gasto en salud?",
+      "hipotesis": "En América Latina, una mayor proporción de población urbana está asociada a un mayor gasto público en salud como porcentaje del PIB.",
+      "keywords_en": "urbanization health expenditure violence Latin America"
+    },
+    {
+      "titulo": "Tecnología y empleo juvenil: ¿Los avances en IA y semiconductores impulsan la inserción laboral de los jóvenes en América Latina?",
+      "noticia_inspiradora": "TSMC Arizona’s Apple Silicon production hits 100 million milestone as fifth fab breaks ground",
+      "afirmacion_noticia": "El crecimiento de la producción de chips avanzados y la expansión de la IA podrían crear nuevas oportunidades de empleo para jóvenes en sectores tecnológicos.",
+      "verificable_con_datos": "Se pueden contrastar los niveles de empleo juvenil y la participación laboral con indicadores de tecnología (Internet users, Mobile cellular subscriptions) y de economía (GDP per capita, GDP growth). No se dispone de datos específicos de empleo en IA.",
+      "indicadores_respaldan": [
+        "Youth unemployment (% of labor force 15-24)",
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)",
+        "GDP per capita (current US$)",
+        "GDP growth (annual %)"
+      ],
+      "correlaciones_relevantes": [
+        "Internet users ↔ GDP per capita (previa correlación)",
+        "Mobile subscriptions ↔ Youth unemployment (a explorar)"
+      ],
+      "justificacion": "Los indicadores de adopción tecnológica son proxies razonables de la capacidad de absorción de la economía para empleos de alta tecnología; combinados con datos de desempleo juvenil permiten explorar si la digitalización se traduce en mejores perspectivas laborales para los jóvenes.",
+      "pregunta": "¿Existe una asociación negativa entre la adopción tecnológica (usuarios de internet y suscripciones móviles) y la tasa de desempleo juvenil en América Latina?",
+      "hipotesis": "Los países latinoamericanos con mayor penetración de internet y suscripciones móviles presentan menores tasas de desempleo juvenil.",
+      "keywords_en": "youth unemployment technology adoption internet mobile subscriptions Latin America"
+    },
+    {
+      "titulo": "Remesas y crecimiento económico: el efecto de los flujos de dinero enviados por migrantes en la expansión del PIB per cápita",
+      "noticia_inspiradora": "India news: Modi in Canada as New Delhi, Ottawa seek closer ties",
+      "afirmacion_noticia": "Los acuerdos bilaterales y la mayor movilidad migratoria pueden incrementar las remesas recibidas, lo que a su vez impulsa el crecimiento económico de los países receptores.",
+      "verificable_con_datos": "Se dispone de indicadores de remesas recibidas (USD) y de crecimiento del PIB per cápita; no hay datos directos de acuerdos bilaterales, pero la noticia sugiere un contexto de mayor flujo de remesas.",
+      "indicadores_respaldan": [
+        "Personal remittances received (current US$)",
+        "GDP per capita (current US$)",
+        "GDP growth (annual %)"
+      ],
+      "correlaciones_relevantes": [
+        "Remesas ↔ GDP growth (a explorar)",
+        "Remesas ↔ GDP per capita (a explorar)"
+      ],
+      "justificacion": "Los flujos de remesas son un motor reconocido de consumo y desarrollo en América Latina; relacionarlos con indicadores macroeconómicos permite evaluar el impacto real de la movilidad internacional destacada en la noticia.",
+      "pregunta": "¿Los países latinoamericanos que reciben mayores remesas per cápita experimentan un mayor crecimiento del PIB per cápita?",
+      "hipotesis": "En América Latina, mayores ingresos por remesas per cápita están asociados a un mayor crecimiento anual del PIB per cápita.",
+      "keywords_en": "remittances GDP per capita growth Latin America"
+    },
+    {
+      "titulo": "Educación superior y productividad: ¿La expansión de la matrícula universitaria se traduce en mayor valor agregado manufacturero?",
+      "noticia_inspiradora": "India news: Modi in Canada as New Delhi, Ottawa seek closer ties",
+      "afirmacion_noticia": "Los acuerdos internacionales pueden fomentar la transferencia de conocimiento y elevar la participación en educación terciaria, lo que potencialmente aumenta la productividad industrial.",
+      "verificable_con_datos": "Se pueden usar la matrícula terciaria y el valor agregado manufacturero como indicadores; no hay datos directos de transferencia de conocimiento, pero la matrícula es proxy de capital humano.",
+      "indicadores_respaldan": [
+        "Tertiary school enrollment (% gross)",
+        "Manufacturing, value added (% of GDP)"
+      ],
+      "correlaciones_relevantes": [
+        "Tertiary enrollment ↔ Manufacturing value added (a explorar)"
+      ],
+      "justificacion": "La educación terciaria es un factor clave de productividad; al combinarla con datos de valor agregado manufacturero se puede evaluar si la expansión educativa impulsa la industria, un tema relevante tras la noticia de cooperación internacional.",
+      "pregunta": "¿Existe una relación positiva entre la tasa de matrícula terciaria y el valor agregado de la manufactura en los países latinoamericanos?",
+      "hipotesis": "Los países latinoamericanos con mayor matrícula terciaria presentan un mayor valor agregado de la manufactura como porcentaje del PIB.",
+      "keywords_en": "tertiary enrollment manufacturing value added productivity Latin America"
+    }
+  ],
+  "reviewDecision": {
+    "datos_correctos": true,
+    "detalle_datos": "El paper reproduce fielmente los porcentajes de usuarios de internet (54,40 %→81,70 %), suscripciones móviles (112,20→114,60), pendientes (3,216 y 0,2667), la correlación en Brasil (r=-0,828, p=0,003, q=0,033) y los coeficientes del modelo de panel (β internet=0,1587, β móvil=-0,0645, intercept=73,7858, R²aj=0,6725, White p=0,2728).",
+    "datos_inventados": [],
+    "estructura_ok": true,
+    "coherencia_ok": true,
+    "correcciones": [],
+    "datos_faltantes": null,
+    "veredicto": "APROBADO",
+    "feedback": null,
+    "causal_check": {
+      "hard": 0,
+      "soft": 0
+    },
+    "number_check": {
+      "checked": 70,
+      "invented": 0
+    }
+  },
+  "qaDecision": {
+    "veredicto": "APROBADO",
+    "checklist": {
+      "estructura_ok": true,
+      "resumen_ok": true,
+      "bibliografia_ok": true,
+      "citas_apa_ok": true,
+      "coherencia_ok": true,
+      "datos_verificados": true,
+      "tono_academico": true,
+      "extension_ok": true
+    },
+    "palabras": 1952,
+    "issues": [],
+    "causal_check": {
+      "hard": 0,
+      "soft": 0
+    },
+    "number_check": {
+      "checked": 70,
+      "invented": 0
+    }
+  },
+  "editorial": "¿Es verdad que cuando más gente usa internet y suscripciones móviles, los jóvenes tienen menos trabajo en América Latina? Esa pregunta surgió al escuchar que TSMC en Arizona ya produjo 100 millones de chips de Apple Silicon y se abre una nueva fábrica. La idea de que la tecnología abra puertas al empleo juvenil parecía lógica, pero los datos del Banco Mundial nos cuentan otra historia.\n\nAl mirar los números de diez países, vemos que el número de suscripciones móviles por cada 100 personas se ha disparado en los últimos años, mientras que el desempleo juvenil se ha mantenido alto. Cuando las suscripciones móviles aumentan, el empleo vulnerable tiende a bajar un poco, pero la señal no es fuerte: en algunos países el cambio es casi nulo, y en otros la relación se vuelve casi insignificante. Por otro lado, el uso de internet, que también creció, no muestra una tendencia clara; en algunos lugares la brecha de empleo juvenil se mantiene igual.\n\nEn un análisis más amplio, con datos de 12 países y varios años, el efecto de las suscripciones móviles se vuelve más evidente, aunque todavía apenas alcanza la frontera de lo confiable. En general, la historia que cuentan los números es de incertidumbre: la tecnología no garantiza automáticamente que los jóvenes encuentren trabajo. Los datos no confirman de manera concluyente la idea inicial, y la realidad parece más heterogénea de lo que la teoría sugiere.",
+  "sample": {
+    "countries": [
+      "ARG",
+      "BRA",
+      "CHL",
+      "COL",
+      "CRI"
+    ],
+    "indicators": [
+      "Youth unemployment (% of labor force 15-24)",
+      "Internet users (% of population)",
+      "Mobile cellular subscriptions (per 100 people)",
+      "GDP per capita (current US$)",
+      "GDP growth (annual %)"
+    ]
+  },
+  "dataSources": {
+    "source": "World Bank API",
+    "url": "https://api.worldbank.org",
+    "indicators": 30,
+    "countries": 13,
+    "latestYear": 2024
+  },
+  "computeResults": {
+    "chartsDir": "2026-12-12-05-24",
+    "regression": {
+      "r_squared": 0.7453068226633064,
+      "n": 10
+    },
+    "correlations": 130,
+    "significantCorrelations": [
+      {
+        "x": "Youth unemployment (% of labor force 15-24) [LCN]",
+        "y": "Mobile cellular subscriptions (per 100 people) [LCN]",
+        "r": -0.8573509013528318,
+        "p": 0.001519520133192636,
+        "q": 0.021948624146115855,
+        "diff_r": -0.5656767574423608,
+        "diff_p": 0.11240038202428314,
+        "country": "LCN"
+      },
+      {
+        "x": "Youth unemployment (% of labor force 15-24) [MEX]",
+        "y": "Mobile cellular subscriptions (per 100 people) [MEX]",
+        "r": -0.8413024633223298,
+        "p": 0.0022806670526837026,
+        "q": 0.029648671684888134,
+        "diff_r": -0.6043357155907452,
+        "diff_p": 0.08475790916224096,
+        "country": "MEX"
+      },
+      {
+        "x": "Youth unemployment (% of labor force 15-24) [LCN]",
+        "y": "GDP per capita (current US$) [LCN]",
+        "r": -0.8957664312552491,
+        "p": 0.0004545953126597207,
+        "q": 0.009862083599416134,
+        "diff_r": -0.8481381534448312,
+        "diff_p": 0.003860843932584686,
+        "country": "LCN"
+      },
+      {
+        "x": "Youth unemployment (% of labor force 15-24) [MEX]",
+        "y": "GDP per capita (current US$) [MEX]",
+        "r": -0.8243972470417161,
+        "p": 0.0033459987049925116,
+        "q": 0.033459987049925116,
+        "diff_r": -0.49801690411205457,
+        "diff_p": 0.17244517386473635,
+        "country": "MEX"
+      },
+      {
+        "x": "Youth unemployment (% of labor force 15-24) [ARG]",
+        "y": "GDP per capita (current US$) [ARG]",
+        "r": -0.8957322150016291,
+        "p": 0.00045517308920382154,
+        "q": 0.009862083599416134,
+        "diff_r": -0.7440885258944439,
+        "diff_p": 0.02150569475963446,
+        "country": "ARG"
+      },
+      {
+        "x": "Youth unemployment (% of labor force 15-24) [ECU]",
+        "y": "GDP per capita (current US$) [ECU]",
+        "r": -0.8279893539959245,
+        "p": 0.003094711342988514,
+        "q": 0.033459987049925116,
+        "diff_r": -0.884019420882688,
+        "diff_p": 0.0015590883177302557,
+        "country": "ECU"
+      },
+      {
+        "x": "Internet users (% of population) [BRA]",
+        "y": "Mobile cellular subscriptions (per 100 people) [BRA]",
+        "r": -0.8280128899647679,
+        "p": 0.0030931110984291936,
+        "q": 0.033459987049925116,
+        "diff_r": -0.4187247905836885,
+        "diff_p": 0.26198987172319993,
+        "country": "BRA"
+      },
+      {
+        "x": "Internet users (% of population) [MEX]",
+        "y": "Mobile cellular subscriptions (per 100 people) [MEX]",
+        "r": 0.8716162889411965,
+        "p": 0.0010150575720795228,
+        "q": 0.018851069195762567,
+        "diff_r": -0.07534461786173456,
+        "diff_p": 0.8472334664857591,
+        "country": "MEX"
+      }
+    ]
+  },
+  "truncations": [
+    {
+      "stage": "WRITE:apertura_metodologia",
+      "model": "openai/gpt-oss-120b",
+      "before": 6406,
+      "after": 5328,
+      "cutChars": 3117
+    },
+    {
+      "stage": "WRITE:analisis_cierre",
+      "model": "openai/gpt-oss-120b",
+      "before": 7533,
+      "after": 4515,
+      "cutChars": 8806
+    },
+    {
+      "stage": "REVIEW",
+      "model": "openai/gpt-oss-120b",
+      "before": 9405,
+      "after": 5708,
+      "cutChars": 10820
+    }
+  ],
+  "elapsed": 220.2
+}

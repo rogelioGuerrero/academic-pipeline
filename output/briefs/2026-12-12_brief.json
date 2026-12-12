@@ -1,0 +1,83 @@
+{
+  "suggestions": [
+    {
+      "titulo": "Impacto de la violencia organizada en la salud pública y la inversión en América Latina",
+      "noticia_inspiradora": "VIDEO -- Officials: Ten Crocodiles Discovered at Ecuadorean Gang's Alleged 'Torture Center' Were Used to 'Dispose of Their Victims' Remains'",
+      "afirmacion_noticia": "La presencia de bandas criminales violentas genera entornos de inseguridad que pueden obligar a los gobiernos a destinar más recursos al sector salud para atender lesiones y traumas.",
+      "verificable_con_datos": "Se puede verificar la relación entre niveles de violencia y gasto público en salud (% del PIB) usando indicadores de gasto en salud y urbanización como proxy de exposición a violencia; no se dispone de un indicador directo de violencia criminal.",
+      "indicadores_respaldan": [
+        "Current health expenditure (% of GDP)",
+        "Urban population (% of total)"
+      ],
+      "correlaciones_relevantes": [
+        "Urban population ↔ Current health expenditure (r≈0.99 en Chile)"
+      ],
+      "justificacion": "Aunque no hay un indicador de violencia, la urbanización está correlacionada con mayores desafíos de seguridad y, a su vez, con mayor gasto en salud; este puente permite analizar si los países con mayor urbanización (y presumible mayor violencia) destinan más recursos sanitarios.",
+      "pregunta": "¿Los países latinoamericanos con mayor proporción de población urbana destinan una mayor proporción del PIB al gasto en salud?",
+      "hipotesis": "En América Latina, una mayor proporción de población urbana está asociada a un mayor gasto público en salud como porcentaje del PIB.",
+      "keywords_en": "urbanization health expenditure violence Latin America"
+    },
+    {
+      "titulo": "Tecnología y empleo juvenil: ¿Los avances en IA y semiconductores impulsan la inserción laboral de los jóvenes en América Latina?",
+      "noticia_inspiradora": "TSMC Arizona’s Apple Silicon production hits 100 million milestone as fifth fab breaks ground",
+      "afirmacion_noticia": "El crecimiento de la producción de chips avanzados y la expansión de la IA podrían crear nuevas oportunidades de empleo para jóvenes en sectores tecnológicos.",
+      "verificable_con_datos": "Se pueden contrastar los niveles de empleo juvenil y la participación laboral con indicadores de tecnología (Internet users, Mobile cellular subscriptions) y de economía (GDP per capita, GDP growth). No se dispone de datos específicos de empleo en IA.",
+      "indicadores_respaldan": [
+        "Youth unemployment (% of labor force 15-24)",
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)",
+        "GDP per capita (current US$)",
+        "GDP growth (annual %)"
+      ],
+      "correlaciones_relevantes": [
+        "Internet users ↔ GDP per capita (previa correlación)",
+        "Mobile subscriptions ↔ Youth unemployment (a explorar)"
+      ],
+      "justificacion": "Los indicadores de adopción tecnológica son proxies razonables de la capacidad de absorción de la economía para empleos de alta tecnología; combinados con datos de desempleo juvenil permiten explorar si la digitalización se traduce en mejores perspectivas laborales para los jóvenes.",
+      "pregunta": "¿Existe una asociación negativa entre la adopción tecnológica (usuarios de internet y suscripciones móviles) y la tasa de desempleo juvenil en América Latina?",
+      "hipotesis": "Los países latinoamericanos con mayor penetración de internet y suscripciones móviles presentan menores tasas de desempleo juvenil.",
+      "keywords_en": "youth unemployment technology adoption internet mobile subscriptions Latin America"
+    },
+    {
+      "titulo": "Remesas y crecimiento económico: el efecto de los flujos de dinero enviados por migrantes en la expansión del PIB per cápita",
+      "noticia_inspiradora": "India news: Modi in Canada as New Delhi, Ottawa seek closer ties",
+      "afirmacion_noticia": "Los acuerdos bilaterales y la mayor movilidad migratoria pueden incrementar las remesas recibidas, lo que a su vez impulsa el crecimiento económico de los países receptores.",
+      "verificable_con_datos": "Se dispone de indicadores de remesas recibidas (USD) y de crecimiento del PIB per cápita; no hay datos directos de acuerdos bilaterales, pero la noticia sugiere un contexto de mayor flujo de remesas.",
+      "indicadores_respaldan": [
+        "Personal remittances received (current US$)",
+        "GDP per capita (current US$)",
+        "GDP growth (annual %)"
+      ],
+      "correlaciones_relevantes": [
+        "Remesas ↔ GDP growth (a explorar)",
+        "Remesas ↔ GDP per capita (a explorar)"
+      ],
+      "justificacion": "Los flujos de remesas son un motor reconocido de consumo y desarrollo en América Latina; relacionarlos con indicadores macroeconómicos permite evaluar el impacto real de la movilidad internacional destacada en la noticia.",
+      "pregunta": "¿Los países latinoamericanos que reciben mayores remesas per cápita experimentan un mayor crecimiento del PIB per cápita?",
+      "hipotesis": "En América Latina, mayores ingresos por remesas per cápita están asociados a un mayor crecimiento anual del PIB per cápita.",
+      "keywords_en": "remittances GDP per capita growth Latin America"
+    },
+    {
+      "titulo": "Educación superior y productividad: ¿La expansión de la matrícula universitaria se traduce en mayor valor agregado manufacturero?",
+      "noticia_inspiradora": "India news: Modi in Canada as New Delhi, Ottawa seek closer ties",
+      "afirmacion_noticia": "Los acuerdos internacionales pueden fomentar la transferencia de conocimiento y elevar la participación en educación terciaria, lo que potencialmente aumenta la productividad industrial.",
+      "verificable_con_datos": "Se pueden usar la matrícula terciaria y el valor agregado manufacturero como indicadores; no hay datos directos de transferencia de conocimiento, pero la matrícula es proxy de capital humano.",
+      "indicadores_respaldan": [
+        "Tertiary school enrollment (% gross)",
+        "Manufacturing, value added (% of GDP)"
+      ],
+      "correlaciones_relevantes": [
+        "Tertiary enrollment ↔ Manufacturing value added (a explorar)"
+      ],
+      "justificacion": "La educación terciaria es un factor clave de productividad; al combinarla con datos de valor agregado manufacturero se puede evaluar si la expansión educativa impulsa la industria, un tema relevante tras la noticia de cooperación internacional.",
+      "pregunta": "¿Existe una relación positiva entre la tasa de matrícula terciaria y el valor agregado de la manufactura en los países latinoamericanos?",
+      "hipotesis": "Los países latinoamericanos con mayor matrícula terciaria presentan un mayor valor agregado de la manufactura como porcentaje del PIB.",
+      "keywords_en": "tertiary enrollment manufacturing value added productivity Latin America"
+    }
+  ],
+  "topic": "Impacto de la urbanización en el gasto público de salud en América Latina",
+  "angle": "Analizar si los países con mayor proporción de población urbana destinan una mayor parte del PIB al gasto en salud, considerando la presión que generan los entornos de mayor inseguridad y violencia.",
+  "pregunta": "¿Los países latinoamericanos con mayor proporción de población urbana destinan una mayor proporción del PIB al gasto público en salud?",
+  "hipotesis": "En América Latina, una mayor proporción de población urbana está asociada a un mayor gasto público en salud como porcentaje del PIB.",
+  "keywords_en": "urbanization health expenditure Latin America"
+}
