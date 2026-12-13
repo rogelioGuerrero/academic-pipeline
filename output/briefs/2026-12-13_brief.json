@@ -1,0 +1,85 @@
+{
+  "suggestions": [
+    {
+      "titulo": "El impacto del fenómeno El Niño en la vulnerabilidad laboral y la pobreza en América Latina",
+      "noticia_inspiradora": "El Niño has hit hard from California to the Amazon — and it's not over",
+      "afirmacion_noticia": "El Niño está intensificando inundaciones y reduciendo caudales de ríos, lo que amenaza los medios de vida agrícolas y aumenta la vulnerabilidad económica de la población.",
+      "verificable_con_datos": "Los efectos sobre empleo agrícola, empleo total, pobreza y vulnerabilidad laboral pueden medirse con los indicadores de Employment in agriculture (% of total employment), Youth unemployment (% of labor force 15-24), Poverty headcount ratio at $2.15 a day (% of population) y Vulnerable employment (% of total employment). No se dispone de datos climáticos directos ni de impactos sectoriales específicos de El Niño.",
+      "indicadores_respaldan": [
+        "Employment in agriculture (% of total employment)",
+        "Youth unemployment (% of labor force 15-24)",
+        "Poverty headcount ratio at $2.15 a day (2017 PPP, % of population)",
+        "Vulnerable employment (% of total employment)"
+      ],
+      "correlaciones_relevantes": [
+        "Agriculture employment ↔ Youth unemployment",
+        "Agriculture employment ↔ Poverty headcount",
+        "Vulnerable employment ↔ Poverty headcount"
+      ],
+      "justificacion": "La noticia menciona efectos climáticos que golpean al sector agrícola; los indicadores disponibles permiten evaluar si los países con mayor dependencia agrícola presentan mayores tasas de desempleo juvenil, empleo vulnerable y pobreza, proporcionando un puente directo entre clima y mercado laboral.",
+      "pregunta": "¿Los países latinoamericanos con mayor participación del sector agrícola presentan mayores tasas de desempleo juvenil y pobreza durante eventos climáticos extremos como El Niño?",
+      "hipotesis": "En América Latina, una mayor proporción del empleo en agricultura está asociada a mayores tasas de desempleo juvenil y mayor incidencia de pobreza durante periodos de El Niño.",
+      "keywords_en": "El Niño agriculture employment youth unemployment poverty Latin America"
+    },
+    {
+      "titulo": "Tecnología móvil e inclusión laboral juvenil en América Latina",
+      "noticia_inspiradora": "New AfD state premier shakes Berlin's political establishment",
+      "afirmacion_noticia": "El ascenso de líderes populistas está generando incertidumbre política que puede afectar la inversión en infraestructura digital y, por ende, la inserción laboral de los jóvenes.",
+      "verificable_con_datos": "Se pueden verificar los niveles de penetración de Internet y suscripciones móviles frente a la tasa de desempleo juvenil; sin embargo, no hay indicadores que midan la incertidumbre política ni la inversión en infraestructura digital.",
+      "indicadores_respaldan": [
+        "Youth unemployment (% of labor force 15-24)",
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)"
+      ],
+      "correlaciones_relevantes": [
+        "Internet users ↔ Youth unemployment",
+        "Mobile subscriptions ↔ Youth unemployment"
+      ],
+      "justificacion": "La hipótesis previa sobre tecnología y empleo juvenil mostró una fuerte correlación; esta noticia permite actualizar el análisis bajo un contexto político cambiante, usando los mismos indicadores de tecnología y empleo juvenil.",
+      "pregunta": "¿Los niveles de penetración de Internet y suscripciones móviles siguen estando negativamente correlacionados con la tasa de desempleo juvenil en América Latina tras cambios políticos recientes?",
+      "hipotesis": "En América Latina, mayores tasas de usuarios de Internet y suscripciones móviles se asocian a menores tasas de desempleo juvenil, aun bajo contextos políticos de incertidumbre.",
+      "keywords_en": "mobile subscriptions youth unemployment internet penetration Latin America political uncertainty"
+    },
+    {
+      "titulo": "Migración urbana y gasto público en salud durante crisis climáticas",
+      "noticia_inspiradora": "El Niño has hit hard from California to the Amazon — and it's not over",
+      "afirmacion_noticia": "El Niño provoca desplazamientos internos y presiona los sistemas de salud en áreas urbanas vulnerables.",
+      "verificable_con_datos": "Se pueden analizar la relación entre Urban population (% of total) y Current health expenditure (% of GDP); no hay datos directos de desplazamientos internos por El Niño, pero la variable urbana sirve como proxy de concentración de población potencialmente afectada.",
+      "indicadores_respaldan": [
+        "Urban population (% of total)",
+        "Current health expenditure (% of GDP)"
+      ],
+      "correlaciones_relevantes": [
+        "Urban population ↔ Current health expenditure"
+      ],
+      "justificacion": "Los hallazgos empíricos previos ya evidencian una correlación muy alta entre urbanización y gasto en salud en Chile; extender este análisis a la región permite explorar si la presión climática intensifica la necesidad de mayor gasto sanitario en zonas urbanas.",
+      "pregunta": "¿Los países latinoamericanos con mayor proporción urbana aumentan su gasto público en salud durante eventos climáticos extremos como El Niño?",
+      "hipotesis": "En América Latina, los países con mayor porcentaje de población urbana incrementan su gasto en salud como porcentaje del PIB durante periodos de El Niño.",
+      "keywords_en": "urbanization health expenditure climate shock El Niño Latin America"
+    },
+    {
+      "titulo": "Efectos de la inflación global en la capacidad de remesas y consumo de energía renovable en América Latina",
+      "noticia_inspiradora": "El Niño has hit hard from California to the Amazon — and it's not over",
+      "afirmacion_noticia": "El deterioro económico derivado del El Niño eleva la inflación, lo que reduce la capacidad de los hogares para recibir remesas y financiar energías renovables.",
+      "verificable_con_datos": "Se pueden medir Inflation, consumer prices (annual %) y Personal remittances received (USD), así como Renewable energy consumption (% of total final energy). No hay datos directos de consumo de energía renovable por hogar ni de la relación causal con la inflación.",
+      "indicadores_respaldan": [
+        "Inflation, consumer prices (annual %)",
+        "Personal remittances received (current US$)",
+        "Renewable energy consumption (% of total final energy)"
+      ],
+      "correlaciones_relevantes": [
+        "Inflation ↔ Personal remittances",
+        "Inflation ↔ Renewable energy consumption"
+      ],
+      "justificacion": "Aunque la noticia se centra en impactos climáticos, la cadena macroeconómica (inflación → remesas → inversión en energía) puede ser evaluada con los indicadores disponibles, ofreciendo un ángulo multidisciplinario (economía, finanzas y medio ambiente).",
+      "pregunta": "¿En América Latina, mayores tasas de inflación están asociadas a menores flujos de remesas y menor participación de energías renovables en la matriz energética?",
+      "hipotesis": "En la región, aumentos de la inflación reducen los ingresos por remesas y frenan la adopción de energías renovables.",
+      "keywords_en": "inflation remittances renewable energy consumption Latin America macroeconomics"
+    }
+  ],
+  "topic": "El impacto del fenómeno El Niño en la vulnerabilidad laboral y la pobreza en América Latina",
+  "angle": "Analizar cómo la dependencia del sector agrícola amplifica el desempleo juvenil, el empleo vulnerable y la incidencia de pobreza durante eventos climáticos extremos, usando indicadores de empleo, vulnerabilidad y pobreza.",
+  "pregunta": "¿Los países latinoamericanos con mayor participación del sector agrícola presentan mayores tasas de desempleo juvenil y mayor incidencia de pobreza durante periodos de El Niño?",
+  "hipotesis": "En América Latina, una mayor proporción del empleo en agricultura está asociada a mayores tasas de desempleo juvenil y mayor incidencia de pobreza durante eventos climáticos extremos como El Niño.",
+  "keywords_en": "El Niño agriculture employment youth unemployment poverty Latin America"
+}
