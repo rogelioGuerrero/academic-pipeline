@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T04:12:33+00:00",
+  "generated": "2026-12-20T17:10:34+00:00",
   "window": {
     "from": 2015,
     "to": 2024
@@ -9,7 +9,7 @@
     "countries": 13,
     "series": 387,
     "observations": 3629,
-    "papers": 57
+    "papers": 58
   },
   "countries": [
     {
@@ -66,6 +66,26 @@
     }
   ],
   "papers": [
+    {
+      "date": "2026-12-20",
+      "file": "2026-12-20_regulaciones-de-seguridad-y-su-impacto-e.md",
+      "topic": "Regulaciones de seguridad y su impacto en el gasto público de salud en ciudades latinoamericanas",
+      "sample_countries": [
+        "CHL",
+        "COL",
+        "ARG",
+        "BRA",
+        "CRI"
+      ],
+      "sample_indicators": [
+        "Urban population (% of total)",
+        "Current health expenditure (% of GDP)"
+      ],
+      "indicators": [
+        "Urban population (% of total)",
+        "Current health expenditure (% of GDP)"
+      ]
+    },
     {
       "date": "2026-12-12",
       "file": "2026-12-12_tecnolog-a-y-empleo-juvenil---los-avance.md",
@@ -174,8 +194,8 @@
         "GDP per capita (current US$)"
       ],
       "indicators": [
-        "GDP per capita (current US$)",
-        "Current health expenditure (% of GDP)"
+        "Current health expenditure (% of GDP)",
+        "GDP per capita (current US$)"
       ]
     },
     {
@@ -2944,6 +2964,11 @@
           "n_observations_expected": 130,
           "papers": [
             {
+              "date": "2026-12-20",
+              "file": "2026-12-20_regulaciones-de-seguridad-y-su-impacto-e.md",
+              "topic": "Regulaciones de seguridad y su impacto en el gasto público de salud en ciudades latinoamericanas"
+            },
+            {
               "date": "2026-12-11",
               "file": "2026-12-11_impacto-del-calor-extremo-de-noviembre-e.md",
               "topic": "Impacto del calor extremo de noviembre en la salud pública y la urbanización en América Latina"
@@ -3194,6 +3219,11 @@
           "n_observations": 119,
           "n_observations_expected": 130,
           "papers": [
+            {
+              "date": "2026-12-20",
+              "file": "2026-12-20_regulaciones-de-seguridad-y-su-impacto-e.md",
+              "topic": "Regulaciones de seguridad y su impacto en el gasto público de salud en ciudades latinoamericanas"
+            },
             {
               "date": "2026-12-11",
               "file": "2026-12-11_impacto-del-calor-extremo-de-noviembre-e.md",

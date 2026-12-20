@@ -1,0 +1,64 @@
+{
+  "suggestions": [
+    {
+      "titulo": "El auge del empleo vulnerable entre jóvenes mujeres en América Latina",
+      "noticia_inspiradora": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
+      "afirmacion_noticia": "La crisis económica obliga a mujeres a aceptar empleos de bajos salarios para sostener a sus familias.",
+      "verificable_con_datos": "Se puede medir el nivel de empleo vulnerable (% del empleo total) y la tasa de desempleo juvenil en América Latina; sin embargo, no hay datos de género específico ni de salarios en el catálogo.",
+      "indicadores_respaldan": [
+        "Vulnerable employment (% of total employment)",
+        "Youth unemployment (% of labor force 15-24)",
+        "Employment in services (% of total employment)"
+      ],
+      "correlaciones_relevantes": [
+        "Vulnerable employment ↔ Youth unemployment",
+        "Vulnerable employment ↔ Employment in services"
+      ],
+      "justificacion": "La noticia habla de mujeres en trabajos precarios, lo que se refleja en el indicador de empleo vulnerable y en la alta tasa de desempleo juvenil; estos indicadores están disponibles para todos los países latinoamericanos y permiten una comparación regional.",
+      "pregunta": "¿Los países latinoamericanos con mayor proporción de empleo vulnerable presentan también mayores tasas de desempleo juvenil?",
+      "hipotesis": "Los países con mayor empleo vulnerable tendrán tasas de desempleo juvenil superiores al promedio regional.",
+      "keywords_en": "vulnerable employment youth unemployment Latin America gender informal labor"
+    },
+    {
+      "titulo": "Regulaciones de seguridad y su impacto en el gasto público de salud en ciudades latinoamericanas",
+      "noticia_inspiradora": "Doctors, police urge ban on New Year's Eve fireworks in Germany",
+      "afirmacion_noticia": "Autoridades sanitarias y policiales piden prohibir los fuegos artificiales privados para reducir lesiones y costos de salud.",
+      "verificable_con_datos": "Se pueden relacionar los niveles de urbanización y el gasto público en salud, pero no hay datos directos de incidentes por fuegos artificiales ni de legislación específica en América Latina.",
+      "indicadores_respaldan": [
+        "Urban population (% of total)",
+        "Current health expenditure (% of GDP)"
+      ],
+      "correlaciones_relevantes": [
+        "Urban population ↔ Current health expenditure"
+      ],
+      "justificacion": "El vínculo entre mayor densidad urbana y mayor gasto en salud es fuerte en la base de datos (ej. Chile); usar esta relación permite inferir que políticas de seguridad en áreas urbanas podrían influir en el gasto sanitario.",
+      "pregunta": "¿Existe una asociación positiva entre la proporción de población urbana y el gasto público en salud en los países latinoamericanos?",
+      "hipotesis": "Los países con mayor porcentaje de población urbana gastan una mayor proporción del PIB en salud.",
+      "keywords_en": "urban population health expenditure public safety Latin America"
+    },
+    {
+      "titulo": "Penetración digital y vulnerabilidad financiera: el caso de los ciberataques a plataformas de criptoactivos",
+      "noticia_inspiradora": "The mystery firm behind a record $6.3 billion heist at Binance",
+      "afirmacion_noticia": "Hackers utilizan startups ficticias y vulnerabilidades digitales para perpetrar robos multimillonarios en criptoactivos.",
+      "verificable_con_datos": "Se pueden analizar la penetración de internet y suscripciones móviles como proxies de la exposición digital, y el PIB per cápita como indicador de capacidad económica; no hay indicadores de criptoactivos ni de ciberseguridad específica.",
+      "indicadores_respaldan": [
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)",
+        "GDP per capita (current US$)"
+      ],
+      "correlaciones_relevantes": [
+        "Internet users ↔ GDP per capita",
+        "Mobile subscriptions ↔ GDP per capita"
+      ],
+      "justificacion": "La noticia destaca riesgos asociados a la alta digitalización; los indicadores de usuarios de internet y suscripciones móviles permiten medir el nivel de digitalización, mientras que el PIB per cápita refleja la capacidad económica que podría estar en juego en incidentes de cripto‑robo.",
+      "pregunta": "¿Los países latinoamericanos con mayor penetración de internet y suscripciones móviles presentan mayores PIB per cápita, lo que podría indicar mayor exposición a riesgos financieros digitales?",
+      "hipotesis": "Una mayor penetración digital se asocia positivamente con un mayor PIB per cápita en América Latina.",
+      "keywords_en": "digital penetration GDP per capita cybercrime Latin America internet mobile subscriptions"
+    }
+  ],
+  "topic": "Penetración digital y vulnerabilidad financiera en América Latina",
+  "angle": "Analizar cómo la alta adopción de tecnologías digitales (internet y móviles) se correlaciona con mayores niveles de PIB per cápita, sugiriendo una mayor exposición a riesgos financieros digitales como los ciberataques a criptoactivos.",
+  "pregunta": "¿Los países latinoamericanos con mayor penetración de internet y suscripciones móviles presentan mayores PIB per cápita, indicando una mayor exposición potencial a riesgos financieros digitales?",
+  "hipotesis": "Una mayor penetración digital (internet y suscripciones móviles) está positivamente asociada con un mayor PIB per cápita en América Latina.",
+  "keywords_en": "digital adoption GDP per capita cyber risk Latin America internet mobile"
+}
