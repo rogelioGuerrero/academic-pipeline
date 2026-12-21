@@ -1,0 +1,80 @@
+{
+  "suggestions": [
+    {
+      "titulo": "Impacto de la digitalización en el desempleo juvenil en América Latina",
+      "noticia_inspiradora": "AI wedding bells set off alarm bells at OpenAI",
+      "afirmacion_noticia": "Los avances rápidos en IA generan preocupación sobre su efecto en el mercado laboral, especialmente entre los jóvenes.",
+      "verificable_con_datos": "Se puede comprobar la relación entre penetración de internet y suscripciones móviles con la tasa de desempleo juvenil; no se pueden medir directamente los efectos de la IA específica ni la percepción de alarma.",
+      "indicadores_respaldan": [
+        "Youth unemployment (% of labor force 15-24)",
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)"
+      ],
+      "correlaciones_relevantes": [
+        "Youth unemployment vs Internet users",
+        "Youth unemployment vs Mobile subscriptions"
+      ],
+      "justificacion": "La noticia habla de IA, pero el vínculo más directo con los datos disponibles es la digitalización (internet y móvil) y su posible efecto sobre el desempleo juvenil, dominio ya estudiado y con indicadores claros.",
+      "pregunta": "¿Mayor penetración de internet y suscripciones móviles se asocian a menores tasas de desempleo juvenil en los países latinoamericanos?",
+      "hipotesis": "Los países latinoamericanos con mayor porcentaje de usuarios de internet y suscripciones móviles presentan tasas de desempleo juvenil significativamente menores.",
+      "keywords_en": "youth unemployment digitalization internet mobile subscriptions Latin America"
+    },
+    {
+      "titulo": "Relación entre urbanización y gasto en salud pública en América Latina",
+      "noticia_inspiradora": "AI wedding bells set off alarm bells at OpenAI",
+      "afirmacion_noticia": "El auge de tecnologías emergentes plantea retos para los sistemas de salud en áreas urbanas densas.",
+      "verificable_con_datos": "Se puede verificar la asociación entre población urbana y gasto en salud; no se pueden medir los retos específicos de la IA en salud con los indicadores disponibles.",
+      "indicadores_respaldan": [
+        "Urban population (% of total)",
+        "Current health expenditure (% of GDP)"
+      ],
+      "correlaciones_relevantes": [
+        "Urban population vs Current health expenditure"
+      ],
+      "justificacion": "Aunque la noticia no menciona salud, el contexto de tecnología en entornos urbanos permite usar la relación probada entre urbanización y gasto sanitario, respaldada por datos reales.",
+      "pregunta": "¿Los países latinoamericanos con mayor proporción de población urbana destinan una mayor proporción del PIB al gasto en salud?",
+      "hipotesis": "Existe una correlación positiva fuerte entre la proporción de población urbana y el gasto público en salud (% del PIB) en América Latina.",
+      "keywords_en": "urbanization health expenditure public spending Latin America"
+    },
+    {
+      "titulo": "Efectos de la inflación global en las remesas recibidas por América Latina",
+      "noticia_inspiradora": "AI wedding bells set off alarm bells at OpenAI",
+      "afirmacion_noticia": "La volatilidad económica mundial, impulsada en parte por la IA y la inflación, afecta los flujos de remesas a la región.",
+      "verificable_con_datos": "Se puede analizar la relación entre la inflación al consumidor y los montos de remesas recibidas; no se pueden aislar los efectos de la IA ni otros factores macroeconómicos.",
+      "indicadores_respaldan": [
+        "Inflation, consumer prices (annual %)",
+        "Personal remittances received (current US$)"
+      ],
+      "correlaciones_relevantes": [
+        "Inflation vs Personal remittances"
+      ],
+      "justificacion": "La noticia sugiere incertidumbre económica; la inflación es un indicador macro disponible que puede influir en la capacidad de los emigrantes para enviar remesas, permitiendo un análisis cuantitativo.",
+      "pregunta": "¿A mayor inflación anual en los países latinoamericanos se asocian menores ingresos por remesas personales?",
+      "hipotesis": "Los países latinoamericanos con mayores tasas de inflación anual experimentan una disminución en los ingresos por remesas recibidas.",
+      "keywords_en": "inflation remittances Latin America economic volatility"
+    },
+    {
+      "titulo": "Conexión entre inversión extranjera directa y comercio en economías caribeñas tras aumentos de seguridad marítima",
+      "noticia_inspiradora": "AI wedding bells set off alarm bells at OpenAI",
+      "afirmacion_noticia": "El desarrollo de tecnologías de IA en seguridad marítima podría influir en la atracción de inversión extranjera y en los volúmenes de comercio en el Caribe.",
+      "verificable_con_datos": "Se pueden correlacionar IED neta y comercio como porcentaje del PIB; no se pueden medir directamente el impacto de la IA en la seguridad marítima con los indicadores disponibles.",
+      "indicadores_respaldan": [
+        "Foreign direct investment, net inflows (% of GDP)",
+        "Trade (% of GDP)",
+        "GDP growth (annual %)"
+      ],
+      "correlaciones_relevantes": [
+        "FDI vs Trade",
+        "FDI vs GDP growth"
+      ],
+      "justificacion": "Aunque la noticia original no trata de seguridad marítima, el vínculo entre tecnología (IA) y seguridad permite explorar la relación entre IED y comercio, dominios con datos disponibles y previamente estudiados.",
+      "pregunta": "¿Los países caribeños con mayores flujos de IED neta presentan mayores niveles de comercio como % del PIB?",
+      "hipotesis": "En el Caribe, mayores ingresos de IED neta están asociados a un mayor porcentaje del PIB dedicado al comercio internacional.",
+      "keywords_en": "foreign direct investment trade Caribbean security maritime AI"
+    }
+  ],
+  "topic": "Impacto de la digitalización en el desempleo juvenil en América Latina",
+  "angle": "Analizar cómo la mayor penetración de internet y la proliferación de suscripciones móviles están relacionadas con la reducción del desempleo juvenil, usando datos de la World Bank para validar la hipótesis.",
+  "pregunta": "¿Mayor penetración de internet y suscripciones móviles se asocian a menores tasas de desempleo juvenil en los países latinoamericanos?",
+  "hipotesis": "Los países latinoamericanos con mayor porcentaje de usuarios de internet y suscripciones móviles presentan tasas de desempleo juvenil significativamente menores."
+}
