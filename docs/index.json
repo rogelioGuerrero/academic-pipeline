@@ -1,5 +1,50 @@
 [
   {
+    "file": "2026-12-22_relaci-n-entre-la-actividad-tecnol-gica-.md",
+    "date": "2026-12-22",
+    "topic": "Relación entre la actividad tecnológica y el desempleo juvenil en América Latina",
+    "nodes": 7,
+    "mode": "suggest",
+    "review": "APROBADO",
+    "qa": "APROBADO",
+    "image": "https://i.abcnewsfe.com/a/bbb05678-53e1-480e-98f2-b708ccdf8a69/wirestory_e6ee80b5ae3daa0015afeb1257081fa1_16x9.jpg?w=1600",
+    "section": "América Latina",
+    "news_url": "https://abcnews.com/Business/wireStory/copper-mine-spilling-contaminated-water-chilean-river-official-139077517",
+    "pregunta": "¿Los países latinoamericanos con mayor penetración de internet y suscripciones móviles presentan tasas de desempleo juvenil más bajas?",
+    "editorial": "¿Es cierto que los países de Latinoamérica con más acceso a internet y más suscripciones móviles tienen menos desempleo juvenil? Esa pregunta surgió mientras leía la noticia sobre la mina de cobre que sigue vertiendo agua contaminada en un río chileno, y pensé que, si la tecnología ayuda a crear empleos, quizá los jóvenes en los países con mayor conectividad tendrían más oportunidades.\n\nAl mirar los datos, la historia no es tan clara. Cuando el número de suscripciones móviles crece, el empleo vulnerable entre los jóvenes parece bajar un poco, pero la señal es débil y podría ser solo casualidad. En el análisis que comparó el crecimiento del PIB y la manufactura con el ingreso per cápita, los resultados fueron mixtos: el crecimiento económico mostró una relación moderada con mejores ingresos, pero la participación de la manufactura no mostró ningún efecto consistente. En el panel que siguió a los países a lo largo del tiempo, el crecimiento del PIB sí se asoció con mayores ingresos, pero la manufactura y el comercio no aportaron evidencia clara.\n\nEn resumen, los datos no confirman de forma contundente la idea de que la conectividad digital reduzca el desempleo juvenil. La relación parece débil y, en muchos casos, podría ser solo una coincidencia. Para quienes buscan soluciones, la tecnología es solo una pieza del rompecabezas, no la respuesta definitiva.",
+    "charts": "2026-12-22-19-10",
+    "figs": [
+      "fig10_panels.png",
+      "fig11_anomaly.png",
+      "fig1_trends.png",
+      "fig2_correlation.png",
+      "fig3_regression.png",
+      "fig4_countries.png",
+      "fig5_forest.png",
+      "fig6_heatmap.png",
+      "fig7_boxplot.png",
+      "fig8_bootdist.png",
+      "fig9_residuals.png"
+    ],
+    "truncations": [
+      {
+        "stage": "WRITE:analisis_cierre",
+        "model": "openai/gpt-oss-120b",
+        "before": 6755,
+        "after": 4467,
+        "cutChars": 6653
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 9833,
+        "after": 5509,
+        "cutChars": 12828
+      }
+    ],
+    "ts": "2026-12-22T19:12:45.190Z"
+  },
+  {
     "file": "2026-12-21_impacto-de-la-digitalizaci-n-en-el-desem.md",
     "date": "2026-12-21",
     "topic": "Impacto de la digitalización en el desempleo juvenil en América Latina",

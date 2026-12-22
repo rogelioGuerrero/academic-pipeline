@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T21:07:32+00:00",
+  "generated": "2026-12-22T19:12:52+00:00",
   "window": {
     "from": 2015,
     "to": 2024
@@ -9,7 +9,7 @@
     "countries": 13,
     "series": 387,
     "observations": 3629,
-    "papers": 59
+    "papers": 60
   },
   "countries": [
     {
@@ -66,6 +66,32 @@
     }
   ],
   "papers": [
+    {
+      "date": "2026-12-22",
+      "file": "2026-12-22_relaci-n-entre-la-actividad-tecnol-gica-.md",
+      "topic": "Relación entre la actividad tecnológica y el desempleo juvenil en América Latina",
+      "sample_countries": [
+        "ARG",
+        "BRA",
+        "CHL",
+        "COL",
+        "CRI"
+      ],
+      "sample_indicators": [
+        "GDP per capita (current US$)",
+        "GDP growth (annual %)",
+        "Manufacturing, value added (% of GDP)",
+        "Trade (% of GDP)",
+        "Foreign direct investment, net inflows (% of GDP)"
+      ],
+      "indicators": [
+        "GDP per capita (current US$)",
+        "GDP growth (annual %)",
+        "Manufacturing, value added (% of GDP)",
+        "Trade (% of GDP)",
+        "Foreign direct investment, net inflows (% of GDP)"
+      ]
+    },
     {
       "date": "2026-12-21",
       "file": "2026-12-21_impacto-de-la-digitalizaci-n-en-el-desem.md",
@@ -127,11 +153,11 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
+        "GDP per capita (current US$)",
+        "GDP growth (annual %)",
         "Youth unemployment (% of labor force 15-24)",
         "Internet users (% of population)",
-        "Mobile cellular subscriptions (per 100 people)",
-        "GDP per capita (current US$)",
-        "GDP growth (annual %)"
+        "Mobile cellular subscriptions (per 100 people)"
       ]
     },
     {
@@ -172,10 +198,10 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "Internet users (% of population)",
-        "Mobile cellular subscriptions (per 100 people)",
         "GDP per capita (current US$)",
-        "GDP growth (annual %)"
+        "GDP growth (annual %)",
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)"
       ]
     },
     {
@@ -196,8 +222,8 @@
       ],
       "indicators": [
         "GDP growth (annual %)",
-        "Foreign direct investment, net inflows (% of GDP)",
-        "Trade (% of GDP)"
+        "Trade (% of GDP)",
+        "Foreign direct investment, net inflows (% of GDP)"
       ]
     },
     {
@@ -216,8 +242,8 @@
         "GDP per capita (current US$)"
       ],
       "indicators": [
-        "Current health expenditure (% of GDP)",
-        "GDP per capita (current US$)"
+        "GDP per capita (current US$)",
+        "Current health expenditure (% of GDP)"
       ]
     },
     {
@@ -238,8 +264,8 @@
       ],
       "indicators": [
         "GDP growth (annual %)",
-        "Foreign direct investment, net inflows (% of GDP)",
-        "Trade (% of GDP)"
+        "Trade (% of GDP)",
+        "Foreign direct investment, net inflows (% of GDP)"
       ]
     },
     {
@@ -259,8 +285,8 @@
         "Gini index"
       ],
       "indicators": [
-        "Youth unemployment (% of labor force 15-24)",
         "GDP growth (annual %)",
+        "Youth unemployment (% of labor force 15-24)",
         "Gini index"
       ]
     },
@@ -345,10 +371,10 @@
         "Foreign direct investment, net inflows (% of GDP)"
       ],
       "indicators": [
-        "Internet users (% of population)",
-        "Mobile cellular subscriptions (per 100 people)",
+        "Manufacturing, value added (% of GDP)",
         "Foreign direct investment, net inflows (% of GDP)",
-        "Manufacturing, value added (% of GDP)"
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)"
       ]
     },
     {
@@ -411,8 +437,8 @@
         "Foreign direct investment, net inflows (% of GDP)"
       ],
       "indicators": [
-        "Foreign direct investment, net inflows (% of GDP)",
-        "Trade (% of GDP)"
+        "Trade (% of GDP)",
+        "Foreign direct investment, net inflows (% of GDP)"
       ]
     },
     {
@@ -663,8 +689,8 @@
       ],
       "indicators": [
         "GDP growth (annual %)",
-        "Foreign direct investment, net inflows (% of GDP)",
-        "Trade (% of GDP)"
+        "Trade (% of GDP)",
+        "Foreign direct investment, net inflows (% of GDP)"
       ]
     },
     {
@@ -764,8 +790,8 @@
         "Youth unemployment (% of labor force 15-24)"
       ],
       "indicators": [
-        "Youth unemployment (% of labor force 15-24)",
         "GDP growth (annual %)",
+        "Youth unemployment (% of labor force 15-24)",
         "Poverty headcount ratio at $2.15 a day (2017 PPP, % of population)"
       ]
     },
@@ -786,8 +812,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "Internet users (% of population)",
         "GDP growth (annual %)",
+        "Internet users (% of population)",
         "Personal remittances received (current US$)"
       ]
     },
@@ -807,8 +833,8 @@
         "Trade (% of GDP)"
       ],
       "indicators": [
-        "Foreign direct investment, net inflows (% of GDP)",
-        "Trade (% of GDP)"
+        "Trade (% of GDP)",
+        "Foreign direct investment, net inflows (% of GDP)"
       ]
     },
     {
@@ -827,8 +853,8 @@
         "Trade (% of GDP)"
       ],
       "indicators": [
-        "Foreign direct investment, net inflows (% of GDP)",
-        "Trade (% of GDP)"
+        "Trade (% of GDP)",
+        "Foreign direct investment, net inflows (% of GDP)"
       ]
     },
     {
@@ -977,8 +1003,8 @@
         "GDP per capita (current US$)"
       ],
       "indicators": [
-        "Internet users (% of population)",
         "GDP per capita (current US$)",
+        "Internet users (% of population)",
         "Net migration (total people)",
         "Personal remittances received (current US$)"
       ]
@@ -1155,8 +1181,8 @@
       ],
       "indicators": [
         "GDP growth (annual %)",
-        "Trade (% of GDP)",
-        "Manufacturing, value added (% of GDP)"
+        "Manufacturing, value added (% of GDP)",
+        "Trade (% of GDP)"
       ]
     },
     {
@@ -1176,8 +1202,8 @@
         "GDP per capita (current US$)"
       ],
       "indicators": [
-        "Internet users (% of population)",
         "GDP per capita (current US$)",
+        "Internet users (% of population)",
         "Personal remittances received (current US$)"
       ]
     },
@@ -1231,8 +1257,8 @@
       ],
       "indicators": [
         "GDP growth (annual %)",
-        "Trade (% of GDP)",
-        "Manufacturing, value added (% of GDP)"
+        "Manufacturing, value added (% of GDP)",
+        "Trade (% of GDP)"
       ]
     },
     {
@@ -1829,6 +1855,11 @@
           "n_observations_expected": 130,
           "papers": [
             {
+              "date": "2026-12-22",
+              "file": "2026-12-22_relaci-n-entre-la-actividad-tecnol-gica-.md",
+              "topic": "Relación entre la actividad tecnológica y el desempleo juvenil en América Latina"
+            },
+            {
               "date": "2026-12-08",
               "file": "2026-12-08_seguridad-mar-tima-y-su-efecto-en-la-inv.md",
               "topic": "Seguridad marítima y su efecto en la inversión extranjera en el Caribe"
@@ -1924,6 +1955,11 @@
           "n_observations": 130,
           "n_observations_expected": 130,
           "papers": [
+            {
+              "date": "2026-12-22",
+              "file": "2026-12-22_relaci-n-entre-la-actividad-tecnol-gica-.md",
+              "topic": "Relación entre la actividad tecnológica y el desempleo juvenil en América Latina"
+            },
             {
               "date": "2026-12-12",
               "file": "2026-12-12_tecnolog-a-y-empleo-juvenil---los-avance.md",
@@ -2091,6 +2127,11 @@
           "n_observations_expected": 130,
           "papers": [
             {
+              "date": "2026-12-22",
+              "file": "2026-12-22_relaci-n-entre-la-actividad-tecnol-gica-.md",
+              "topic": "Relación entre la actividad tecnológica y el desempleo juvenil en América Latina"
+            },
+            {
               "date": "2026-12-12",
               "file": "2026-12-12_tecnolog-a-y-empleo-juvenil---los-avance.md",
               "topic": "Tecnología y empleo juvenil: ¿Los avances en IA y semiconductores impulsan la inserción laboral de los jóvenes en América Latina?"
@@ -2243,6 +2284,11 @@
           "n_observations_expected": 130,
           "papers": [
             {
+              "date": "2026-12-22",
+              "file": "2026-12-22_relaci-n-entre-la-actividad-tecnol-gica-.md",
+              "topic": "Relación entre la actividad tecnológica y el desempleo juvenil en América Latina"
+            },
+            {
               "date": "2026-11-28",
               "file": "2026-11-28_impacto-de-la-digitalizaci-n-y-la-invers.md",
               "topic": "Impacto de la digitalización y la inversión tecnológica en la atracción de inversión extranjera directa en América Latina"
@@ -2379,6 +2425,11 @@
           "n_observations": 130,
           "n_observations_expected": 130,
           "papers": [
+            {
+              "date": "2026-12-22",
+              "file": "2026-12-22_relaci-n-entre-la-actividad-tecnol-gica-.md",
+              "topic": "Relación entre la actividad tecnológica y el desempleo juvenil en América Latina"
+            },
             {
               "date": "2026-12-08",
               "file": "2026-12-08_seguridad-mar-tima-y-su-efecto-en-la-inv.md",
