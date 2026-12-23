@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T19:12:52+00:00",
+  "generated": "2026-12-23T18:58:22+00:00",
   "window": {
     "from": 2015,
     "to": 2024
@@ -9,7 +9,7 @@
     "countries": 13,
     "series": 387,
     "observations": 3629,
-    "papers": 60
+    "papers": 61
   },
   "countries": [
     {
@@ -67,6 +67,26 @@
   ],
   "papers": [
     {
+      "date": "2026-12-23",
+      "file": "2026-12-23_impacto-de-la-militarizaci-n-estadounide.md",
+      "topic": "Impacto de la militarización estadounidense en el Caribe sobre la inversión extranjera directa en América Latina",
+      "sample_countries": [
+        "ARG",
+        "BRA",
+        "CHL",
+        "COL",
+        "CRI"
+      ],
+      "sample_indicators": [
+        "Foreign direct investment, net inflows (% of GDP)",
+        "Trade (% of GDP)"
+      ],
+      "indicators": [
+        "Foreign direct investment, net inflows (% of GDP)",
+        "Trade (% of GDP)"
+      ]
+    },
+    {
       "date": "2026-12-22",
       "file": "2026-12-22_relaci-n-entre-la-actividad-tecnol-gica-.md",
       "topic": "Relación entre la actividad tecnológica y el desempleo juvenil en América Latina",
@@ -85,11 +105,11 @@
         "Foreign direct investment, net inflows (% of GDP)"
       ],
       "indicators": [
+        "Foreign direct investment, net inflows (% of GDP)",
+        "Trade (% of GDP)",
         "GDP per capita (current US$)",
         "GDP growth (annual %)",
-        "Manufacturing, value added (% of GDP)",
-        "Trade (% of GDP)",
-        "Foreign direct investment, net inflows (% of GDP)"
+        "Manufacturing, value added (% of GDP)"
       ]
     },
     {
@@ -221,9 +241,9 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "GDP growth (annual %)",
+        "Foreign direct investment, net inflows (% of GDP)",
         "Trade (% of GDP)",
-        "Foreign direct investment, net inflows (% of GDP)"
+        "GDP growth (annual %)"
       ]
     },
     {
@@ -263,9 +283,9 @@
         "Trade (% of GDP)"
       ],
       "indicators": [
-        "GDP growth (annual %)",
+        "Foreign direct investment, net inflows (% of GDP)",
         "Trade (% of GDP)",
-        "Foreign direct investment, net inflows (% of GDP)"
+        "GDP growth (annual %)"
       ]
     },
     {
@@ -371,8 +391,8 @@
         "Foreign direct investment, net inflows (% of GDP)"
       ],
       "indicators": [
-        "Manufacturing, value added (% of GDP)",
         "Foreign direct investment, net inflows (% of GDP)",
+        "Manufacturing, value added (% of GDP)",
         "Internet users (% of population)",
         "Mobile cellular subscriptions (per 100 people)"
       ]
@@ -437,8 +457,8 @@
         "Foreign direct investment, net inflows (% of GDP)"
       ],
       "indicators": [
-        "Trade (% of GDP)",
-        "Foreign direct investment, net inflows (% of GDP)"
+        "Foreign direct investment, net inflows (% of GDP)",
+        "Trade (% of GDP)"
       ]
     },
     {
@@ -497,8 +517,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "GDP growth (annual %)",
-        "Trade (% of GDP)"
+        "Trade (% of GDP)",
+        "GDP growth (annual %)"
       ]
     },
     {
@@ -517,8 +537,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "GDP growth (annual %)",
-        "Trade (% of GDP)"
+        "Trade (% of GDP)",
+        "GDP growth (annual %)"
       ]
     },
     {
@@ -537,8 +557,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "GDP growth (annual %)",
-        "Foreign direct investment, net inflows (% of GDP)"
+        "Foreign direct investment, net inflows (% of GDP)",
+        "GDP growth (annual %)"
       ]
     },
     {
@@ -601,8 +621,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "GDP growth (annual %)",
-        "Foreign direct investment, net inflows (% of GDP)"
+        "Foreign direct investment, net inflows (% of GDP)",
+        "GDP growth (annual %)"
       ]
     },
     {
@@ -688,9 +708,9 @@
         "Trade (% of GDP)"
       ],
       "indicators": [
-        "GDP growth (annual %)",
+        "Foreign direct investment, net inflows (% of GDP)",
         "Trade (% of GDP)",
-        "Foreign direct investment, net inflows (% of GDP)"
+        "GDP growth (annual %)"
       ]
     },
     {
@@ -833,8 +853,8 @@
         "Trade (% of GDP)"
       ],
       "indicators": [
-        "Trade (% of GDP)",
-        "Foreign direct investment, net inflows (% of GDP)"
+        "Foreign direct investment, net inflows (% of GDP)",
+        "Trade (% of GDP)"
       ]
     },
     {
@@ -853,8 +873,8 @@
         "Trade (% of GDP)"
       ],
       "indicators": [
-        "Trade (% of GDP)",
-        "Foreign direct investment, net inflows (% of GDP)"
+        "Foreign direct investment, net inflows (% of GDP)",
+        "Trade (% of GDP)"
       ]
     },
     {
@@ -893,8 +913,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "GDP growth (annual %)",
-        "Trade (% of GDP)"
+        "Trade (% of GDP)",
+        "GDP growth (annual %)"
       ]
     },
     {
@@ -914,9 +934,9 @@
         "Trade (% of GDP)"
       ],
       "indicators": [
+        "Trade (% of GDP)",
         "GDP per capita (current US$)",
-        "GDP growth (annual %)",
-        "Trade (% of GDP)"
+        "GDP growth (annual %)"
       ]
     },
     {
@@ -1180,9 +1200,9 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
+        "Trade (% of GDP)",
         "GDP growth (annual %)",
-        "Manufacturing, value added (% of GDP)",
-        "Trade (% of GDP)"
+        "Manufacturing, value added (% of GDP)"
       ]
     },
     {
@@ -1256,9 +1276,9 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
+        "Trade (% of GDP)",
         "GDP growth (annual %)",
-        "Manufacturing, value added (% of GDP)",
-        "Trade (% of GDP)"
+        "Manufacturing, value added (% of GDP)"
       ]
     },
     {
@@ -1855,6 +1875,11 @@
           "n_observations_expected": 130,
           "papers": [
             {
+              "date": "2026-12-23",
+              "file": "2026-12-23_impacto-de-la-militarizaci-n-estadounide.md",
+              "topic": "Impacto de la militarización estadounidense en el Caribe sobre la inversión extranjera directa en América Latina"
+            },
+            {
               "date": "2026-12-22",
               "file": "2026-12-22_relaci-n-entre-la-actividad-tecnol-gica-.md",
               "topic": "Relación entre la actividad tecnológica y el desempleo juvenil en América Latina"
@@ -2425,6 +2450,11 @@
           "n_observations": 130,
           "n_observations_expected": 130,
           "papers": [
+            {
+              "date": "2026-12-23",
+              "file": "2026-12-23_impacto-de-la-militarizaci-n-estadounide.md",
+              "topic": "Impacto de la militarización estadounidense en el Caribe sobre la inversión extranjera directa en América Latina"
+            },
             {
               "date": "2026-12-22",
               "file": "2026-12-22_relaci-n-entre-la-actividad-tecnol-gica-.md",

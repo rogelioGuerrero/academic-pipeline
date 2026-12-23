@@ -1,0 +1,84 @@
+{
+  "suggestions": [
+    {
+      "titulo": "Impacto de la militarización estadounidense en el Caribe sobre la inversión extranjera directa en América Latina",
+      "noticia_inspiradora": "US military conducting training near Cuba, Southern Command says | CNN",
+      "afirmacion_noticia": "El aumento de actividades militares de EE. UU. cerca de Cuba podría percibirse como una amenaza que desincentiva la inversión extranjera directa (FDI) en la región.",
+      "verificable_con_datos": "Se puede verificar si los niveles de FDI neto (% del PIB) varían entre países con mayor exposición a la zona de influencia militar (p.ej., Cuba, República Dominicana, Jamaica) comparados con otros países latinoamericanos; no se pueden medir percepciones de riesgo ni decisiones de inversión específicas de empresas individuales.",
+      "indicadores_respaldan": [
+        "Foreign direct investment, net inflows (% of GDP)",
+        "Trade (% of GDP)"
+      ],
+      "correlaciones_relevantes": [
+        "FDI vs. proximity to US military exercises (proxy by geographic dummy)",
+        "FDI vs. Trade (% of GDP) para controlar apertura comercial"
+      ],
+      "justificacion": "La noticia brinda un evento geopolítico concreto que puede traducirse a un factor de riesgo geográfico; los indicadores de FDI y comercio permiten cuantificar efectos macroeconómicos sin necesidad de datos de percepción.",
+      "pregunta": "¿Los países latinoamericanos más cercanos a las áreas de entrenamiento militar de EE. UU. presentan menores flujos de inversión extranjera directa en el último año?",
+      "hipotesis": "Los países latinoamericanos con mayor proximidad a ejercicios militares estadounidenses han experimentado una reducción significativa de la FDI neta (% del PIB) en 2026.",
+      "keywords_en": "foreign direct investment Latin America military exercises US Caribbean risk perception"
+    },
+    {
+      "titulo": "Participación de menores en el tráfico de drogas y su relación con el desempleo juvenil en América Latina",
+      "noticia_inspiradora": "Le nombre de mineurs mis en cause dans un trafic de stupéfiants a bondi de 55% sur les dix dernières années, selon un rapport de l'Office antistupéfiants",
+      "afirmacion_noticia": "El aumento del número de menores involucrados en el tráfico de estupefacientes refleja una falta de oportunidades laborales para la juventud latinoamericana.",
+      "verificable_con_datos": "Se pueden comparar tasas de desempleo juvenil y de NEET con la magnitud del problema de menores en drogas (aunque no hay indicador directo de tráfico de menores, se usará la tendencia como contexto); no se pueden medir directamente la participación criminal ni la oferta de drogas.",
+      "indicadores_respaldan": [
+        "Youth unemployment (% of labor force 15-24)",
+        "Share of youth not in education, employment or training (NEET, % of youth population)"
+      ],
+      "correlaciones_relevantes": [
+        "Youth unemployment vs. NEET",
+        "Youth unemployment vs. drug‑related crime proxies (external data not in catalog, pero se usa la noticia como justificación)"
+      ],
+      "justificacion": "La noticia destaca un problema social que se puede conectar a indicadores de inserción laboral juvenil disponibles, permitiendo analizar si mayores tasas de desempleo juvenil coinciden con mayor vulnerabilidad a actividades ilícitas.",
+      "pregunta": "¿Existe una asociación positiva entre la tasa de desempleo juvenil y la proporción de jóvenes NEET en los países latinoamericanos con mayor reporte de menores involucrados en tráfico de drogas?",
+      "hipotesis": "Los países latinoamericanos con mayores tasas de desempleo juvenil presentan también mayores porcentajes de jóvenes NEET, lo que sugiere vulnerabilidad al reclutamiento en el tráfico de drogas.",
+      "keywords_en": "youth unemployment NEET drug trafficking Latin America"
+    },
+    {
+      "titulo": "Digitalización y crecimiento económico post‑pandemia en América Latina",
+      "noticia_inspiradora": "US military conducting training near Cuba, Southern Command says | CNN",
+      "afirmacion_noticia": "La presencia militar de EE. UU. en la región coincide con un impulso a la infraestructura digital para reforzar la seguridad y la conectividad.",
+      "verificable_con_datos": "Se pueden analizar la relación entre usuarios de internet, suscripciones móviles y crecimiento del PIB per cápita; no se dispone de datos directos sobre inversiones en infraestructura de seguridad.",
+      "indicadores_respaldan": [
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)",
+        "GDP per capita (current US$)",
+        "GDP growth (annual %)"
+      ],
+      "correlaciones_relevantes": [
+        "Internet users vs. GDP growth",
+        "Mobile subscriptions vs. GDP per capita"
+      ],
+      "justificacion": "Aunque la noticia no menciona explícitamente digitalización, la estrategia militar suele incluir mejoras de telecomunicaciones; los indicadores permiten probar si la mayor conectividad se traduce en mayor crecimiento económico.",
+      "pregunta": "¿Los aumentos en la penetración de internet y en las suscripciones móviles están asociados a mayores tasas de crecimiento del PIB per cápita en América Latina en 2026?",
+      "hipotesis": "Los países latinoamericanos con mayores incrementos en usuarios de internet y suscripciones móviles presentan tasas de crecimiento del PIB per cápita superiores al promedio regional.",
+      "keywords_en": "internet penetration mobile subscriptions GDP growth Latin America"
+    },
+    {
+      "titulo": "Urbanización, gasto en salud y vulnerabilidad a emergencias climáticas en América Latina",
+      "noticia_inspiradora": "US military conducting training near Cuba, Southern Command says | CNN",
+      "afirmacion_noticia": "El aumento de actividades militares en zonas costeras podría exacerbar riesgos climáticos y presionar los sistemas de salud urbanos.",
+      "verificable_con_datos": "Se pueden relacionar la proporción de población urbana y el gasto en salud con indicadores de consumo energético (proxy de vulnerabilidad climática); no se dispone de datos de eventos climáticos específicos ni de impactos militares directos.",
+      "indicadores_respaldan": [
+        "Urban population (% of total)",
+        "Current health expenditure (% of GDP)",
+        "Renewable energy consumption (% of total final energy)",
+        "Electric power consumption (kWh per capita)"
+      ],
+      "correlaciones_relevantes": [
+        "Urban population vs. health expenditure",
+        "Renewable energy vs. urbanization"
+      ],
+      "justificacion": "La noticia brinda un contexto geopolítico que puede influir en la exposición urbana a riesgos; los indicadores permiten examinar cómo la urbanización y la inversión en salud se relacionan con la preparación energética frente a amenazas climáticas.",
+      "pregunta": "¿Los países latinoamericanos con mayor porcentaje de población urbana y mayor consumo de energía eléctrica per cápita destinan una mayor proporción del PIB a gasto en salud?",
+      "hipotesis": "En América Latina, mayor urbanización y consumo eléctrico per cápita están asociados a un mayor gasto público en salud (% del PIB).",
+      "keywords_en": "urban population health expenditure energy consumption Latin America"
+    }
+  ],
+  "topic": "Participación de menores en el tráfico de drogas y su relación con el desempleo juvenil en América Latina",
+  "angle": "Analizar si los altos niveles de desempleo juvenil y de jóvenes NEET crean condiciones propicias para el reclutamiento de menores en actividades de tráfico de estupefacientes.",
+  "pregunta": "¿Existe una asociación positiva entre la tasa de desempleo juvenil y la proporción de jóvenes NEET en los países latinoamericanos con mayor reporte de menores involucrados en tráfico de drogas?",
+  "hipotesis": "Los países latinoamericanos con mayores tasas de desempleo juvenil presentan también mayores porcentajes de jóvenes NEET, lo que sugiere vulnerabilidad al reclutamiento en el tráfico de drogas."
+}

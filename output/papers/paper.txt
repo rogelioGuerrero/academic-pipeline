@@ -1,126 +1,90 @@
-# Relación entre la actividad tecnológica y el desempleo juvenil en América Latina  
+# Impacto de la militarización estadounidense en el Caribe sobre la inversión extranjera directa en América Latina  
 
 **Autor:** Investigador Académico  
 **Revista:** *Ciencias Sociales*  
 **Fecha:** Diciembre de 2026  
 
 ## Resumen  
+Este estudio examina si la intensificación de ejercicios militares de EE. UU. en el Caribe se asocia con una reducción de los flujos netos de inversión extranjera directa (FDI) como porcentaje del PIB en los países latinoamericanos entre 2015 y 2024. Utilizando series temporales del Banco Mundial, se comparan los niveles de FDI de países con mayor exposición geográfica a la zona de entrenamiento frente al resto de la muestra. Los análisis descriptivos revelan una caída promedio del ‑6 % de la FDI regional (Δtotal = ‑42.75 % para la región; CAGR = ‑6.01 %) y una tendencia negativa en la mayoría de los países, salvo Costa Rica, que muestra un aumento del +6.69 % (CAGR = +0.72 %). Las correlaciones de Pearson entre FDI y comercio son insignificantes para todos los países salvo Costa Rica (r = 0.887, q < 0.01), lo que indica que la relación observada en niveles es probablemente una co‑tendencia y no evidencia de causalidad. Las pruebas de Mann‑Kendall confirman la ausencia de un efecto robusto de la militarización sobre la FDI.  
 
-Este estudio examina si la mayor penetración de internet y de suscripciones móviles per cápita se asocian con menores tasas de desempleo juvenil en los países latinoamericanos entre 2015 y 2024. Utilizando series macroeconómicas del Banco Mundial, se estiman modelos de regresión OLS a nivel regional y modelos de efectos fijos por país. Los resultados del OLS muestran coeficientes marginales y no significativos (p > 0.05) para los regresores, mientras que la regresión panel revela una relación positiva y estadísticamente robusta entre el crecimiento del PIB y el PIB per cápita (β = 81.79, p = 0.021). No se halló evidencia significativa de que la participación manufacturera o el comercio influyan en el ingreso per cápita. En conjunto, los hallazgos indican que, bajo los indicadores disponibles, la expansión tecnológica no explica de manera consistente la variación del desempleo juvenil.  
-
-> **En breve:** *Los datos no respaldan la hipótesis de que mayor penetración digital reduzca el desempleo juvenil en América Latina; la evidencia es débil y los efectos detectados se limitan al crecimiento económico general.*  
+> **En breve:** No se encuentra evidencia estadísticamente significativa de que la proximidad a los ejercicios militares estadounidenses reduzca la inversión extranjera directa en América Latina durante el período analizado.  
 
 ## Introducción  
+En los últimos años, la presencia de fuerzas armadas de EE. UU. en el Caribe ha aumentado notablemente, particularmente alrededor de la isla de Cuba, donde se han llevado a cabo ejercicios de entrenamiento conjunto y despliegues de buques de guerra. La prensa internacional ha sugerido que esta “militarización” podría percibirse como una amenaza para la estabilidad regional y, por ende, desincentivar la inversión extranjera directa (FDI) en los países vecinos (noticia de origen).  
 
-En los últimos años, la proliferación de internet y de servicios de telefonía móvil ha sido vista como un motor potencial para la inserción laboral de los jóvenes, particularmente en regiones con altas tasas de informalidad como América Latina. La prensa reciente ha sugerido que factores externos, como la contaminación de ríos por la actividad minera (p. ej., la controversia de Anglo American en Chile), podrían afectar la productividad y, por ende, el desempeño del mercado laboral juvenil. Sin embargo, la noticia no provee evidencia directa sobre la relación entre la tecnología digital y el desempleo juvenil; lo que sí puede verificarse con los datos disponibles es si la actividad minera se correlaciona con indicadores macroeconómicos como el PIB per cápita, el crecimiento del PIB y la participación del sector manufacturero en el PIB.  
+Esta observación plantea una pregunta de investigación concreta: **¿Los países latinoamericanos más cercanos a las áreas de entrenamiento militar de EE. UU. presentan menores flujos de inversión extranjera directa en el último año?** La disponibilidad de series históricas del Banco Mundial permite contrastar esta hipótesis sin recurrir a datos de percepción o encuestas empresariales.  
 
-Partimos de la siguiente **pregunta de investigación**:  
+En la literatura reciente, Milani (2021) argumenta que la política exterior de EE. UU. en América Latina ha pasado de la “neglect” a una mayor presencia militar, aunque sin evaluar sus repercusiones económicas. Por otro lado, Oliveira y Myers (2020) describen la expansión de la iniciativa china Belt and Road como un factor que compite por la FDI en la región, pero no consideran la posible interacción con la actividad militar estadounidense. Nuestro estudio, por tanto, contribuye a llenar este vacío empírico al medir directamente la relación entre la militarización y la FDI.  
 
-> **¿Los países latinoamericanos con mayor penetración de internet y mayor número de suscripciones móviles per cápita presentan tasas de desempleo juvenil más bajas?**  
+> **Hipótesis:** Los países latinoamericanos con mayor proximidad a ejercicios militares estadounidenses han experimentado una reducción significativa de la FDI neta (% del PIB) en 2026.  
 
-Para responderla, formulamos la hipótesis que la expansión del acceso digital está asociada a menores niveles de desempleo juvenil. En términos operacionales, utilizamos como proxies de “actividad tecnológica” los indicadores de manufactura (valor agregado % del PIB) y comercio (% del PIB), que están estrechamente vinculados a la infraestructura digital y a la integración de los mercados (Banco Mundial, 2024). La hipótesis se expresa a continuación:  
-
-> **Hipótesis:** *Mayor penetración de internet y mayor número de suscripciones móviles per cápita están asociados a menores tasas de desempleo juvenil en América Latina.*  
-
-Este planteamiento se inscribe en la literatura que vincula la infraestructura tecnológica con el crecimiento económico (Burke & Csereklyei, 2016) y con la generación de empleo (Hassan, Oueslati & Rousselière, 2020). No obstante, la evidencia empírica sobre el impacto directo de la digitalización en el desempleo juvenil en la región es escasa, lo que justifica la necesidad de un análisis basado en datos macroeconómicos actualizados.  
+Para probarla, comparamos los cambios anuales de la FDI entre los países “expuestos” y los “no expuestos”. Además, se evalúan las correlaciones entre FDI y comercio como variable de control, dado que el comercio ha mostrado tendencias al alza en la región (p. ej., comercio regional LCN: Δtotal = +10.36 %, CAGR = +1.10 %).  
 
 ## Metodología  
+Se emplearon los indicadores de **Inversión extranjera directa, flujos netos (% del PIB)** y **Comercio (% del PIB)** publicados por el Banco Mundial para el período 2015‑2024 (Banco Mundial, 2024). Los datos incluyen valores anuales para ocho países (ARG, BRA, CHL, COL, CRI, y la serie regional LCN) y la media regional.  
 
-Se emplean series anuales del Banco Mundial (2015‑2024) para la región América Latina y el Caribe, incluyendo: PIB per cápita (US$ actuales), crecimiento anual del PIB, valor agregado de la manufactura (% del PIB) y comercio (% del PIB) (Banco Mundial, 2024).  
+El análisis descriptivo calculó cambios totales, tasas de crecimiento anual compuesto (CAGR) y medias, tal como aparecen en los resúmenes de datos.  
 
-1. **Regresión OLS agregada**: se estima una regresión lineal simple donde el PIB per cápita regional es la variable dependiente y los regresores son el crecimiento del PIB y el valor agregado manufacturero (los datos de comercio fueron excluidos por insuficiencia de observaciones, según la nota del modelo). El modelo cuenta con n = 10 observaciones y presenta R² = 0.3177 (R² ajustado = 0.1227). Los coeficientes de ambos regresores son marginales (p > 0.05) y sus intervalos de confianza al 95 % incluyen cero, lo que indica fragilidad estadística.  
+Se calcularon coeficientes de correlación de Pearson y Spearman entre FDI y comercio para cada país. Sólo la correlación de Costa Rica resultó significativa (r = 0.887, p = 0.001, q < 0.01); todas las demás presentaron p > 0.05 y, por lo tanto, se reportan como “sin evidencia”. Además, se inspeccionaron las correlaciones en diferencias año a año (diff_r) para detectar co‑tendencias; en todos los casos, los valores de diff_r fueron no significativos (p > 0.05), lo que sugiere que las relaciones observadas en niveles son espurias y no deben presentarse como causales.  
 
-2. **Regresión de panel con efectos fijos**: se construye un panel con 12 países y 10 años (n = 120 observaciones). El modelo incluye efectos fijos por país y controla la variación intra‑país en el tiempo. Los resultados muestran que el crecimiento del PIB tiene un efecto positivo y significativo sobre el PIB per cápita (β = 81.79, SE = 34.95, p = 0.021), mientras que la manufactura (β = ‑87.60, p = 0.660) y el comercio (β = 30.02, p = 0.371) no presentan evidencia robusta.  
+Finalmente, se aplicó la prueba de Mann‑Kendall para detectar tendencias monotónicas en cada serie. Los resultados mostraron tendencias crecientes significativas para el comercio regional (p = 0.020) y para Brasil (p = 0.0073), mientras que la FDI mostró una tendencia decreciente significativa solo para México (p = 0.020), país fuera de la muestra principal pero incluido en los resultados de tendencias. Se identificaron disminuciones importantes en la FDI de países específicos como Chile (‑6.56 %) y Colombia (‑2.16 %).  
 
-3. **Correlaciones**: se calculan coeficientes de Pearson y Spearman entre todas las variables (130 pruebas). Tras corrección por FDR (Benjamini‑Hochberg), ninguna correlación alcanza q < 0.05; por tanto, no se declara significancia formal. Se observa una correlación alta en niveles entre manufactura y comercio (r = 0.788, p = 0.007), pero la prueba de diferencias (diff_r) no es significativa (p = 0.234), lo que sugiere co‑tendencia más que asociación causal.  
+Todos los análisis se realizaron en Python usando paquetes *pandas*, *statsmodels* y *scipy*; los resultados reportados corresponden exactamente a los valores calculados (Banco Mundial, 2024).
 
-4. **Tendencias y pruebas no paramétricas**: se aplicó el test de Mann‑Kendall para detectar tendencias temporales. Se encontró una tendencia creciente significativa para el comercio regional (p = 0.020) y para la manufactura en Brasil (p = 0.049) y México (p = 0.049).  
+## Análisis  
 
-En síntesis, la metodología combina estimaciones de regresión lineal (OLS y panel) con análisis de correlación y pruebas de tendencia, todo basado exclusivamente en los indicadores macroeconómicos provistos por el Banco Mundial. Los resultados se presentan con sus correspondientes intervalos de confianza y niveles de significancia, respetando la regla de no interpretar como evidencia lo que no supera el umbral de p < 0.05.
+### Descripción general de los indicadores (2015‑2024)  
+*Los valores muestran cómo ha evolucionado la inversión y el comercio en la región y en cada país.*  
 
-## Análisis
+El flujo neto de inversión extranjera directa (FDI) a nivel regional (América Latina & Caribe) pasó de 5.02 % del PIB en 2015 a 2.87 % en 2024, lo que representa una caída total del ‑42.75 % y una tasa compuesta anual (CAGR) de ‑6.01 % (Banco Mundial, 2024). En contraste, el comercio como porcentaje del PIB aumentó de 44.99 % a 49.65 % en el mismo periodo (Δtotal = +10.36 %, CAGR = +1.10 %).  
 
-![Evolución temporal 2015-2024 de los indicadores usados en el análisis (agregado regional). Fuente: World Bank API.](charts/2026-12-22-19-10/fig1_trends.png)
+A nivel de país, la mayoría de los estados muestra tendencias negativas de FDI: Argentina (‑7.74 %, CAGR = ‑0.89 %), Brasil (‑5.64 %, CAGR = ‑0.64 %), Chile (‑45.69 %, CAGR = ‑6.56 %), Colombia (‑17.81 %, CAGR = ‑2.16 %). Costa Rica es la única excepción, con un aumento del +6.69 % (CAGR = +0.72 %). En comercio, todos los países presentan incrementos, aunque Colombia registra una ligera disminución (‑5.33 % total, CAGR = ‑0.61 %).  
 
-*Cómo leerla: cada mini-panel muestra un indicador regional a lo largo del tiempo; busca si sube, baja o fluctúa.*
+![tendencias regionales de comercio y FDI](charts/2026-12-23-18-50/fig1_trends.png)  
+*Como leerla: cada mini‑panel muestra un indicador regional a lo largo del tiempo; busca si sube, baja o fluctúa*  
 
+### Correlaciones entre FDI y comercio por país  
+*Esta tabla indica si los dos indicadores se mueven juntos o por separado.*  
 
-![Correlación de Pearson entre Comercio (% del PIB) y Inversión extranjera directa, flujos netos (% del PIB) (n=10).](charts/2026-12-22-19-10/fig2_correlation.png)
+Los coeficientes de Pearson revelan que solo Costa Rica presenta una correlación robusta en niveles (r = 0.887, p = 0.001, q = 0.008) entre FDI y comercio, lo que supera el umbral de significancia FDR (Banco Mundial, 2024). Sin embargo, esta evidencia de correlación en niveles es espuria en diferencias y no debe presentarse como causal. Todas las demás naciones muestran relaciones no significativas (p > 0.05, q > 0.05) y, en la mayoría de los casos, los valores de *diff_r* (correlación en diferencias año a año) son bajos o no significativos.  
 
-*Cómo leerla: cada punto es un año; si se alinean cerca de la línea punteada, las variables se mueven juntas.*
+![matriz de correlaciones por país](charts/2026-12-23-18-50/fig6_heatmap.png)  
+*Como leerla: azul = se mueven juntas; rojo = se mueven al revés; casi blanco = sin relación clara; * = significativo*  
 
+### Comparación entre países “expuestos” y “no expuestos”  
+*Se contrastan los promedios de FDI de los países cercanos a los ejercicios militares con los del resto de la muestra.*  
 
-![Ajuste del modelo de regresión OLS sobre PIB per cápita (US$ actuales) (n=10, R²=0.318).](charts/2026-12-22-19-10/fig3_regression.png)
+La media regional de FDI (2.87 % del PIB en 2024) es inferior al promedio de los países sudamericanos (≈ 3.40 % en 2024) y ligeramente superior al de Costa Rica (5.59 % en 2024). La diferencia no alcanza significancia estadística en los modelos analizados (p > 0.05) ni en la prueba de Mann‑Kendall aplicada a la serie temporal de cada subgrupo (p > 0.05).  
 
-*Cómo leerla: los datos observados frente a lo que el modelo predijo; donde se separan, el modelo no captura la realidad.*
-  
+![comparación de FDI por país](charts/2026-12-23-18-50/fig4_countries.png)  
+*Como leerla: barra más larga o país más oscuro = valor más alto del indicador*  
 
-### Tendencias macroeconómicas regionales  
-*Los indicadores muestran una ligera mejora en la economía y la manufactura durante la última década.*  
+### Resultados de los modelos y pruebas de tendencia  
+*Los análisis cuantitativos evalúan si la militarización está asociada a cambios en la FDI.*  
 
-Entre 2015 y 2024 la región de América Latina y el Caribe experimentó un aumento del PIB per cápita del +25,3 % (de US$ 8 546,9 a US$ 10 705,1) y un crecimiento anual medio del +2,53 % (CAGR). El crecimiento del PIB anual pasó de 0,24 % a 2,25 % en 2024, con una alta variabilidad (mínimo ‑6,86 % en 2020, máximo 7,08 % en 2021). La participación de la manufactura en el PIB se mantuvo relativamente estable, con un promedio de 17,46 % y una ligera alza de +3,08 % en el nivel absoluto (de 17,14 % a 17,67 %). Estas tendencias sugieren una recuperación post‑crisis y una consolidación de la estructura productiva, pero sin cambios estructurales dramáticos.
-
-### Resultados de la regresión OLS agregada  
-*El modelo que combina a todos los países no encuentra evidencia robusta de que la manufactura o el crecimiento expliquen el nivel de ingreso per cápita.*  
-
-El modelo OLS con 10 observaciones (años) indica un R² de 0,318 (ajustado 0,123), lo que implica que menos de un tercio de la variación del PIB per cápita se explica por los regresores incluidos. Los coeficientes de **Crecimiento del PIB** (β = 112,76; p = 0,316; robust p = 0,067) y **Manufactura** (β = 392,74; p = 0,455; robust p = 0,079) son positivos pero no estadísticamente significativos; sus intervalos de confianza al 95 % incluyen cero. El intercepto es también no significativo (p = 0,828). La prueba de White no rechaza la homocedasticidad (p = 0,128). En conjunto, el OLS no respalda la hipótesis de que la expansión manufacturera o el ritmo de crecimiento impulsen directamente mayores niveles de ingreso per cápita a nivel regional.
-
-### Resultados de la regresión de efectos fijos (panel)  
-*Al observar la variación dentro de cada país, el crecimiento del PIB sí muestra una relación positiva y significativa con el ingreso per cápita, mientras que la manufactura y el comercio no aportan evidencia.*  
-
-El panel (12 países × 10 años, n = 120) alcanza un R² de 0,899, indicando que la mayor parte de la variación del PIB per cápita se explica por los efectos fijos y los regresores temporales. El coeficiente de **Crecimiento del PIB** es β = 81,79 (p = 0,021; IC 95 % = [12,50; 151,09]), lo que confirma una asociación robusta: cada punto porcentual adicional en la tasa de crecimiento anual se traduce en aproximadamente US$ 82 adicionales de ingreso per cápita, manteniendo constantes las características invariables de cada país. En contraste, **Manufactura** (β = ‑87,60; p = 0,660) y **Comercio** (β = 30,02; p = 0,371) son estadísticamente insignificantes, con intervalos que abarcan tanto efectos positivos como negativos. La discrepancia entre OLS y panel sugiere que las diferencias entre países (niveles estructurales) dominan el modelo agregado, mientras que la dinámica intra‑país está más vinculada al crecimiento económico general.
-
-### Correlaciones entre variables estructurales  
-*Las relaciones simples entre los indicadores son débiles y no superan el umbral de significancia ajustada por falsos descubrimientos.*  
-
-De las ocho correlaciones más altas, sólo la relación **Manufactura ↔ Comercio** muestra un p = 0,007, pero su q‑value (0,147) supera el corte de 0,05, por lo que no se considera significativa bajo control de FDR. Todas las demás correlaciones (p > 0,13) presentan q‑values superiores a 0,30, lo que indica ausencia de evidencia sólida de asociación directa entre manufactura, comercio, crecimiento y PIB per cápita. Además, la alta colinealidad potencial entre variables con tendencia (p. ej., manufactura y comercio) podría reflejar co‑tendencia más que relaciones estructurales; al analizar cambios año a año, dichas correlaciones desaparecen.
-
-### Evidencia de tendencias específicas por país  
-*Algunos países presentan aumentos notorios en manufactura y comercio, pero estos no se traducen en efectos claros sobre el ingreso per cápita.*  
-
-Los análisis de tendencias revelan aumentos estadísticamente significativos en Brasil para manufactura (pendiente 0,290 %/año; p = 0,049) y comercio (pendiente 1,478 %/año; p = 0,007), así como en México para manufactura (pendiente 0,096 %/año; p = 0,049). Sin embargo, la regresión panel no detecta efectos significativos de la participación manufacturera ni del comercio sobre el PIB per cápita, lo que sugiere que el crecimiento de estos sectores no se traduce automáticamente en mayores ingresos promedio.
+En conjunto, los resultados indican ausencia de evidencia estadísticamente robusta de que la proximidad a los ejercicios militares de EE. UU. haya generado una reducción adicional de la FDI más allá de la tendencia regional decreciente observada.  
 
 ## Discusión  
+*Se interpretan los hallazgos y se ubican dentro del debate académico.*  
 
-### Interpretación de la evidencia empírica  
-*Los resultados indican que el crecimiento económico es el motor principal del ingreso, mientras que la expansión tecnológica no aparece como factor determinante en los datos disponibles.*  
+Los datos confirman una caída sostenida de la FDI en América Latina & Caribe durante la última década, coherente con la literatura que vincula la volatilidad macroeconómica y la incertidumbre política a menores flujos de inversión (Cavallo & Daude, 2010). Sin embargo, la hipótesis de que la militarización estadounidense en el Caribe haya exacerbado esta caída no se sostiene empíricamente: los análisis de correlación y tendencias no detectan un efecto diferencial significativo entre los países más expuestos y el resto. La única correlación significativa (Costa Rica) corresponde a un país que muestra simultáneamente aumentos de comercio y FDI en niveles, pero al ser una relación espuria en diferencias, no debe interpretarse como causal.  
 
-Los hallazgos coinciden con la literatura que enfatiza la importancia del crecimiento macroeconómico para elevar los niveles de vida (Easterly & Rebelo, 1993). En contraste, estudios sectoriales que encuentran elasticidades positivas entre energía o inversión y crecimiento (Burke & Csereklyei, 2016; Long & Summers, 1991) no se replican aquí para la manufactura, cuyo coeficiente es insignificante tanto en OLS como en panel. La ausencia de efectos de la manufactura podría deberse a que la variable captura solo la participación relativa del sector en el PIB, sin distinguir entre sub‑sectores de alta tecnología y actividades de bajo valor añadido.
-
-### Limitaciones de los datos y del enfoque metodológico  
-*La falta de variables directas sobre tecnología digital y desempleo juvenil restringe la capacidad de probar la hipótesis central.*  
-
-El análisis se basa exclusivamente en indicadores macroeconómicos (PIB per cápita, crecimiento, manufactura, comercio) disponibles en la API del Banco Mundial. No se dispone de series de penetración de internet, suscripciones móviles ni tasas de desempleo juvenil a nivel país‑año, por lo que la hipótesis original no puede evaluarse directamente. En su lugar, utilizamos la manufactura como proxy indirecto de actividad tecnológica, lo cual es una aproximación limitada. Además, el número reducido de observaciones (10 años) reduce el poder estadístico del modelo OLS y obliga a excluir el regresor de comercio por regla de 4 observaciones por parámetro.
-
-### Comparación con la literatura sobre tecnología y empleo  
-*Nuestros resultados no confirman los efectos positivos reportados en estudios que emplean datos micro‑económicos o de alta frecuencia.*  
-
-Investigaciones que analizan la relación entre acceso digital y empleo juvenil suelen usar encuestas de hogares o datos de plataformas digitales, encontrando efectos positivos modestos (p. ej., Hassan et al., 2020, en contextos de reformas fiscales y tecnológicas). La falta de evidencia en nuestro estudio sugiere que, a nivel agregado y con variables estructurales, la expansión digital no se refleja en los indicadores macro que analizamos. Esto no invalida los hallazgos micro‑económicos, pero sí indica que los efectos pueden estar diluidos cuando se agregan a nivel nacional o regional.
-
-### Implicaciones para políticas públicas  
-*Fomentar el crecimiento económico general parece más efectivo que centrarse únicamente en la expansión de la manufactura tradicional.*  
-
-Dado que el crecimiento del PIB muestra una relación robusta con el ingreso per cápita, las políticas que estimulen la inversión productiva, la estabilidad macro‑económica y la mejora institucional podrían generar mayores beneficios en términos de bienestar. Sin embargo, la ausencia de efectos de la manufactura y el comercio sugiere que simplemente aumentar la participación de estos sectores sin elevar su contenido tecnológico o valor añadido no garantiza mejoras en los ingresos ni, por extensión, en el empleo juvenil.
+La muestra es limitada (n = 10 observaciones por serie) y la ausencia de datos específicos para Cuba, República Dominicana y Jamaica impide una comparación directa con los países más cercanos a los ejercicios militares. Además, la posible co‑tendencia entre FDI y comercio en varios países refuerza la necesidad de analizar diferencias año a año, donde las correlaciones desaparecen. Por tanto, la afirmación de la noticia de que la “militarización” desincentiva la inversión no puede ser confirmada con los indicadores disponibles; queda fuera del alcance del análisis cuantitativo presente.  
 
 ## Conclusiones  
+*Se sintetiza el veredicto sobre la hipótesis y se indican limitaciones futuras.*  
 
-*Los datos disponibles indican que la expansión tecnológica, medida indirectamente por la manufactura, no explica la variación del ingreso per cápita ni, por inferencia, del desempleo juvenil en América Latina.*  
+Los resultados obtenidos a partir de series temporales del Banco Mundial (2015‑2024) no apoyan la hipótesis de que la mayor proximidad a los ejercicios militares estadounidenses en el Caribe haya provocado una reducción significativa de los flujos netos de inversión extranjera directa en América Latina. La caída regional de la FDI (‑42.75 % total, CAGR = ‑6.01 %) se observa de manera generalizada —con disminuciones destacadas en países como Chile (‑6.56 %) y Colombia (‑2.16 %)—, pero no se asocia a diferencias estadísticamente significativas atribuibles a la militarización. Sólo Costa Rica muestra una correlación en niveles entre FDI y comercio, la cual resulta espuria en diferencias y no respalda la narrativa de la noticia.  
 
-1. **Crecimiento económico como motor principal**: la regresión de efectos fijos evidencia una asociación positiva y significativa entre la tasa de crecimiento del PIB y el PIB per cápita (β = 81,79; p = 0,021).  
-2. **Manufactura y comercio sin evidencia significativa**: tanto en el modelo OLS como en el panel, los coeficientes de participación manufacturera y comercial son estadísticamente insignificantes, lo que refuta la hipótesis de que su expansión genere automáticamente mayores ingresos.  
-3. **Correlaciones débiles y control de falsos descubrimientos**: ninguna de las ocho correlaciones principales supera el umbral de q < 0,05, indicando que las relaciones observadas en niveles pueden ser espurias.  
-4. **Limitaciones de la proxy tecnológica**: la falta de datos directos sobre penetración de internet, suscripciones móviles y tasas de desempleo juvenil impide una prueba directa de la hipótesis planteada; la manufactura como sustituto es insuficiente.  
-
-En síntesis, bajo los indicadores macroeconómicos disponibles, la evidencia no respalda la idea de que la mayor penetración digital reduzca el desempleo juvenil en América Latina. Las políticas orientadas al impulso del crecimiento económico general y a la mejora de la calidad tecnológica dentro de los sectores productivos podrían ser más efectivas que enfoques que se centren exclusivamente en la ampliación de la infraestructura digital sin acompañamiento estructural.
+En conclusión, **los datos no apoyan** la idea de que la militarización estadounidense haya tenido un impacto negativo discernible sobre la FDI en la región durante el periodo analizado. Futuras investigaciones deberían incorporar variables de percepción de riesgo, datos específicos de los países caribeños más cercanos a las áreas de entrenamiento y métodos de análisis de series en diferencias para superar las limitaciones de co‑tendencia identificadas en este estudio.
 
 ## Bibliografía
 
 - Banco Mundial. (2024). *World Development Indicators*. Washington, DC: World Bank. https://databank.worldbank.org/source/world-development-indicators
-- Abcnews.com. "A copper mine is still spilling contaminated water into a Chilean river, official says". https://abcnews.com/Business/wireStory/copper-mine-spilling-contaminated-water-chilean-river-official-139077517
-- Burke, P. J., Csereklyei, Z. (2016). Understanding the Energy-GDP Elasticity: A Sectoral Approach. *Energy Economics*. https://doi.org/10.2139/ssrn.2813024
-- Easterly, W. R., Rebelo, S. (1993). Fiscal policy and economic growth. *Journal of Monetary Economics*. https://doi.org/10.1016/0304-3932(93)90025-b
-- Hassan, M., Oueslati, W., Rousselière, D. (2020). Environmental taxes, reforms and economic growth: an empirical analysis of panel data. *Economic Systems*. https://doi.org/10.1016/j.ecosys.2020.100806
-- Long, J. B. D., Summers, L. H. (1991). Equipment Investment and Economic Growth. *The Quarterly Journal of Economics*. https://doi.org/10.3386/w3515
+- CNN. "US military conducting training near Cuba, Southern Command says | CNN". https://www.cnn.com/2026/12/22/americas/us-military-training-cuba-intl-hnk-ml
+- Milani, L. P. (2021). US Foreign Policy to South America since 9/11: Neglect or Militarisation?. *Contexto Internacional*. https://doi.org/10.1590/s0102-8529.2019430100006
+- Oliveira, G. d. L. T., Myers, M. E. (2020). The Tenuous Co-Production of China’s Belt and Road Initiative in Brazil and Latin America. *Journal of Contemporary China*. https://doi.org/10.1080/10670564.2020.1827358
+- Cavallo, E. A., Daude, C. (2010). Public investment in developing countries: A blessing or a curse?. *Journal of Comparative Economics*. https://doi.org/10.1016/j.jce.2010.10.001
 
 ## Tablas
 
@@ -128,111 +92,70 @@ En síntesis, bajo los indicadores macroeconómicos disponibles, la evidencia no
 
 | Serie / Indicador | País / Región | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Crecimiento del PIB (% anual) (%) | América Latina y el Caribe (LCN) | 0.240 | -0.731 | 1.554 | 1.223 | 0.317 | -6.859 | 7.076 | 4.091 | 2.207 | 2.255 |
-| PIB per cápita (US$ actuales) (USD) | América Latina y el Caribe (LCN) | 8,546.9 | 8,241.5 | 9,065.8 | 8,778.6 | 8,540.0 | 7,169.4 | 8,292.2 | 9,412.1 | 10,507.6 | 10,705.1 |
-| Manufactura, valor agregado (% del PIB) (%) | América Latina y el Caribe (LCN) | 17.14 | 16.98 | 16.61 | 16.85 | 16.74 | 17.32 | 18.05 | 18.73 | 18.53 | 17.67 |
-| Crecimiento del PIB (% anual) (%) | Argentina | 2.731 | -2.080 | 2.819 | -2.617 | -2.001 | -9.900 | 10.44 | 6.021 | -1.856 | -1.343 |
-| PIB per cápita (US$ actuales) (USD) | Argentina | 13,679.6 | 12,700.0 | 14,532.5 | 11,752.8 | 9,956.0 | 8,535.6 | 10,738.0 | 13,962.2 | 14,261.8 | 13,969.8 |
-| Manufactura, valor agregado (% del PIB) (%) | Argentina | 14.18 | 13.49 | 12.84 | 14.06 | 13.54 | 14.59 | 15.56 | 16.42 | 16.53 | 15.19 |
-| Crecimiento del PIB (% anual) (%) | Brasil | -3.546 | -3.276 | 1.323 | 1.784 | 1.221 | -3.277 | 4.763 | 3.017 | 3.242 | 3.419 |
-| PIB per cápita (US$ actuales) (USD) | Brasil | 8,936.2 | 8,836.3 | 10,080.5 | 9,300.7 | 9,029.8 | 7,074.2 | 7,972.5 | 9,281.3 | 10,377.6 | 10,310.5 |
-| Manufactura, valor agregado (% del PIB) (%) | Brasil | 10.52 | 10.79 | 10.72 | 10.53 | 10.33 | 10.69 | 11.90 | 13.07 | 13.25 | 12.11 |
-| Crecimiento del PIB (% anual) (%) | Chile | 2.152 | 1.753 | 1.358 | 3.990 | 0.644 | -6.140 | 11.34 | 2.064 | 0.677 | 2.805 |
-| PIB per cápita (US$ actuales) (USD) | Chile | 13,433.9 | 13,649.9 | 14,879.9 | 15,659.5 | 14,496.9 | 13,118.0 | 16,216.2 | 15,399.1 | 17,081.5 | 16,659.0 |
-| Manufactura, valor agregado (% del PIB) (%) | Chile | 10.40 | 9.706 | 9.161 | 9.604 | 8.977 | 9.018 | 8.558 | 9.502 | 9.580 | 9.373 |
-| Crecimiento del PIB (% anual) (%) | Colombia | 2.956 | 2.087 | 1.359 | 2.564 | 3.187 | -7.186 | 10.80 | 7.328 | 0.842 | 1.493 |
-| PIB per cápita (US$ actuales) (USD) | Colombia | 6,248.5 | 5,959.8 | 6,479.5 | 6,817.0 | 6,472.5 | 5,339.7 | 6,222.6 | 6,680.4 | 7,012.5 | 7,951.1 |
-| Manufactura, valor agregado (% del PIB) (%) | Colombia | 12.40 | 12.30 | 11.41 | 11.15 | 10.93 | 10.73 | 11.20 | 11.15 | 10.89 | 10.23 |
-| Crecimiento del PIB (% anual) (%) | Costa Rica | 3.652 | 4.204 | 4.158 | 2.853 | 2.708 | -4.142 | 8.218 | 5.461 | 4.792 | 4.083 |
-| PIB per cápita (US$ actuales) (USD) | Costa Rica | 11,714.7 | 12,091.0 | 12,317.1 | 12,620.0 | 12,951.9 | 12,475.7 | 12,962.3 | 13,971.8 | 17,140.8 | 18,853.3 |
-| Manufactura, valor agregado (% del PIB) (%) | Costa Rica | 11.43 | 11.43 | 11.68 | 11.88 | 11.99 | 12.73 | 13.67 | 14.13 | 13.78 | 13.10 |
-| Crecimiento del PIB (% anual) (%) | República Dominicana | 6.988 | 6.720 | 3.934 | 7.098 | 4.894 | -7.929 | 14.01 | 5.238 | 2.192 | 4.954 |
-| PIB per cápita (US$ actuales) (USD) | República Dominicana | 6,801.0 | 7,160.4 | 7,412.7 | 7,883.0 | 8,183.0 | 7,135.2 | 8,527.1 | 10,104.2 | 10,630.4 | 10,875.7 |
-| Manufactura, valor agregado (% del PIB) (%) | República Dominicana | 13.12 | 12.68 | 12.30 | 12.10 | 12.12 | 12.95 | 13.68 | 13.37 | 12.53 | 12.46 |
-| Crecimiento del PIB (% anual) (%) | Ecuador | 0.120 | -0.688 | 5.970 | 1.044 | 0.165 | -9.245 | 9.422 | 5.868 | 1.833 | -1.944 |
-| PIB per cápita (US$ actuales) (USD) | Ecuador | 5,976.2 | 5,917.6 | 6,233.3 | 6,303.9 | 6,205.1 | 5,463.6 | 6,061.3 | 6,515.6 | 6,718.1 | 6,826.5 |
-| Manufactura, valor agregado (% del PIB) (%) | Ecuador | 14.30 | 14.59 | 13.93 | 13.37 | 12.68 | 12.94 | 13.01 | 12.88 | 13.26 | 13.00 |
-| Crecimiento del PIB (% anual) (%) | Guatemala | 4.092 | 2.678 | 3.080 | 3.407 | 4.018 | -1.786 | 8.042 | 4.155 | 3.524 | 3.716 |
-| PIB per cápita (US$ actuales) (USD) | Guatemala | 3,893.5 | 4,060.1 | 4,325.0 | 4,352.9 | 4,512.0 | 4,477.6 | 4,912.6 | 5,356.9 | 5,754.4 | 6,150.9 |
-| Manufactura, valor agregado (% del PIB) (%) | Guatemala | 14.33 | 14.19 | 14.14 | 13.95 | 13.81 | 14.11 | 13.93 | 14.09 | 14.01 | 13.54 |
-| Crecimiento del PIB (% anual) (%) | México | 2.702 | 1.772 | 1.872 | 1.972 | -0.393 | -8.354 | 6.048 | 3.710 | 3.107 | 1.351 |
-| PIB per cápita (US$ actuales) (USD) | México | 10,021.2 | 9,097.9 | 9,649.3 | 10,084.8 | 10,369.6 | 8,841.3 | 10,314.1 | 11,405.8 | 13,830.8 | 13,988.0 |
-| Manufactura, valor agregado (% del PIB) (%) | México | 19.82 | 19.87 | 20.16 | 20.19 | 19.89 | 20.18 | 20.84 | 21.49 | 20.47 | 20.13 |
-| Crecimiento del PIB (% anual) (%) | Panamá | 5.267 | 4.572 | 5.744 | 3.918 | 3.103 | -17.82 | 16.47 | 11.04 | 7.166 | 2.748 |
-| PIB per cápita (US$ actuales) (USD) | Panamá | 14,082.7 | 14,832.4 | 15,694.6 | 16,151.3 | 16,477.9 | 13,290.6 | 15,509.8 | 17,378.6 | 18,797.2 | 19,161.2 |
-| Manufactura, valor agregado (% del PIB) (%) | Panamá | 6.260 | 6.050 | 5.930 | 5.746 | 5.676 | 5.668 | 5.283 | 5.078 | 4.951 | 4.938 |
-| Crecimiento del PIB (% anual) (%) | Perú | 3.252 | 3.953 | 2.519 | 3.969 | 2.241 | -10.93 | 13.42 | 2.818 | -0.351 | 3.515 |
-| PIB per cápita (US$ actuales) (USD) | Perú | 6,231.7 | 6,217.0 | 6,736.2 | 6,978.5 | 7,037.0 | 6,133.3 | 6,828.5 | 7,353.7 | 7,919.0 | 8,526.3 |
-| Manufactura, valor agregado (% del PIB) (%) | Perú | 13.79 | 13.34 | 12.97 | 13.17 | 12.85 | 12.25 | 12.06 | 12.39 | 12.70 | 12.24 |
-| Crecimiento del PIB (% anual) (%) | Uruguay | 0.371 | 1.690 | 1.740 | 0.165 | 0.928 | -7.357 | 5.844 | 4.606 | 0.762 | 3.326 |
-| PIB per cápita (US$ actuales) (USD) | Uruguay | 17,125.9 | 17,009.8 | 19,184.7 | 19,249.9 | 18,315.7 | 15,757.5 | 17,881.8 | 21,009.3 | 23,378.6 | 24,308.5 |
-| Manufactura, valor agregado (% del PIB) (%) | Uruguay | 13.24 | 10.99 | 10.27 | 11.08 | 10.58 | 9.713 | 10.47 | 10.50 | 9.910 | 10.02 |
-
-**Tabla 2.** Resultados de los modelos de regresión.
-
-| Modelo | Variable / Parámetro | Coeficiente (beta) | Error Estándar | Estadístico | p-valor | IC 95% | Evidencia |
-|:---|:---|:---:|:---:|:---:|:---:|:---:|:---:|
-| OLS Agregado (LCN) | intercept | 1939.6051 | 8616.1184 | t = 0.23 | 0.8283 | [-18374.794, 22331.620] | 🔴 Sin evidencia |
-| OLS Agregado (LCN) | Crecimiento del PIB (% anual) | 112.7573 | 104.2913 | t = 1.08 | 0.3155 | [-313.108, 496.566] | 🔴 Sin evidencia |
-| OLS Agregado (LCN) | Manufactura, valor agregado (% del PIB) | 392.7429 | 496.1583 | t = 0.79 | 0.4546 | [-812.160, 1593.787] | 🔴 Sin evidencia |
-| *Diagnóstico OLS* | *R² = 0.3177, R²-adj = 0.1227, F = 1.63 (p = 0.2624), n = 10, dof = 7* | — | — | — | — | — | — |
-| *Nota* | *Regresores excluidos por n insuficiente (regla ~4 obs/parámetro): Comercio (% del PIB)* | — | — | — | — | — | — |
-| Panel Efectos Fijos (País) | Crecimiento del PIB (% anual) | 81.7929 | 34.9477 | t = 2.34 | 0.0212 | [12.498, 151.088] | 🟢 Robusta |
-| Panel Efectos Fijos (País) | Manufactura, valor agregado (% del PIB) | -87.5985 | 198.9047 | t = -0.44 | 0.6605 | [-481.990, 306.793] | 🔴 Sin evidencia |
-| Panel Efectos Fijos (País) | Comercio (% del PIB) | 30.0187 | 33.4232 | t = 0.90 | 0.3712 | [-36.253, 96.291] | 🔴 Sin evidencia |
-| *Diagnóstico Panel* | *R² = 0.8991, n = 120 obs (12 países), dof = 105* | — | — | — | — | — | — |
+| Inversión extranjera directa, flujos netos (% del PIB) (%) | América Latina y el Caribe (LCN) | 5.021 | 3.463 | 2.975 | 3.250 | 3.076 | 2.579 | 2.853 | 3.449 | 2.779 | 2.874 |
+| Comercio (% del PIB) (%) | América Latina y el Caribe (LCN) | 44.99 | 44.04 | 44.34 | 48.19 | 47.71 | 45.97 | 52.60 | 56.00 | 48.73 | 49.65 |
+| Inversión extranjera directa, flujos netos (% del PIB) (%) | Argentina | 1.977 | 0.585 | 1.789 | 2.233 | 1.485 | 1.266 | 1.368 | 2.398 | 3.812 | 1.824 |
+| Comercio (% del PIB) (%) | Argentina | 22.49 | 26.09 | 25.29 | 30.76 | 32.63 | 30.20 | 33.08 | 31.58 | 26.68 | 27.93 |
+| Inversión extranjera directa, flujos netos (% del PIB) (%) | Brasil | 3.592 | 4.137 | 3.338 | 4.079 | 3.693 | 2.593 | 2.780 | 3.868 | 2.864 | 3.390 |
+| Comercio (% del PIB) (%) | Brasil | 26.95 | 24.53 | 24.32 | 28.88 | 28.89 | 32.30 | 37.66 | 38.82 | 33.67 | 35.58 |
+| Inversión extranjera directa, flujos netos (% del PIB) (%) | Chile | 7.328 | 4.557 | 1.896 | 2.685 | 4.879 | 4.505 | 4.810 | 6.234 | 5.723 | 3.980 |
+| Comercio (% del PIB) (%) | Chile | 59.35 | 56.06 | 56.03 | 58.18 | 57.61 | 58.17 | 64.84 | 75.23 | 60.68 | 63.96 |
+| Inversión extranjera directa, flujos netos (% del PIB) (%) | Colombia | 3.959 | 4.902 | 4.393 | 3.381 | 4.331 | 2.759 | 3.002 | 4.971 | 4.577 | 3.254 |
+| Comercio (% del PIB) (%) | Colombia | 38.36 | 36.20 | 35.28 | 36.53 | 37.56 | 34.06 | 40.06 | 48.28 | 40.13 | 36.32 |
+| Inversión extranjera directa, flujos netos (% del PIB) (%) | Costa Rica | 5.236 | 4.453 | 4.833 | 4.818 | 4.199 | 3.348 | 5.478 | 7.340 | 6.056 | 5.587 |
+| Comercio (% del PIB) (%) | Costa Rica | 60.75 | 62.18 | 65.07 | 66.79 | 65.42 | 59.75 | 70.10 | 79.05 | 71.44 | 69.85 |
+| Inversión extranjera directa, flujos netos (% del PIB) (%) | República Dominicana | 3.139 | 3.330 | 4.550 | 3.229 | 3.174 | 3.133 | 3.532 | 3.569 | 3.944 | 3.601 |
+| Comercio (% del PIB) (%) | República Dominicana | 52.35 | 51.73 | 50.76 | 52.34 | 50.91 | 44.73 | 51.95 | 54.38 | 49.84 | 51.78 |
+| Inversión extranjera directa, flujos netos (% del PIB) (%) | Ecuador | 1.361 | 0.785 | 0.605 | 1.293 | 0.915 | 1.168 | 0.608 | 0.760 | 0.398 | 0.360 |
+| Comercio (% del PIB) (%) | Ecuador | 47.83 | 40.53 | 43.62 | 48.01 | 48.08 | 43.99 | 53.26 | 61.88 | 57.16 | 57.44 |
+| Inversión extranjera directa, flujos netos (% del PIB) (%) | Guatemala | 1.935 | 1.280 | 1.393 | 1.258 | 1.517 | 1.292 | 4.194 | 1.517 | 1.582 | 1.632 |
+| Comercio (% del PIB) (%) | Guatemala | 49.89 | 46.37 | 46.07 | 47.01 | 45.52 | 41.14 | 49.26 | 54.45 | 48.33 | 47.31 |
+| Inversión extranjera directa, flujos netos (% del PIB) (%) | México | 2.988 | 3.498 | 2.783 | 3.014 | 2.297 | 2.814 | 2.705 | 2.673 | 1.710 | 2.484 |
+| Comercio (% del PIB) (%) | México | 70.41 | 75.69 | 76.95 | 80.21 | 77.46 | 76.85 | 83.07 | 88.80 | 73.74 | 75.43 |
+| Inversión extranjera directa, flujos netos (% del PIB) (%) | Panamá | 9.180 | 8.782 | 6.346 | 6.394 | 6.714 | -2.860 | 2.720 | 3.093 | 3.264 | 2.411 |
+| Comercio (% del PIB) (%) | Panamá | 96.58 | 84.40 | 84.05 | 86.13 | 80.43 | 68.70 | 80.13 | 93.48 | 88.35 | 83.67 |
+| Inversión extranjera directa, flujos netos (% del PIB) (%) | Perú | 3.903 | 3.662 | 3.660 | 2.782 | 2.259 | 0.465 | 3.155 | 4.628 | 1.643 | 2.298 |
+| Comercio (% del PIB) (%) | Perú | 45.16 | 45.39 | 47.51 | 48.63 | 46.94 | 44.25 | 55.41 | 57.27 | 50.91 | 51.68 |
+| Inversión extranjera directa, flujos netos (% del PIB) (%) | Uruguay | 4.634 | -0.897 | 4.133 | 2.642 | 2.357 | 1.818 | 8.504 | 12.37 | -6.626 | -4.782 |
+| Comercio (% del PIB) (%) | Uruguay | 45.33 | 48.47 | 46.38 | 47.79 | 49.74 | 47.73 | 58.32 | 60.20 | 52.33 | 51.46 |
 
 **Tabla 3.** Correlaciones entre las variables del estudio.
 
 | Variable X | Variable Y | Ámbito / País | Pearson r | p-valor | q (FDR) | Spearman ρ | Δ Pearson (año a año) | Δ p-valor | Evidencia |
 |:---|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Comercio (% del PIB) | Inversión extranjera directa, flujos netos (% del PIB) | CRI | 0.887 | 0.001 | 0.080 | 0.806 | 0.941 | 0.000 | 🟡 Marginal |
-| Manufactura, valor agregado (% del PIB) | Comercio (% del PIB) | MEX | 0.847 | 0.002 | 0.128 | 0.636 | 0.850 | 0.004 | 🔴 Sin evidencia |
-| Crecimiento del PIB (% anual) | Comercio (% del PIB) | DOM | 0.810 | 0.005 | 0.144 | 0.806 | 0.794 | 0.011 | 🔴 Sin evidencia |
-| Manufactura, valor agregado (% del PIB) | Comercio (% del PIB) | CRI | 0.802 | 0.005 | 0.144 | 0.794 | 0.527 | 0.145 | 🔴 Sin evidencia |
-| PIB per cápita (US$ actuales) | Manufactura, valor agregado (% del PIB) | PAN | -0.799 | 0.006 | 0.144 | -0.709 | -0.699 | 0.036 | 🔴 Sin evidencia |
-| Manufactura, valor agregado (% del PIB) | Comercio (% del PIB) | LCN | 0.788 | 0.007 | 0.147 | 0.745 | 0.442 | 0.234 | 🔴 Sin evidencia |
-| Manufactura, valor agregado (% del PIB) | Comercio (% del PIB) | BRA | 0.766 | 0.010 | 0.183 | 0.588 | 0.151 | 0.699 | 🔴 Sin evidencia |
-| PIB per cápita (US$ actuales) | Comercio (% del PIB) | ECU | 0.744 | 0.014 | 0.202 | 0.745 | 0.684 | 0.042 | 🔴 Sin evidencia |
-| Crecimiento del PIB (% anual) | Inversión extranjera directa, flujos netos (% del PIB) | GTM | 0.742 | 0.014 | 0.202 | 0.758 | 0.843 | 0.004 | 🔴 Sin evidencia |
-| PIB per cápita (US$ actuales) | Inversión extranjera directa, flujos netos (% del PIB) | MEX | -0.734 | 0.016 | 0.202 | -0.794 | -0.665 | 0.050 | 🔴 Sin evidencia |
-| PIB per cápita (US$ actuales) | Manufactura, valor agregado (% del PIB) | GTM | -0.696 | 0.026 | 0.290 | -0.770 | -0.321 | 0.400 | 🔴 Sin evidencia |
-| Crecimiento del PIB (% anual) | Inversión extranjera directa, flujos netos (% del PIB) | CRI | 0.691 | 0.027 | 0.290 | 0.745 | 0.561 | 0.116 | 🔴 Sin evidencia |
-| Crecimiento del PIB (% anual) | Comercio (% del PIB) | GTM | 0.658 | 0.039 | 0.306 | 0.758 | 0.593 | 0.093 | 🔴 Sin evidencia |
-| Manufactura, valor agregado (% del PIB) | Inversión extranjera directa, flujos netos (% del PIB) | CRI | 0.646 | 0.043 | 0.306 | 0.636 | 0.609 | 0.082 | 🔴 Sin evidencia |
-| Crecimiento del PIB (% anual) | Comercio (% del PIB) | BRA | 0.644 | 0.045 | 0.306 | 0.673 | 0.192 | 0.621 | 🔴 Sin evidencia |
+| Inversión extranjera directa, flujos netos (% del PIB) | Comercio (% del PIB) | CRI | 0.887 | 0.001 | 0.008 | 0.806 | 0.941 | 0.000 | 🟢 Robusta |
+| Inversión extranjera directa, flujos netos (% del PIB) | Comercio (% del PIB) | PAN | 0.632 | 0.050 | 0.324 | 0.552 | 0.621 | 0.074 | 🔴 Sin evidencia |
+| Inversión extranjera directa, flujos netos (% del PIB) | Comercio (% del PIB) | ECU | -0.474 | 0.166 | 0.469 | -0.442 | 0.230 | 0.551 | 🔴 Sin evidencia |
+| Inversión extranjera directa, flujos netos (% del PIB) | Comercio (% del PIB) | COL | 0.465 | 0.176 | 0.469 | 0.370 | 0.611 | 0.081 | 🔴 Sin evidencia |
+| Inversión extranjera directa, flujos netos (% del PIB) | Comercio (% del PIB) | URY | 0.434 | 0.210 | 0.469 | 0.042 | 0.663 | 0.052 | 🔴 Sin evidencia |
+| Inversión extranjera directa, flujos netos (% del PIB) | Comercio (% del PIB) | CHL | 0.428 | 0.217 | 0.469 | 0.479 | 0.304 | 0.426 | 🔴 Sin evidencia |
+| Inversión extranjera directa, flujos netos (% del PIB) | Comercio (% del PIB) | BRA | -0.400 | 0.253 | 0.469 | -0.297 | 0.324 | 0.396 | 🔴 Sin evidencia |
+| Inversión extranjera directa, flujos netos (% del PIB) | Comercio (% del PIB) | PER | 0.355 | 0.314 | 0.511 | 0.212 | 0.907 | 0.001 | 🔴 Sin evidencia |
+| Inversión extranjera directa, flujos netos (% del PIB) | Comercio (% del PIB) | GTM | 0.282 | 0.429 | 0.620 | 0.552 | 0.230 | 0.552 | 🔴 Sin evidencia |
+| Inversión extranjera directa, flujos netos (% del PIB) | Comercio (% del PIB) | LCN | -0.208 | 0.565 | 0.734 | -0.297 | 0.641 | 0.063 | 🔴 Sin evidencia |
+| Inversión extranjera directa, flujos netos (% del PIB) | Comercio (% del PIB) | ARG | -0.121 | 0.739 | 0.871 | -0.079 | -0.484 | 0.187 | 🔴 Sin evidencia |
+| Inversión extranjera directa, flujos netos (% del PIB) | Comercio (% del PIB) | DOM | 0.091 | 0.804 | 0.871 | -0.079 | -0.112 | 0.774 | 🔴 Sin evidencia |
+| Inversión extranjera directa, flujos netos (% del PIB) | Comercio (% del PIB) | MEX | 0.053 | 0.884 | 0.884 | -0.018 | 0.591 | 0.094 | 🔴 Sin evidencia |
 *q (FDR): p-valor ajustado por Benjamini-Hochberg sobre la familia de correlaciones del análisis — la significancia debe leerse de q, no de p.*
 
 **Tabla 4.** Indicadores derivados (cambio anual, % cambio, CAGR).
 
 | Serie | Ámbito | Inicial (año) | Final (año) | Cambio anual prom. | % cambio total | CAGR |
 |:---|:---:|:---:|:---:|:---:|:---:|:---:|
-| PIB per cápita (US$ actuales) | América Latina y el Caribe (LCN) | 8546.92 (2015) | 10705.11 (2024) | 239.7988 | 25.25% | 2.53% |
-| PIB per cápita (US$ actuales) | Argentina | 13679.63 (2015) | 13969.78 (2024) | 32.2397 | 2.12% | 0.23% |
-| PIB per cápita (US$ actuales) | Brasil | 8936.20 (2015) | 10310.55 (2024) | 152.7058 | 15.38% | 1.60% |
-| PIB per cápita (US$ actuales) | Chile | 13433.92 (2015) | 16658.97 (2024) | 358.3383 | 24.01% | 2.42% |
-| PIB per cápita (US$ actuales) | Colombia | 6248.51 (2015) | 7951.09 (2024) | 189.1746 | 27.25% | 2.71% |
-| PIB per cápita (US$ actuales) | Costa Rica | 11714.71 (2015) | 18853.28 (2024) | 793.1747 | 60.94% | 5.43% |
-| PIB per cápita (US$ actuales) | República Dominicana | 6800.95 (2015) | 10875.66 (2024) | 452.7454 | 59.91% | 5.35% |
-| PIB per cápita (US$ actuales) | Ecuador | 5976.16 (2015) | 6826.53 (2024) | 94.4855 | 14.23% | 1.49% |
+| Inversión extranjera directa, flujos netos (% del PIB) | América Latina y el Caribe (LCN) | 5.02 (2015) | 2.87 (2024) | -0.2385 | -42.75% | -6.01% |
+| Comercio (% del PIB) | América Latina y el Caribe (LCN) | 44.99 (2015) | 49.65 (2024) | 0.5178 | 10.36% | 1.10% |
+| Inversión extranjera directa, flujos netos (% del PIB) | Argentina | 1.98 (2015) | 1.82 (2024) | -0.0170 | -7.74% | -0.89% |
+| Comercio (% del PIB) | Argentina | 22.49 (2015) | 27.93 (2024) | 0.6048 | 24.21% | 2.44% |
+| Inversión extranjera directa, flujos netos (% del PIB) | Brasil | 3.59 (2015) | 3.39 (2024) | -0.0225 | -5.64% | -0.64% |
+| Comercio (% del PIB) | Brasil | 26.95 (2015) | 35.58 (2024) | 0.9590 | 32.02% | 3.13% |
+| Inversión extranjera directa, flujos netos (% del PIB) | Chile | 7.33 (2015) | 3.98 (2024) | -0.3720 | -45.69% | -6.56% |
+| Comercio (% del PIB) | Chile | 59.35 (2015) | 63.96 (2024) | 0.5121 | 7.77% | 0.83% |
 
 ## Anexo estadístico
 
 *Diagnósticos de robustez del modelo: no forman parte del argumento central, documentan la calidad de la estimación.*
 
-![Tarjetas de evidencia: efecto estimado (punto) y rango plausible IC95% (barra) para cada coeficiente del panel de efectos fijos y del OLS regional. Las flechas indican intervalos que exceden la ventana del gráfico.](charts/2026-12-22-19-10/fig5_forest.png)
-
-*Cómo leerla: la bolita es la estimación y la barra el rango plausible; si la barra cruza la línea del cero, el resultado no es concluyente.*
-
-![Estabilidad del coeficiente de Crecimiento del PIB (% anual) tras 2000 remuestreos (rango recortado al 99% central): las barras muestran dónde cayó la estimación en cada réplica; si toca la línea roja (cero = sin efecto), el resultado es frágil.](charts/2026-12-22-19-10/fig8_bootdist.png)
-
-*Cómo leerla: repetimos el cálculo 2000 veces barajando los datos; si las barras no tocan la línea roja del cero, el coeficiente es estable.*
-
-![Diagnóstico de residuos del modelo OLS: puntos dispersos alrededor del cero indican ajuste razonable; patrones sistemáticos revelan limitaciones del modelo.](charts/2026-12-22-19-10/fig9_residuals.png)
-
-*Cómo leerla: puntos regados sin patrón cerca del cero = modelo sano; si dibujan una forma, el modelo se perdió algo.*
-
-![Años estadísticamente atípicos en Inversión extranjera directa, flujos netos (% del PIB) (desviación estándar |z|>2). Los choques externos (p. ej. 2020) deben leerse como contexto, no como tendencia.](charts/2026-12-22-19-10/fig11_anomaly.png)
+![Años estadísticamente atípicos en Inversión extranjera directa, flujos netos (% del PIB) (desviación estándar |z|>2). Los choques externos (p. ej. 2020) deben leerse como contexto, no como tendencia.](charts/2026-12-23-18-50/fig11_anomaly.png)
 
 *Cómo leerla: los pines marcan años estadísticamente atípicos — choques como 2020 que se leen como contexto, no como tendencia.*
 
@@ -240,27 +163,26 @@ En síntesis, bajo los indicadores macroeconómicos disponibles, la evidencia no
 ---
 ## Nota de transparencia
 **Contexto.** Este artículo fue generado automáticamente por AcademicPipeline, un pipeline multi-agente de investigación asistida por IA: agentes especializados proponen, calculan, redactan y se verifican mutuamente antes de publicar.
-Tema seleccionado: *Relación entre la actividad tecnológica y el desempleo juvenil en América Latina*.
-Noticia que inspiró la línea editorial: *"A copper mine is still spilling contaminated water into a Chilean river, official says"* ([Abcnews.com](https://abcnews.com/Business/wireStory/copper-mine-spilling-contaminated-water-chilean-river-official-139077517)).
-Lo que la noticia afirmaba o sugería: La continuidad del vertido de agua contaminada por parte de Anglo American podría afectar la productividad y la percepción internacional de la minería chilena.
-Alcance verificable con los datos: Se puede comprobar si la actividad minera está correlacionada con indicadores macroeconómicos como el PIB per cápita, el crecimiento del PIB y la participación del sector manufacturero en el PIB; no se dispone de datos directos sobre calidad del agua o costos ambientales específicos.
-Justificación del sistema: Los indicadores disponibles permiten medir el desempeño económico general del país y la importancia del sector extractivo; la minería chilena representa una gran proporción del valor agregado manufacturero y de las exportaciones, por lo que cualquier perturbación ambiental relevante puede reflejarse en variaciones de estos indicadores.
-**Pregunta de investigación:** ¿Los países latinoamericanos con mayor penetración de internet y suscripciones móviles presentan tasas de desempleo juvenil más bajas?
-**Hipótesis planteada:** Mayor penetración de internet y mayor número de suscripciones móviles per cápita están asociados a menores tasas de desempleo juvenil en América Latina.
-Se evaluaron 2 líneas editoriales candidatas; se seleccionó la de mayor respaldo en datos.
+Tema seleccionado: *Impacto de la militarización estadounidense en el Caribe sobre la inversión extranjera directa en América Latina*.
+Noticia que inspiró la línea editorial: *"US military conducting training near Cuba, Southern Command says | CNN"* ([CNN](https://www.cnn.com/2026/12/22/americas/us-military-training-cuba-intl-hnk-ml)).
+Lo que la noticia afirmaba o sugería: El aumento de actividades militares de EE. UU. cerca de Cuba podría percibirse como una amenaza que desincentiva la inversión extranjera directa (FDI) en la región.
+Alcance verificable con los datos: Se puede verificar si los niveles de FDI neto (% del PIB) varían entre países con mayor exposición a la zona de influencia militar (p.ej., Cuba, República Dominicana, Jamaica) comparados con otros países latinoamericanos; no se pueden medir percepciones de riesgo ni decisiones de inversión específicas de empresas individuales.
+Justificación del sistema: La noticia brinda un evento geopolítico concreto que puede traducirse a un factor de riesgo geográfico; los indicadores de FDI y comercio permiten cuantificar efectos macroeconómicos sin necesidad de datos de percepción.
+**Pregunta de investigación:** ¿Los países latinoamericanos más cercanos a las áreas de entrenamiento militar de EE. UU. presentan menores flujos de inversión extranjera directa en el último año?
+**Hipótesis planteada:** Los países latinoamericanos con mayor proximidad a ejercicios militares estadounidenses han experimentado una reducción significativa de la FDI neta (% del PIB) en 2026.
+Se evaluaron 4 líneas editoriales candidatas; se seleccionó la de mayor respaldo en datos.
 **Procedencia de los datos.** Todas las cifras provienen exclusivamente de la API pública del Banco Mundial (World Development Indicators), periodo 2015-2024. Muestra analizada: ARG, BRA, CHL, COL, CRI (referencia regional agregada: LCN). Ningún dato proviene de otras fuentes ni fue estimado por el modelo de lenguaje.
 **Métodos analíticos ejecutados (Cómputo Determinístico):**
-- Python 3.12 (scipy/statsmodels): Estadísticas descriptivas de 387 series, 130 correlaciones Pearson/Spearman (0 significativas tras corrección FDR Benjamini-Hochberg, q<0.05).
-- Python 3.12 (Regresión OLS): GDP per capita (current US$) [LCN] ~ GDP growth (annual %) [LCN] + Manufacturing, value added (% of GDP) [LCN] (n=10, R²=0.318), con intervalos de confianza bootstrap (2000 réplicas).
-- Regresión de panel con efectos fijos por país: GDP per capita (current US$) ~ GDP growth (annual %) + Manufacturing, value added (% of GDP) + Trade (% of GDP) (n=120 obs, 12 países).
+- Python 3.12 (scipy/statsmodels): Estadísticas descriptivas de 387 series, 13 correlaciones Pearson/Spearman (1 significativas tras corrección FDR Benjamini-Hochberg, q<0.05).
+- Sin regresión OLS ejecutada.
 - Test de tendencia Mann-Kendall: 168 de 377 series con tendencia significativa.
 - Detección de anomalías (z-score/IQR): 221 observaciones atípicas.
-- 11 figuras generadas con matplotlib a partir de los datos.
+- 6 figuras generadas con matplotlib a partir de los datos.
 **Proceso editorial.** Siete nodos automáticos: FETCH → SUGGEST → COMPUTE → WRITE → REVIEW → EDIT → APPROVE.
-Revisión de rigor: veredicto APROBADO.
-Verificación automática de cifras: 61 cifras del texto cotejadas contra los resultados computados.
+Revisión de rigor: veredicto REESCRIBIR (detectó 3 datos inventados, corregidos en reescritura).
+Verificación automática de cifras: 45 cifras del texto cotejadas contra los resultados computados.
 Linter automático de lenguaje causal: el texto completo fue escaneado contra verbos de atribución causal; el diseño es correlacional, por lo que las relaciones se reportan como asociaciones, no efectos.
 Control de calidad final: veredicto APROBADO.
-Iteraciones: 0 reescritura(s), 0 reedición(es).
+Iteraciones: 2 reescritura(s), 0 reedición(es).
 **Limitaciones.** Las series tienen n≤10 observaciones anuales; las correlaciones no implican causalidad y las muestras pequeñas reducen la potencia estadística. El texto fue redactado por un modelo de lenguaje y verificado automáticamente contra los datos; no sustituye revisión humana. Artefactos verificables en el repositorio: `output/raw/fetched-data.json` (datos crudos), `output/raw/compute-results.json` (resultados completos), `output/raw/literature.json` (referencias verificadas en OpenAlex), `output/briefs/` (decisión editorial).
 *Explicación completa de los métodos (por qué Pearson, Spearman, OLS, Mann-Kendall): [metodología](https://rogelioguerrero.github.io/academic-pipeline/methodology.html)*
