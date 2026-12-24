@@ -1,0 +1,83 @@
+{
+  "suggestions": [
+    {
+      "titulo": "Impacto de la militarización estadounidense en el Caribe sobre la inversión extranjera directa en América Latina",
+      "noticia_inspiradora": "US military kills two people in strike on alleged drug boat in Caribbean",
+      "afirmacion_noticia": "El ataque militar de EE. UU. en el Caribe podría disuadir la inversión extranjera directa en la región.",
+      "verificable_con_datos": "Se puede verificar si los países caribeños con mayor presencia militar estadounidense presentan variaciones en la FDI neta (% del PIB). No se pueden medir directamente efectos de un solo incidente ni la percepción de riesgo sin datos cualitativos.",
+      "indicadores_respaldan": [
+        "Foreign direct investment, net inflows (% of GDP)",
+        "Trade (% of GDP)"
+      ],
+      "correlaciones_relevantes": [
+        "FDI vs. presencia militar (proxied by US military incidents)"
+      ],
+      "justificacion": "La noticia ofrece un evento de seguridad que puede influir en decisiones de inversión; los indicadores de FDI y comercio permiten cuantificar cambios macroeconómicos en los países afectados.",
+      "pregunta": "¿Los países del Caribe con mayor exposición a acciones militares de EE. UU. en 2026 experimentaron una caída significativa de la FDI neta (% del PIB) respecto al año anterior?",
+      "hipotesis": "Los países caribeños con mayor exposición a acciones militares de EE. UU. en 2026 registraron una disminución de la FDI neta (% del PIB) superior al promedio regional.",
+      "keywords_en": "military intervention foreign direct investment Caribbean Latin America"
+    },
+    {
+      "titulo": "Restricciones a la exportación de microchips avanzados y su efecto en el empleo juvenil en América Latina",
+      "noticia_inspiradora": "Crossing a red line (Política)",
+      "afirmacion_noticia": "Las nuevas restricciones estadounidenses a la exportación de microchips de IA a China podrían ralentizar la adopción tecnológica en la región, afectando el empleo juvenil.",
+      "verificable_con_datos": "Se puede contrastar la relación entre la penetración de internet y suscripciones móviles (indicadores tecnológicos) y la tasa de desempleo juvenil. No se puede medir directamente el impacto de la política de EE. UU. sobre la oferta de microchips en América Latina sin datos de importación sectorial.",
+      "indicadores_respaldan": [
+        "Youth unemployment (% of labor force 15-24)",
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)"
+      ],
+      "correlaciones_relevantes": [
+        "Internet users vs. youth unemployment",
+        "Mobile subscriptions vs. youth unemployment"
+      ],
+      "justificacion": "La noticia sugiere un freno a la difusión tecnológica; los indicadores de digitalización y desempleo juvenil permiten evaluar si la falta de tecnología se asocia a mayores tasas de desempleo.",
+      "pregunta": "¿Existe una correlación negativa entre la penetración de internet y las suscripciones móviles y la tasa de desempleo juvenil en América Latina en 2026?",
+      "hipotesis": "Los países latinoamericanos con mayor porcentaje de usuarios de internet y suscripciones móviles presentan tasas de desempleo juvenil significativamente menores.",
+      "keywords_en": "youth unemployment internet penetration mobile subscriptions Latin America"
+    },
+    {
+      "titulo": "Extensión del alto el fuego comercial EE. UU.-China y su repercusión en el comercio exterior latinoamericano",
+      "noticia_inspiradora": "US, China extend trade truce by six months amid AI chip tensions",
+      "afirmacion_noticia": "La prolongación del alto el fuego comercial entre EE. UU. y China podría beneficiar el comercio de América Latina al mantener flujos estables de exportaciones e importaciones.",
+      "verificable_con_datos": "Se puede medir el cambio en la participación del comercio (% del PIB) de los países latinoamericanos antes y después de la extensión del alto el fuego. No se pueden aislar efectos específicos de la tensión por chips sin datos sectoriales de comercio de semiconductores.",
+      "indicadores_respaldan": [
+        "Trade (% of GDP)",
+        "GDP growth (annual %)",
+        "Manufacturing, value added (% of GDP)"
+      ],
+      "correlaciones_relevantes": [
+        "Trade % vs. GDP growth",
+        "Manufacturing value added vs. trade %"
+      ],
+      "justificacion": "La noticia aborda una dinámica comercial global que puede influir en los indicadores de comercio y crecimiento económico de América Latina; los datos disponibles permiten evaluar variaciones macroeconómicas.",
+      "pregunta": "¿La extensión del alto el fuego comercial entre EE. UU. y China se asoció a un aumento del comercio (% del PIB) en los países latinoamericanos durante el segundo semestre de 2026?",
+      "hipotesis": "Los países latinoamericanos experimentaron un incremento del comercio (% del PIB) tras la extensión del alto el fuego comercial entre EE. UU. y China en 2026.",
+      "keywords_en": "trade truce foreign trade Latin America GDP growth"
+    },
+    {
+      "titulo": "Inversión en economía creativa de Indonesia y su relación con la urbanización y la educación en América Latina",
+      "noticia_inspiradora": "Indonesia records US$9.65 bln creative economy investments in 2026",
+      "afirmacion_noticia": "El fuerte crecimiento de la economía creativa en Indonesia muestra cómo la inversión en sectores culturales puede impulsar desarrollo económico, un modelo potencial para América Latina.",
+      "verificable_con_datos": "Se pueden analizar la relación entre la urbanización (% de población urbana) y el gasto en educación (% del PIB) con indicadores de crecimiento económico (GDP per capita, GDP growth). No se dispone de datos específicos de inversión en economía creativa para América Latina.",
+      "indicadores_respaldan": [
+        "Urban population (% of total)",
+        "Government expenditure on education (% of GDP)",
+        "GDP per capita (current US$)",
+        "GDP growth (annual %)"
+      ],
+      "correlaciones_relevantes": [
+        "Urban population vs. GDP per capita",
+        "Education expenditure vs. GDP growth"
+      ],
+      "justificacion": "Aunque la noticia es de Asia, permite explorar si factores asociados al desarrollo creativo (urbanización y educación) se correlacionan con mejores indicadores económicos en América Latina.",
+      "pregunta": "¿Los países latinoamericanos con mayor porcentaje de población urbana y mayor gasto público en educación presentan mayores niveles de PIB per cápita y crecimiento económico?",
+      "hipotesis": "En América Latina, una mayor urbanización combinada con mayor gasto en educación (% del PIB) está asociada a mayores niveles de PIB per cápita y mayor crecimiento económico.",
+      "keywords_en": "urbanization education expenditure GDP per capita Latin America"
+    }
+  ],
+  "topic": "Efectos de la militarización estadounidense en el Caribe sobre la inversión extranjera directa en América Latina",
+  "angle": "Analizar si la presencia de acciones militares de EE. UU. en el Caribe durante 2026 se tradujo en una caída de la FDI neta (% del PIB) en los países afectados, comparando con la media regional.",
+  "pregunta": "¿Los países del Caribe con mayor exposición a acciones militares de EE. UU. en 2026 experimentaron una disminución de la FDI neta (% del PIB) superior al promedio de América Latina?",
+  "hipotesis": "Los países caribeños con mayor exposición a acciones militares de EE. UU. en 2026 registraron una caída de la FDI neta (% del PIB) significativamente mayor que la media regional."
+}
