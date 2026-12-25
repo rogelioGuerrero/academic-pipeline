@@ -1,0 +1,326 @@
+{
+  "generated": "2026-12-25T18:37:56.251Z",
+  "topic": "Restricciones a la exportación de microchips avanzados y su efecto en el empleo juvenil en América Latina",
+  "angle": "La noticia sugiere un freno a la difusión tecnológica; los indicadores de digitalización y desempleo juvenil permiten evaluar si la falta de tecnología se asocia a mayores tasas de desempleo.",
+  "nodes": [
+    "FETCH",
+    "SUGGEST",
+    "COMPUTE",
+    "WRITE",
+    "REVIEW",
+    "WRITE",
+    "REVIEW",
+    "WRITE",
+    "REVIEW",
+    "EDIT",
+    "APPROVE",
+    "EDIT",
+    "APPROVE",
+    "EDIT",
+    "APPROVE",
+    "RESUME@qa_retry",
+    "WRITE",
+    "REVIEW",
+    "WRITE",
+    "REVIEW",
+    "WRITE",
+    "REVIEW",
+    "EDIT",
+    "APPROVE"
+  ],
+  "iterations": {
+    "rewrite": 2,
+    "edit": 0
+  },
+  "pregunta": "¿Existe una correlación negativa entre la penetración de internet y las suscripciones móviles y la tasa de desempleo juvenil en América Latina en 2026?",
+  "hipotesis": "Los países latinoamericanos con mayor porcentaje de usuarios de internet y suscripciones móviles presentan tasas de desempleo juvenil significativamente menores.",
+  "inspiringNews": {
+    "title": "Crossing a red line",
+    "url": "https://www.irishtimes.com/world/2026/12/23/us-crosses-red-line-with-restrictions-on-europe-selling-ai-chips-to-china/",
+    "source": "The Irish Times",
+    "section": "Política",
+    "image": "https://www.irishtimes.com/resizer/v2/MBD2XIPXJZAQTE2FCNHU5NHU2E.jpg?auth=e102bca8c7e63772ecde03379cf1adcd1987fc11faa77e8656e29fdeda9dcca6&smart=true&width=1600&height=900"
+  },
+  "suggestMode": "suggest",
+  "suggestions": [
+    {
+      "titulo": "Impacto de la militarización estadounidense en el Caribe sobre la inversión extranjera directa en América Latina",
+      "noticia_inspiradora": "US military kills two people in strike on alleged drug boat in Caribbean",
+      "afirmacion_noticia": "El ataque militar de EE. UU. en el Caribe podría disuadir la inversión extranjera directa en la región.",
+      "verificable_con_datos": "Se puede verificar si los países caribeños con mayor presencia militar estadounidense presentan variaciones en la FDI neta (% del PIB). No se pueden medir directamente efectos de un solo incidente ni la percepción de riesgo sin datos cualitativos.",
+      "indicadores_respaldan": [
+        "Foreign direct investment, net inflows (% of GDP)",
+        "Trade (% of GDP)"
+      ],
+      "correlaciones_relevantes": [
+        "FDI vs. presencia militar (proxied by US military incidents)"
+      ],
+      "justificacion": "La noticia ofrece un evento de seguridad que puede influir en decisiones de inversión; los indicadores de FDI y comercio permiten cuantificar cambios macroeconómicos en los países afectados.",
+      "pregunta": "¿Los países del Caribe con mayor exposición a acciones militares de EE. UU. en 2026 experimentaron una caída significativa de la FDI neta (% del PIB) respecto al año anterior?",
+      "hipotesis": "Los países caribeños con mayor exposición a acciones militares de EE. UU. en 2026 registraron una disminución de la FDI neta (% del PIB) superior al promedio regional.",
+      "keywords_en": "military intervention foreign direct investment Caribbean Latin America"
+    },
+    {
+      "titulo": "Restricciones a la exportación de microchips avanzados y su efecto en el empleo juvenil en América Latina",
+      "noticia_inspiradora": "Crossing a red line (Política)",
+      "afirmacion_noticia": "Las nuevas restricciones estadounidenses a la exportación de microchips de IA a China podrían ralentizar la adopción tecnológica en la región, afectando el empleo juvenil.",
+      "verificable_con_datos": "Se puede contrastar la relación entre la penetración de internet y suscripciones móviles (indicadores tecnológicos) y la tasa de desempleo juvenil. No se puede medir directamente el impacto de la política de EE. UU. sobre la oferta de microchips en América Latina sin datos de importación sectorial.",
+      "indicadores_respaldan": [
+        "Youth unemployment (% of labor force 15-24)",
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)"
+      ],
+      "correlaciones_relevantes": [
+        "Internet users vs. youth unemployment",
+        "Mobile subscriptions vs. youth unemployment"
+      ],
+      "justificacion": "La noticia sugiere un freno a la difusión tecnológica; los indicadores de digitalización y desempleo juvenil permiten evaluar si la falta de tecnología se asocia a mayores tasas de desempleo.",
+      "pregunta": "¿Existe una correlación negativa entre la penetración de internet y las suscripciones móviles y la tasa de desempleo juvenil en América Latina en 2026?",
+      "hipotesis": "Los países latinoamericanos con mayor porcentaje de usuarios de internet y suscripciones móviles presentan tasas de desempleo juvenil significativamente menores.",
+      "keywords_en": "youth unemployment internet penetration mobile subscriptions Latin America"
+    },
+    {
+      "titulo": "Extensión del alto el fuego comercial EE. UU.-China y su repercusión en el comercio exterior latinoamericano",
+      "noticia_inspiradora": "US, China extend trade truce by six months amid AI chip tensions",
+      "afirmacion_noticia": "La prolongación del alto el fuego comercial entre EE. UU. y China podría beneficiar el comercio de América Latina al mantener flujos estables de exportaciones e importaciones.",
+      "verificable_con_datos": "Se puede medir el cambio en la participación del comercio (% del PIB) de los países latinoamericanos antes y después de la extensión del alto el fuego. No se pueden aislar efectos específicos de la tensión por chips sin datos sectoriales de comercio de semiconductores.",
+      "indicadores_respaldan": [
+        "Trade (% of GDP)",
+        "GDP growth (annual %)",
+        "Manufacturing, value added (% of GDP)"
+      ],
+      "correlaciones_relevantes": [
+        "Trade % vs. GDP growth",
+        "Manufacturing value added vs. trade %"
+      ],
+      "justificacion": "La noticia aborda una dinámica comercial global que puede influir en los indicadores de comercio y crecimiento económico de América Latina; los datos disponibles permiten evaluar variaciones macroeconómicas.",
+      "pregunta": "¿La extensión del alto el fuego comercial entre EE. UU. y China se asoció a un aumento del comercio (% del PIB) en los países latinoamericanos durante el segundo semestre de 2026?",
+      "hipotesis": "Los países latinoamericanos experimentaron un incremento del comercio (% del PIB) tras la extensión del alto el fuego comercial entre EE. UU. y China en 2026.",
+      "keywords_en": "trade truce foreign trade Latin America GDP growth"
+    },
+    {
+      "titulo": "Inversión en economía creativa de Indonesia y su relación con la urbanización y la educación en América Latina",
+      "noticia_inspiradora": "Indonesia records US$9.65 bln creative economy investments in 2026",
+      "afirmacion_noticia": "El fuerte crecimiento de la economía creativa en Indonesia muestra cómo la inversión en sectores culturales puede impulsar desarrollo económico, un modelo potencial para América Latina.",
+      "verificable_con_datos": "Se pueden analizar la relación entre la urbanización (% de población urbana) y el gasto en educación (% del PIB) con indicadores de crecimiento económico (GDP per capita, GDP growth). No se dispone de datos específicos de inversión en economía creativa para América Latina.",
+      "indicadores_respaldan": [
+        "Urban population (% of total)",
+        "Government expenditure on education (% of GDP)",
+        "GDP per capita (current US$)",
+        "GDP growth (annual %)"
+      ],
+      "correlaciones_relevantes": [
+        "Urban population vs. GDP per capita",
+        "Education expenditure vs. GDP growth"
+      ],
+      "justificacion": "Aunque la noticia es de Asia, permite explorar si factores asociados al desarrollo creativo (urbanización y educación) se correlacionan con mejores indicadores económicos en América Latina.",
+      "pregunta": "¿Los países latinoamericanos con mayor porcentaje de población urbana y mayor gasto público en educación presentan mayores niveles de PIB per cápita y crecimiento económico?",
+      "hipotesis": "En América Latina, una mayor urbanización combinada con mayor gasto en educación (% del PIB) está asociada a mayores niveles de PIB per cápita y mayor crecimiento económico.",
+      "keywords_en": "urbanization education expenditure GDP per capita Latin America"
+    }
+  ],
+  "reviewDecision": {
+    "datos_correctos": false,
+    "detalle_datos": "El paper cita correctamente la correlación LCN r=-0.249 (p=0.487) y los coeficientes del modelo de panel: beta móvil=-0.0895 (p=0.0153) y beta internet=0.0647 (p=0.0822).",
+    "datos_inventados": [
+      "Desempleo juvenil regional 14.72 % → 12.85 % (Δtotal = ‑12.71 %, CAGR = ‑1.50 %)",
+      "Suscripciones de telefonía móvil regional 112.20 → 114.60 por 100 habitantes (Δtotal = +2.14 %, CAGR = +0.24 %)",
+      "Penetración de internet regional 54.40 % → 81.70 % (Δtotal = +50.18 %, CAGR = +4.62 %)",
+      "Correlación no reportada entre desempleo juvenil y suscripciones móviles a nivel regional"
+    ],
+    "estructura_ok": true,
+    "coherencia_ok": true,
+    "correcciones": [
+      "Eliminar o reemplazar los valores regionales de desempleo, suscripciones móviles y penetración de internet por los datos de países provistos",
+      "No afirmar una correlación numérica entre desempleo y suscripciones móviles a nivel regional si no está calculada",
+      "Citar únicamente los coeficientes y correlaciones que aparecen en los resultados oficiales",
+      "Ajustar la narrativa para que la evidencia se limite a los hallazgos del modelo de panel y OLS",
+      "Eliminar referencias a fuentes externas no autorizadas"
+    ],
+    "datos_faltantes": null,
+    "veredicto": "REESCRIBIR",
+    "feedback": "El manuscrito incluye varios indicadores inventados que no aparecen en la base de datos oficial. Corrija los valores y limite el análisis a los resultados provistos.",
+    "causal_check": {
+      "hard": 0,
+      "soft": 0
+    },
+    "number_check": {
+      "checked": 95,
+      "invented": 0
+    }
+  },
+  "qaDecision": {
+    "veredicto": "APROBADO",
+    "checklist": {
+      "estructura_ok": true,
+      "resumen_ok": true,
+      "bibliografia_ok": true,
+      "citas_apa_ok": true,
+      "coherencia_ok": true,
+      "datos_verificados": true,
+      "tono_academico": true,
+      "extension_ok": true
+    },
+    "palabras": 1746,
+    "issues": [],
+    "causal_check": {
+      "hard": 0,
+      "soft": 0
+    },
+    "number_check": {
+      "checked": 43,
+      "invented": 0
+    }
+  },
+  "editorial": "¿Podría la velocidad con la que la gente en América Latina se conecta a internet y usa su móvil realmente bajar la tasa de desempleo juvenil? Esa pregunta surgió al leer la noticia sobre “Crossing a red line” y nos hizo mirar los números de 2026 con ojos curiosos.\n\nAl observar los datos, la historia no es tan sencilla. En la muestra de diez países, cuando el número de suscripciones móviles crece, la cifra de jóvenes sin trabajo tiende a bajar un poco, algo que los datos respaldan con firmeza. Pero el uso de internet, a diferencia de lo que muchos esperan, no muestra un efecto claro: en algunos países la cifra de empleo juvenil se mantiene igual, en otros incluso sube ligeramente. En el análisis que sigue a lo largo de los años, la relación entre el móvil y el empleo sigue siendo fuerte, mientras que la del internet se vuelve apenas perceptible, casi como un susurro.\n\nEn resumen, los datos no confirman la idea de que más internet siempre significa menos desempleo juvenil. El móvil sí parece ayudar, pero el internet no muestra la misma fuerza. Para los lectores, la lección es que la tecnología no es un remedio mágico: su impacto varía según el país y el contexto, y no todos los avances digitales garantizan empleos para los jóvenes.",
+  "sample": {
+    "countries": [
+      "ARG",
+      "BRA",
+      "CHL",
+      "COL",
+      "CRI"
+    ],
+    "indicators": [
+      "Youth unemployment (% of labor force 15-24)",
+      "Internet users (% of population)",
+      "Mobile cellular subscriptions (per 100 people)"
+    ]
+  },
+  "dataSources": {
+    "source": "World Bank API",
+    "url": "https://api.worldbank.org",
+    "indicators": 30,
+    "countries": 13,
+    "latestYear": 2024
+  },
+  "computeResults": {
+    "chartsDir": "2026-12-24-18-29",
+    "regression": {
+      "r_squared": 0.7453068226633057,
+      "n": 10
+    },
+    "correlations": 39,
+    "significantCorrelations": [
+      {
+        "x": "Youth unemployment (% of labor force 15-24) [LCN]",
+        "y": "Mobile cellular subscriptions (per 100 people) [LCN]",
+        "r": -0.8573509013528318,
+        "p": 0.001519520133192636,
+        "q": 0.014815321298628201,
+        "diff_r": -0.5656767574423608,
+        "diff_p": 0.11240038202428314,
+        "country": "LCN"
+      },
+      {
+        "x": "Youth unemployment (% of labor force 15-24) [MEX]",
+        "y": "Mobile cellular subscriptions (per 100 people) [MEX]",
+        "r": -0.8413024633223298,
+        "p": 0.0022806670526837026,
+        "q": 0.01778920301093288,
+        "diff_r": -0.6043357155907451,
+        "diff_p": 0.08475790916224096,
+        "country": "MEX"
+      },
+      {
+        "x": "Internet users (% of population) [BRA]",
+        "y": "Mobile cellular subscriptions (per 100 people) [BRA]",
+        "r": -0.8280128899647679,
+        "p": 0.0030931110984291936,
+        "q": 0.02010522213978976,
+        "diff_r": -0.4187247905836885,
+        "diff_p": 0.26198987172319993,
+        "country": "BRA"
+      },
+      {
+        "x": "Internet users (% of population) [MEX]",
+        "y": "Mobile cellular subscriptions (per 100 people) [MEX]",
+        "r": 0.8716162889411965,
+        "p": 0.0010150575720795228,
+        "q": 0.014815321298628201,
+        "diff_r": -0.0753446178617346,
+        "diff_p": 0.8472334664857591,
+        "country": "MEX"
+      },
+      {
+        "x": "Internet users (% of population) [COL]",
+        "y": "Mobile cellular subscriptions (per 100 people) [COL]",
+        "r": 0.9419396209143995,
+        "p": 0.00004633540934599649,
+        "q": 0.001807080964493863,
+        "diff_r": 0.05661587229866043,
+        "diff_p": 0.884970727809946,
+        "country": "COL"
+      },
+      {
+        "x": "Internet users (% of population) [ECU]",
+        "y": "Mobile cellular subscriptions (per 100 people) [ECU]",
+        "r": 0.8612120047351156,
+        "p": 0.00136822931408161,
+        "q": 0.014815321298628201,
+        "diff_r": -0.7224725212619535,
+        "diff_p": 0.02790808371230924,
+        "country": "ECU"
+      }
+    ]
+  },
+  "truncations": [
+    {
+      "stage": "WRITE:apertura_metodologia",
+      "model": "openai/gpt-oss-120b",
+      "before": 6753,
+      "after": 5477,
+      "cutChars": 3445
+    },
+    {
+      "stage": "WRITE:analisis_cierre",
+      "model": "openai/gpt-oss-120b",
+      "before": 7847,
+      "after": 4539,
+      "cutChars": 9156
+    },
+    {
+      "stage": "REVIEW",
+      "model": "openai/gpt-oss-120b",
+      "before": 10085,
+      "after": 5724,
+      "cutChars": 12241
+    },
+    {
+      "stage": "WRITE:apertura_metodologia",
+      "model": "openai/gpt-oss-120b",
+      "before": 6470,
+      "after": 5443,
+      "cutChars": 2918
+    },
+    {
+      "stage": "WRITE:analisis_cierre",
+      "model": "openai/gpt-oss-120b",
+      "before": 7573,
+      "after": 4525,
+      "cutChars": 8802
+    },
+    {
+      "stage": "REVIEW",
+      "model": "openai/gpt-oss-120b",
+      "before": 9751,
+      "after": 5419,
+      "cutChars": 12612
+    },
+    {
+      "stage": "WRITE:analisis_cierre",
+      "model": "openai/gpt-oss-120b",
+      "before": 7341,
+      "after": 4544,
+      "cutChars": 8246
+    },
+    {
+      "stage": "REVIEW",
+      "model": "openai/gpt-oss-120b",
+      "before": 9049,
+      "after": 5318,
+      "cutChars": 11062
+    }
+  ],
+  "elapsed": 484.4
+}

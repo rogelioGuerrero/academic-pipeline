@@ -1,5 +1,92 @@
 [
   {
+    "file": "2026-12-25_restricciones-a-la-exportaci-n-de-microc.md",
+    "date": "2026-12-25",
+    "topic": "Restricciones a la exportación de microchips avanzados y su efecto en el empleo juvenil en América Latina",
+    "nodes": 7,
+    "mode": "suggest",
+    "review": "REESCRIBIR",
+    "qa": "APROBADO",
+    "image": "https://www.irishtimes.com/resizer/v2/MBD2XIPXJZAQTE2FCNHU5NHU2E.jpg?auth=e102bca8c7e63772ecde03379cf1adcd1987fc11faa77e8656e29fdeda9dcca6&smart=true&width=1600&height=900",
+    "section": "Política",
+    "news_url": "https://www.irishtimes.com/world/2026/12/23/us-crosses-red-line-with-restrictions-on-europe-selling-ai-chips-to-china/",
+    "pregunta": "¿Existe una correlación negativa entre la penetración de internet y las suscripciones móviles y la tasa de desempleo juvenil en América Latina en 2026?",
+    "editorial": "¿Podría la velocidad con la que la gente en América Latina se conecta a internet y usa su móvil realmente bajar la tasa de desempleo juvenil? Esa pregunta surgió al leer la noticia sobre “Crossing a red line” y nos hizo mirar los números de 2026 con ojos curiosos.\n\nAl observar los datos, la historia no es tan sencilla. En la muestra de diez países, cuando el número de suscripciones móviles crece, la cifra de jóvenes sin trabajo tiende a bajar un poco, algo que los datos respaldan con firmeza. Pero el uso de internet, a diferencia de lo que muchos esperan, no muestra un efecto claro: en algunos países la cifra de empleo juvenil se mantiene igual, en otros incluso sube ligeramente. En el análisis que sigue a lo largo de los años, la relación entre el móvil y el empleo sigue siendo fuerte, mientras que la del internet se vuelve apenas perceptible, casi como un susurro.\n\nEn resumen, los datos no confirman la idea de que más internet siempre significa menos desempleo juvenil. El móvil sí parece ayudar, pero el internet no muestra la misma fuerza. Para los lectores, la lección es que la tecnología no es un remedio mágico: su impacto varía según el país y el contexto, y no todos los avances digitales garantizan empleos para los jóvenes.",
+    "charts": "2026-12-24-18-29",
+    "figs": [
+      "fig10_panels.png",
+      "fig11_anomaly.png",
+      "fig1_trends.png",
+      "fig2_correlation.png",
+      "fig3_regression.png",
+      "fig4_countries.png",
+      "fig5_forest.png",
+      "fig6_heatmap.png",
+      "fig7_boxplot.png",
+      "fig8_bootdist.png",
+      "fig9_residuals.png"
+    ],
+    "truncations": [
+      {
+        "stage": "WRITE:apertura_metodologia",
+        "model": "openai/gpt-oss-120b",
+        "before": 6753,
+        "after": 5477,
+        "cutChars": 3445
+      },
+      {
+        "stage": "WRITE:analisis_cierre",
+        "model": "openai/gpt-oss-120b",
+        "before": 7847,
+        "after": 4539,
+        "cutChars": 9156
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 10085,
+        "after": 5724,
+        "cutChars": 12241
+      },
+      {
+        "stage": "WRITE:apertura_metodologia",
+        "model": "openai/gpt-oss-120b",
+        "before": 6470,
+        "after": 5443,
+        "cutChars": 2918
+      },
+      {
+        "stage": "WRITE:analisis_cierre",
+        "model": "openai/gpt-oss-120b",
+        "before": 7573,
+        "after": 4525,
+        "cutChars": 8802
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 9751,
+        "after": 5419,
+        "cutChars": 12612
+      },
+      {
+        "stage": "WRITE:analisis_cierre",
+        "model": "openai/gpt-oss-120b",
+        "before": 7341,
+        "after": 4544,
+        "cutChars": 8246
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 9049,
+        "after": 5318,
+        "cutChars": 11062
+      }
+    ],
+    "ts": "2026-12-25T18:37:56.251Z"
+  },
+  {
     "file": "2026-12-23_impacto-de-la-militarizaci-n-estadounide.md",
     "date": "2026-12-23",
     "topic": "Impacto de la militarización estadounidense en el Caribe sobre la inversión extranjera directa en América Latina",

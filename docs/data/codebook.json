@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T18:39:35+00:00",
+  "generated": "2026-12-25T18:38:07+00:00",
   "window": {
     "from": 2015,
     "to": 2024
@@ -9,7 +9,7 @@
     "countries": 13,
     "series": 387,
     "observations": 3629,
-    "papers": 61
+    "papers": 62
   },
   "countries": [
     {
@@ -66,6 +66,28 @@
     }
   ],
   "papers": [
+    {
+      "date": "2026-12-25",
+      "file": "2026-12-25_restricciones-a-la-exportaci-n-de-microc.md",
+      "topic": "Restricciones a la exportación de microchips avanzados y su efecto en el empleo juvenil en América Latina",
+      "sample_countries": [
+        "ARG",
+        "BRA",
+        "CHL",
+        "COL",
+        "CRI"
+      ],
+      "sample_indicators": [
+        "Youth unemployment (% of labor force 15-24)",
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)"
+      ],
+      "indicators": [
+        "Youth unemployment (% of labor force 15-24)",
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)"
+      ]
+    },
     {
       "date": "2026-12-23",
       "file": "2026-12-23_impacto-de-la-militarizaci-n-estadounide.md",
@@ -173,11 +195,11 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "GDP per capita (current US$)",
-        "GDP growth (annual %)",
         "Youth unemployment (% of labor force 15-24)",
         "Internet users (% of population)",
-        "Mobile cellular subscriptions (per 100 people)"
+        "Mobile cellular subscriptions (per 100 people)",
+        "GDP per capita (current US$)",
+        "GDP growth (annual %)"
       ]
     },
     {
@@ -218,10 +240,10 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "GDP per capita (current US$)",
-        "GDP growth (annual %)",
         "Internet users (% of population)",
-        "Mobile cellular subscriptions (per 100 people)"
+        "Mobile cellular subscriptions (per 100 people)",
+        "GDP per capita (current US$)",
+        "GDP growth (annual %)"
       ]
     },
     {
@@ -305,8 +327,8 @@
         "Gini index"
       ],
       "indicators": [
-        "GDP growth (annual %)",
         "Youth unemployment (% of labor force 15-24)",
+        "GDP growth (annual %)",
         "Gini index"
       ]
     },
@@ -391,10 +413,10 @@
         "Foreign direct investment, net inflows (% of GDP)"
       ],
       "indicators": [
-        "Foreign direct investment, net inflows (% of GDP)",
-        "Manufacturing, value added (% of GDP)",
         "Internet users (% of population)",
-        "Mobile cellular subscriptions (per 100 people)"
+        "Mobile cellular subscriptions (per 100 people)",
+        "Foreign direct investment, net inflows (% of GDP)",
+        "Manufacturing, value added (% of GDP)"
       ]
     },
     {
@@ -810,8 +832,8 @@
         "Youth unemployment (% of labor force 15-24)"
       ],
       "indicators": [
-        "GDP growth (annual %)",
         "Youth unemployment (% of labor force 15-24)",
+        "GDP growth (annual %)",
         "Poverty headcount ratio at $2.15 a day (2017 PPP, % of population)"
       ]
     },
@@ -832,8 +854,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "GDP growth (annual %)",
         "Internet users (% of population)",
+        "GDP growth (annual %)",
         "Personal remittances received (current US$)"
       ]
     },
@@ -1023,8 +1045,8 @@
         "GDP per capita (current US$)"
       ],
       "indicators": [
-        "GDP per capita (current US$)",
         "Internet users (% of population)",
+        "GDP per capita (current US$)",
         "Net migration (total people)",
         "Personal remittances received (current US$)"
       ]
@@ -1222,8 +1244,8 @@
         "GDP per capita (current US$)"
       ],
       "indicators": [
-        "GDP per capita (current US$)",
         "Internet users (% of population)",
+        "GDP per capita (current US$)",
         "Personal remittances received (current US$)"
       ]
     },
@@ -1766,6 +1788,11 @@
           "n_observations": 130,
           "n_observations_expected": 130,
           "papers": [
+            {
+              "date": "2026-12-25",
+              "file": "2026-12-25_restricciones-a-la-exportaci-n-de-microc.md",
+              "topic": "Restricciones a la exportación de microchips avanzados y su efecto en el empleo juvenil en América Latina"
+            },
             {
               "date": "2026-12-21",
               "file": "2026-12-21_impacto-de-la-digitalizaci-n-en-el-desem.md",
@@ -2782,6 +2809,11 @@
           "n_observations_expected": 130,
           "papers": [
             {
+              "date": "2026-12-25",
+              "file": "2026-12-25_restricciones-a-la-exportaci-n-de-microc.md",
+              "topic": "Restricciones a la exportación de microchips avanzados y su efecto en el empleo juvenil en América Latina"
+            },
+            {
               "date": "2026-12-21",
               "file": "2026-12-21_impacto-de-la-digitalizaci-n-en-el-desem.md",
               "topic": "Impacto de la digitalización en el desempleo juvenil en América Latina"
@@ -2922,6 +2954,11 @@
           "n_observations": 129,
           "n_observations_expected": 130,
           "papers": [
+            {
+              "date": "2026-12-25",
+              "file": "2026-12-25_restricciones-a-la-exportaci-n-de-microc.md",
+              "topic": "Restricciones a la exportación de microchips avanzados y su efecto en el empleo juvenil en América Latina"
+            },
             {
               "date": "2026-12-21",
               "file": "2026-12-21_impacto-de-la-digitalizaci-n-en-el-desem.md",
