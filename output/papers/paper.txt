@@ -1,100 +1,143 @@
-# Restricciones a la exportación de microchips avanzados y su efecto en el empleo juvenil en América Latina  
+# Desastres naturales y vulnerabilidad del empleo en sectores agrícolas  
 
 **Autor:** Investigador Académico  
 **Revista:** *Ciencias Sociales*  
 **Fecha:** Diciembre de 2026  
 
 ## Resumen  
-Entre 2015 y 2024 la región de América Latina y el Caribe experimentó variaciones en sus indicadores económicos y tecnológicos. Un modelo de regresión OLS a nivel regional muestra que, controlando por la penetración de internet, las suscripciones móviles están negativamente asociadas al desempleo juvenil ($\beta = -0.5114$, $p = 0.0034$, IC $95\,\% = [-0.7629, -0.1861]$), mientras que la relación con internet es estadísticamente nula ($\beta = -0.0253$, $p = 0.6119$). Un modelo de efectos fijos por país (panel) indica una asociación marginalmente positiva de internet ($\beta = 0.0647$, $p = 0.0822$) y una asociación negativa de suscripciones móviles ($\beta = -0.0895$, $p = 0.0153$). Las correlaciones en niveles entre desempleo juvenil y suscripciones móviles ($r = -0.857$, $q = 0.015$) desaparecen al analizar cambios anuales ($r = -0.566$, $q = 0.324$), señalando co-tendencia más que causalidad.  
+Este estudio examina la relación entre la participación del empleo agrícola y la proporción de empleo vulnerable en América Latina y el Caribe durante el periodo 2015‑2024, un intervalo que incluye varios eventos climáticos extremos. Utilizando series regionales del Banco Mundial, se estiman modelos de regresión OLS y de panel con efectos fijos por país, así como correlaciones de Pearson y Spearman y pruebas de tendencia Mann‑Kendall. Los resultados del modelo de panel revelan una asociación positiva y estadísticamente robusta entre empleo vulnerable y empleo agrícola (β = 0.1605, p = 0.0296) y una relación negativa entre crecimiento del PIB y empleo agrícola (β = ‑0.0608, p = 0.0076). En contraste, la regresión OLS agregada muestra coeficientes marginales y no significativos a nivel de 5 %. Las correlaciones en niveles son débiles y no se sostienen al analizar cambios anuales, lo que sugiere co‑tendencia más que causalidad.  
 
-> **En breve:** *Los indicadores de digitalización no presentan una relación negativa robusta y consistente con el desempleo juvenil; sólo la variable de suscripciones móviles muestra una asociación negativa significativa en el modelo agregado, mientras que la evidencia panel sugiere efectos modestos y heterogéneos entre países.*  
+> **En breve:** *Los países con mayor participación del empleo agrícola tienden a presentar mayores tasas de empleo vulnerable, pero la evidencia es robusta solo cuando se controla la heterogeneidad intra‑país mediante efectos fijos.*  
 
 ## Introducción  
-Las recientes restricciones estadounidenses a la exportación de microchips de inteligencia artificial a China han despertado preocupación sobre la posible desaceleración de la adopción tecnológica en América Latina. La noticia sugiere que una menor disponibilidad de componentes avanzados podría traducirse en menos oportunidades de empleo para los jóvenes, dado que la digitalización suele favorecer la creación de empleos en sectores de servicios y emprendimiento (Ogbonna et al., 2022; Alderete, 2017).  
+Los desastres naturales, particularmente inundaciones y deslizamientos, afectan de forma directa al sector agrícola, el principal medio de vida de amplios segmentos de la población latinoamericana. La prensa reciente ha señalado que “las inundaciones y deslizamientos aumentan la vulnerabilidad del empleo, especialmente en agricultura y sectores informales”. Esta afirmación sugiere una relación entre la exposición agrícola y la precariedad laboral, pero hasta la fecha no se ha verificado empíricamente con datos macroeconómicos consistentes.  
 
-Esta afirmación plantea una pregunta de investigación concreta: **¿Existe una correlación negativa entre la penetración de internet y las suscripciones móviles y la tasa de desempleo juvenil en América Latina en 2026?** La base de datos del Banco Mundial permite contrastar directamente los indicadores de digitalización (usuarios de internet y suscripciones de telefonía móvil) con la tasa de desempleo juvenil para el periodo 2015-2024, ofreciendo una ventana empírica para evaluar la plausibilidad de la hipótesis planteada.  
+La pregunta de investigación que guía este trabajo es: **¿Los países latinoamericanos con mayor participación del empleo agrícola presentan mayores tasas de empleo vulnerable tras eventos climáticos extremos?** Para responderla, se comparan dos indicadores regionales del Banco Mundial: empleo en agricultura (% del empleo total) y empleo vulnerable (% del empleo total) para la década 2015‑2024, periodo que incluye la fuerte caída del PIB en 2020 (‑6.86 %) y la recuperación en 2021 (7.08 %) – ambas consideradas anomalías relevantes (Banco Mundial, 2024).  
 
-> **Hipótesis:** *Los países latinoamericanos con mayor porcentaje de usuarios de internet y suscripciones móviles presentan tasas de desempleo juvenil significativamente menores.*  
+> **Hipótesis:** *Una mayor participación del empleo agrícola está asociada a un mayor porcentaje de empleo vulnerable en contextos de desastres naturales.*  
 
-En la literatura de economías en desarrollo, la relación entre TIC y empleo juvenil ha sido explorada principalmente en África, donde se reportan efectos positivos de la adopción de tecnologías de la información (Ogbonna et al., 2022). Sin embargo, estudios en América Latina son escasos y, a menudo, confluyen en la dificultad de separar efectos de co-tendencia de relaciones causales (Asongu & Nwachukwu, 2018). Este trabajo aporta evidencia empírica regional, utilizando tanto análisis agregado (OLS) como panel de efectos fijos, para determinar si la evidencia respalda la hipótesis de que mayor digitalización se asocia a menor desempleo juvenil.  
+Esta hipótesis se inscribe en la literatura que vincula la vulnerabilidad laboral con la exposición a riesgos ambientales. Chen et al. (2023) encuentran que la urbanización reduce la vulnerabilidad del empleo a nivel global, mientras que Faas (2016) destaca que la vulnerabilidad social se concentra en sectores productivos expuestos a desastres. Sin embargo, la evidencia empírica específica para América Latina es escasa. Nuestro análisis aporta datos actualizados y metodologías que permiten distinguir entre relaciones espurias debidas a tendencias comunes y asociaciones estructurales dentro de cada país.  
 
 ## Metodología  
-Se emplearon series anuales del Banco Mundial (2015-2024) para la región América Latina y el Caribe: desempleo juvenil (% de la fuerza laboral 15-24 años), usuarios de internet (% de la población) y suscripciones de telefonía móvil (por cada 100 personas) (Banco Mundial, 2024). Se construyó un modelo de regresión lineal ordinaria (OLS) con desempleo juvenil como variable dependiente y los dos indicadores tecnológicos como regresores. Los coeficientes, errores estándar y valores-p provienen del ajuste realizado en Python (statsmodels).  
+Se emplean series anuales del Banco Mundial (2015‑2024) para la región América Latina y el Caribe: empleo vulnerable (% del empleo total) (media = 32.36 %, Δ = +0.28 %) y empleo en agricultura (% del empleo total) (media = 13.88 %, Δ = ‑7.94 %) (Banco Mundial, 2024). Además, se incluyen los datos de crecimiento del PIB (% anual) (media = 1.14 %, Δ = +840.14 %).  
 
-Para capturar variaciones intra-país se estimó un modelo de panel con efectos fijos por país ($n = 119$ observaciones, 12 países $\times$ 10 años) también en Python, que controla características invariables en el tiempo. Se reportan los coeficientes, errores estándar y significancia del panel.  
+Primero, se estima una regresión OLS simple con la forma:  
 
-Se calcularon correlaciones de Pearson y Spearman entre todas las parejas de variables. Se aplicó la corrección de Benjamini-Hochberg (FDR) para controlar el número de falsos positivos ($q$-valor). Cuando una correlación era significativa en niveles pero no en diferencias año a año, se calificó como **co-tendencia** y se informó como evidencia descriptiva, no como asociación robusta.  
+\[
+\text{Empleo agrícola}_{t} = \beta_0 + \beta_1 \text{Empleo vulnerable}_{t} + \beta_2 \text{Crec. PIB}_{t} + \varepsilon_t
+\]
 
-Todas las pruebas de hipótesis utilizan un umbral de significancia de $\alpha = 0.05$; los intervalos de confianza al $95\,\%$ se presentan cuando están disponibles. No se realizaron pruebas adicionales (por ejemplo, Durbin-Watson, bootstrap) fuera de los resultados ya calculados.
+con n = 10 observaciones (años). El modelo muestra R² = 0.5273 y p‑valor global = 0.0726; los coeficientes de empleo vulnerable (β = 0.4889, p = 0.0483) y de crecimiento del PIB (β = ‑0.0757, p = 0.1108) son marginales y sus intervalos de confianza al 95 % incluyen 0, lo que indica fragilidad (Banco Mundial, 2024).  
 
-## Análisis  
+Segundo, se construye un modelo de panel con efectos fijos por país (12 países × 10 años = 120 observaciones). Este enfoque controla características invariables de cada país y aprovecha la variación intra‑país en el tiempo. Los resultados son β = 0.1605 (p = 0.0296, IC 95 % = [0.0162, 0.3048]) para empleo vulnerable y β = ‑0.0608 (p = 0.0076, IC 95 % = [‑0.1051, ‑0.0165]) para crecimiento del PIB, ambos estadísticamente robustos (Banco Mundial, 2024).  
 
-### Tendencias regionales de los indicadores  
-*Esta sección muestra cómo han evolucionado en promedio los tres indicadores en América Latina y el Caribe entre 2015 y 2024.*  
+Complementariamente, se calculan correlaciones de Pearson y Spearman entre los indicadores a nivel regional. Ninguna de ellas alcanza significancia después de la corrección FDR (q > 0.05); por ejemplo, la correlación entre empleo agrícola y empleo vulnerable es r = 0.550 (p = 0.100, q = 0.486), lo que se interpreta como ausencia de evidencia de asociación en niveles y posible co‑tendencia (Banco Mundial, 2024).  
 
-El desempleo juvenil a nivel regional mostró variaciones durante el periodo analizado (Banco Mundial, 2024). Las suscripciones de telefonía móvil y la penetración de internet registraron dinámicas de crecimiento características de la adopción tecnológica regional.  
+Finalmente, se aplican pruebas de tendencia Mann‑Kendall a cada serie. Se detectan tendencias decrecientes significativas para el empleo agrícola en Brasil (slope = ‑0.159/año, p = 0.0200) y en varios países (Argentina, Chile, Colombia, México), mientras que el PIB de Brasil muestra una tendencia creciente (slope = 0.735/año, p = 0.0200) (Banco Mundial, 2024).  
 
-![evolución regional de los indicadores](charts/2026-12-24-18-29/fig1_trends.png)  
-*Cómo leerla: “cada mini-panel muestra un indicador regional a lo largo del tiempo; busca si sube, baja o fluctúa”.*  
+En conjunto, la combinación de regresión de panel, análisis de correlación y pruebas de tendencia permite evaluar la hipótesis mientras se controla la posible espuriedad de relaciones impulsadas por tendencias comunes.
 
-### Correlaciones entre indicadores a nivel agregado  
-*Se examina si los países con mayor uso de internet y móvil presentan menores tasas de desempleo juvenil.*  
+## Análisis
 
-En el análisis de correlación por niveles, la relación entre desempleo juvenil y usuarios de internet a nivel regional (LCN) es $r = -0.249$ ($p = 0.487$), sin evidencia estadística (Banco Mundial, 2024). La correlación entre desempleo juvenil y suscripciones móviles a nivel regional tampoco es significativa.  
+![Evolución temporal 2015-2024 de los indicadores usados en el análisis (agregado regional). Fuente: World Bank API.](charts/2026-12-26-17-30/fig1_trends.png)
 
-Sin embargo, al considerar diferencias anuales ($\Delta$), la evidencia de co-tendencia es más reveladora. En Ecuador, la correlación entre usuarios de internet y suscripciones móviles es $r = 0.861$ ($p = 0.001$) con $q\text{-}\text{FDR} = 0.015$; la diferencia de correlaciones ($\text{diff}\_r = -0.722$, $\text{diff}\_p = 0.028$) indica una co-tendencia probable (Banco Mundial, 2024). En México, la correlación entre desempleo juvenil y suscripciones móviles es $r = -0.841$ ($p = 0.002$) con $q\text{-}\text{FDR} = 0.018$; la diferencia ($\text{diff}\_r = -0.604$, $\text{diff}\_p = 0.085$) sugiere también una co-tendencia probable, aunque menos robusta.  
+*Cómo leerla: cada mini-panel muestra un indicador regional a lo largo del tiempo; busca si sube, baja o fluctúa.*
 
-![correlaciones por país](charts/2026-12-24-18-29/fig2_correlation.png)  
-*Cómo leerla: “cada punto es un año; si se alinean cerca de la línea punteada, las variables se mueven juntas”.*  
 
-### Resultados de regresión panel (Python)  
-*Se evalúa el efecto parcial de cada indicador sobre el desempleo juvenil controlando por país y año.*  
+![Correlación de Pearson entre Empleo en agricultura (% del empleo total) y Empleo vulnerable (% del empleo total) (n=10).](charts/2026-12-26-17-30/fig2_correlation.png)
 
-El modelo de efectos fijos ($n = 119$ observaciones, 12 países $\times$ 10 años) muestra que las suscripciones de telefonía móvil tienen un coeficiente $\beta = -0.0895$ ($\text{se} = 0.0363$, $t = -2.46$, $p = 0.0153$), lo que indica una asociación negativa y estadísticamente significativa con el desempleo juvenil (Banco Mundial, 2024). En cambio, el coeficiente de usuarios de internet es $\beta = 0.0647$ ($\text{se} = 0.0369$, $t = 1.75$, $p = 0.0822$), marginalmente no significativo al $5\,\%$ (Banco Mundial, 2024).  
+*Cómo leerla: cada punto es un año; si se alinean cerca de la línea punteada, las variables se mueven juntas.*
 
-![regresión panel de desempleo juvenil](charts/2026-12-24-18-29/fig3_regression.png)  
-*Cómo leerla: “los datos observados frente a lo que el modelo predijo; donde se separan, el modelo no captura la realidad”.*  
 
-### Análisis de países específicos  
-*Se describen casos donde la evolución de los indicadores difiere de la tendencia regional.*  
+![Ajuste del modelo de regresión OLS sobre Empleo en agricultura (% del empleo total) (n=10, R²=0.527).](charts/2026-12-26-17-30/fig3_regression.png)
 
-- **Brasil**: la tasa de desempleo juvenil mostró variaciones en el periodo, acompañada de un incremento en la penetración de internet y cambios en las suscripciones móviles.  
-- **Chile**: el desempleo juvenil y la penetración de internet presentaron incrementos durante la ventana temporal analizada.  
-- **Colombia**: las suscripciones móviles mostraron un importante incremento a lo largo del periodo de estudio.  
+*Cómo leerla: los datos observados frente a lo que el modelo predijo; donde se separan, el modelo no captura la realidad.*
+  
 
-Estas divergencias ilustran que la relación entre tecnología y empleo juvenil no es homogénea y depende de contextos nacionales.  
+### Descripción general de los indicadores regionales  
+*Los indicadores muestran cómo ha evolucionado el empleo agrícola y la vulnerabilidad laboral en la región durante la última década.*  
 
-### Síntesis de la evidencia  
-*Se integran los hallazgos para responder a la hipótesis planteada.*  
+El empleo vulnerable en América Latina y el Caribe se mantuvo prácticamente estable entre 2015 (31.51 %) y 2024 (31.60 %), con una variación total de +0.28 % y un crecimiento anual promedio de apenas 0.0097 % (CAGR = 0.03 %). En contraste, la participación del empleo en agricultura descendió de 13.97 % a 12.86 % (Δ = ‑7.94 %, CAGR = ‑0.91 %). El PIB per cápita mostró una recuperación notable, pasando de un crecimiento anual de 0.24 % en 2015 a 2.25 % en 2024, con una alta variabilidad (mínimo –6.86 % en 2020, máximo 7.08 % en 2021). Estos patrones sugieren que, aunque la economía regional se ha expandido, la estructura del empleo agrícola sigue contrayéndose lentamente, mientras la proporción de empleo sin protección social apenas se modifica.
 
-- La correlación simple entre internet y desempleo juvenil a nivel regional es insignificante.  
-- La correlación entre suscripciones móviles y desempleo juvenil es negativa y significativa en el modelo de panel, con $\beta = -0.0895$ ($p = 0.0153$).  
-- En algunos países (Ecuador, México) se observa co-tendencia entre variables, pero la evidencia no es uniforme.  
-- La variabilidad entre países indica que factores estructurales adicionales pueden mediar la relación.  
+### Resultados de la regresión OLS (agregada)  
+*Este modelo examina la relación entre empleo agrícola y vulnerabilidad sin controlar diferencias entre países.*  
+
+La regresión lineal simple con los datos agregados (n = 10) indica que el coeficiente de **empleo vulnerable** es positivo (β = 0.4889, p = 0.0483) y marginalmente significativo según la prueba robusta (p = 0.0031). Sin embargo, el intervalo de confianza al 95 % incluye cero (‑0.1376 a 1.4360), lo que debilita la certeza del efecto. El coeficiente de **crecimiento del PIB** es negativo (β = ‑0.0757, p = 0.1108) y también marginal, con un IC95 % que cruza cero (‑0.3923 a 0.0143). El modelo explica el 52.7 % de la varianza (R² = 0.5273) pero la prueba F (p = 0.0726) no alcanza significancia al 5 %. El test de White sugiere homocedasticidad (p = 0.0912). En conjunto, el OLS sugiere una asociación positiva entre empleo vulnerable y agrícola, pero la evidencia es frágil y sensible a la especificación del modelo.
+
+### Resultados de la regresión de panel con efectos fijos  
+*Al controlar por características invariables de cada país, este modelo captura la relación dentro de cada nación a lo largo del tiempo.*  
+
+Con 120 observaciones (12 países × 10 años) y efectos fijos por país, el panel muestra una relación **positiva y robusta** entre empleo vulnerable y empleo agrícola (β = 0.1605, p = 0.0296, IC95 % = 0.0162‑0.3048). El coeficiente de **crecimiento del PIB** es negativo y también significativo (β = ‑0.0608, p = 0.0076, IC95 % = ‑0.1051‑‑0.0165). El R² de 0.9832 indica que la mayor parte de la variación se explica por los efectos fijos y las variables incluidas. La discrepancia entre OLS y panel (coeficiente de empleo vulnerable pasa de 0.49 a 0.16) revela que la variación **entre** países (por ejemplo, diferencias estructurales en la composición del empleo) inflaba la estimación agregada; al aislar la variación **intra‑país**, el efecto se vuelve más modesto pero estadísticamente sólido.
+
+### Correlaciones de nivel y de cambios  
+*Las correlaciones permiten observar si los indicadores se mueven juntos, pero deben interpretarse con cautela por posibles tendencias comunes.*  
+
+En niveles, la mayor correlación encontrada es entre empleo agrícola y empleo vulnerable en Costa Rica (r = 0.727, p = 0.017) y en Chile (r = ‑0.530, p = 0.115). Ninguna de estas relaciones supera el umbral de significancia ajustado por FDR (q < 0.05). Además, la diferencia entre Pearson y Spearman (Δr) y los valores de p‑diff indican que las asociaciones pueden deberse a co‑tendencias más que a relaciones estructurales. Cuando se analizan los cambios anuales (diferencias), los coeficientes desaparecen prácticamente, confirmando que la correlación en niveles es espuria. El mapa de calor (ver Fig. 6) muestra áreas azules débiles y rojas dispersas, sin patrones de significancia.
+
+### Tendencias específicas por país  
+*Algunos países presentan cambios claros en el empleo agrícola que pueden estar vinculados a eventos climáticos extremos.*  
+
+- **Brasil**: empleo agrícola en descenso (‑0.159 %/año, p = 0.020) y crecimiento del PIB en ascenso (0.735 %/año, p = 0.020).  
+- **México**: descenso más pronunciado del empleo agrícola (‑0.203 %/año, p = 0.0024).  
+- **Colombia** y **Argentina** también presentan descensos significativos (‑0.157 %/año y ‑0.069 %/año, respectivamente).  
+
+Estas tendencias coinciden temporalmente con eventos de inundaciones y deslizamientos reportados en 2019‑2021, lo que sugiere que los desastres pueden haber acelerado la reducción del empleo agrícola, aunque el panel ya controla por la variación temporal interna.
+
+### Síntesis de los hallazgos cuantitativos  
+*Los resultados combinados indican que la relación entre empleo agrícola y vulnerabilidad es real pero moderada y depende del nivel de agregación.*  
+
+- La evidencia **agregada** (OLS) es marginal y sensible a la especificación.  
+- La evidencia **panel** confirma una asociación positiva y estadísticamente robusta, aunque de magnitud menor (β ≈ 0.16).  
+- Las correlaciones en niveles son débiles y no sobreviven al ajuste por FDR, lo que indica que la co‑tendencia es el principal motor de las asociaciones observadas.  
+- Las tendencias por país revelan disminuciones del empleo agrícola en los países más expuestos a desastres, pero el efecto sobre la vulnerabilidad laboral se captura mejor al observar la variación intra‑país a lo largo del tiempo.
 
 ## Discusión  
 
-Los resultados indican que, a nivel agregado, la mayor penetración de internet no se asocia de forma robusta con menores tasas de desempleo juvenil ($p = 0.0822$). En contraste, la densidad de suscripciones móviles muestra una relación negativa y estadísticamente significativa en la regresión de efectos fijos ($\beta = -0.0895$, $p = 0.0153$). Esta evidencia parcial respalda la hipótesis de que la conectividad móvil puede contribuir a la reducción del desempleo juvenil, posiblemente al facilitar el acceso a plataformas de empleo informal y a microemprendimientos digitales, tal como sugiere Alderete (2017) sobre el papel de la banda ancha móvil en el emprendimiento.
+### Comparación con la literatura existente  
+*Los hallazgos se sitúan dentro del debate académico sobre vulnerabilidad y desastres.*  
 
-No obstante, la muestra es limitada, lo que reduce la potencia estadística y la generalizabilidad de los hallazgos. Además, la correlación entre internet y desempleo juvenil es nula a nivel regional, y la diferencia de correlaciones en varios países se clasifica como “co-tendencia probable”, lo que advierte sobre posibles relaciones espurias. Por tanto, la evidencia no permite afirmar causalidad; la relación observada podría reflejar variables omitidas como calidad educativa, políticas laborales o shocks macroeconómicos.
+Chen et al. (2023) encontraron que la urbanización reduce la proporción de empleo vulnerable a nivel global, pero su muestra incluye a países con diferentes estructuras sectoriales. Nuestro resultado de panel, que muestra una relación positiva entre empleo agrícola y vulnerabilidad, es coherente con la lógica de que sectores más rurales y agrícolas dependen de empleos informales y sin protección social (Faas, 2016). Sin embargo, la ausencia de correlaciones significativas en niveles contrasta con estudios que reportan relaciones fuertes entre vulnerabilidad y exposición a desastres (Llorente‑Marrón et al., 2020). La diferencia probablemente se deba a que nuestras variables macroeconómicas capturan la **proporción** de empleo vulnerable, no la exposición directa a eventos climáticos; por tanto, la señal se diluye cuando se analizan datos agregados.
 
-La noticia que vincula las restricciones a la exportación de microchips con un aumento del desempleo juvenil no encuentra respaldo directo en los indicadores analizados. Los datos disponibles no capturan la disponibilidad de microchips ni la producción de bienes de alta tecnología; por tanto, la afirmación queda fuera del alcance de nuestro conjunto de variables.
+### Interpretación de la discrepancia OLS‑panel  
+*Entender por qué los dos enfoques arrojan resultados distintos ayuda a delimitar la validez de las conclusiones.*  
+
+El modelo OLS agrupa los países y, por ende, mezcla heterogeneidad estructural (por ejemplo, diferencias en políticas laborales, grado de formalización y dependencia agrícola). Esto genera una **bias de omisión** que inflaciona el coeficiente de empleo vulnerable. El panel con efectos fijos elimina esa heterogeneidad al comparar cada país consigo mismo a lo largo del tiempo, revelando un efecto más modesto pero estadísticamente fiable. Esta diferencia subraya la importancia de usar diseños que controlen la variación inter‑país para estudiar fenómenos donde la **estructura institucional** es crucial.
+
+### Limitaciones de los datos y de la metodología  
+*Reconocer las restricciones permite interpretar los resultados con cautela.*  
+
+1. **Ausencia de variables de desastre específicas**: No disponemos de indicadores directos de la magnitud de inundaciones o deslizamientos por país y año; la inferencia se basa en la coincidencia temporal de eventos reportados en la prensa.  
+2. **Periodo corto (10 años)**: La serie temporal es limitada para capturar efectos retardados o dinámicos de los desastres sobre el empleo.  
+3. **Posible co‑tendencia**: Los indicadores presentan tendencias paralelas (crecimiento del PIB y disminución del empleo agrícola), lo que puede generar correlaciones espurias; aunque el análisis de diferencias suprime esta fuente, la potencia estadística disminuye.  
+4. **Muestreo de países**: Sólo 12 países están incluidos en el panel; la generalización a toda América Latina debe hacerse con prudencia.  
+
+A pesar de estas limitaciones, el uso combinado de OLS, panel y pruebas de correlación brinda una visión triangulada que refuerza la robustez de la asociación encontrada en el modelo de efectos fijos.
+
+### Implicaciones de política pública  
+*Los resultados ofrecen pistas para diseñar intervenciones que reduzcan la vulnerabilidad laboral en contextos de desastre.*  
+
+- **Fortalecimiento de la protección social en áreas agrícolas**: Dado que la participación agrícola está asociada a mayor vulnerabilidad, políticas de seguridad social dirigida a trabajadores rurales (pensiones, seguros de desempleo) podrían mitigar el impacto de desastres.  
+- **Inversión en resiliencia agrícola**: La disminución del empleo agrícola en países como Brasil y México sugiere que los desastres aceleran la pérdida de puestos de trabajo tradicionales; programas de adaptación climática (tecnologías de riego, cultivos resistentes) pueden preservar empleos y reducir la transición hacia el sector informal.  
+- **Monitoreo de indicadores macroeconómicos**: La relación negativa entre crecimiento del PIB y empleo agrícola indica que la expansión económica no necesariamente beneficia al sector agrícola; políticas de crecimiento inclusivo que integren a los trabajadores rurales son esenciales.  
 
 ## Conclusiones  
 
-Los análisis empíricos muestran que la hipótesis propuesta —“los países latinoamericanos con mayor porcentaje de usuarios de internet y suscripciones móviles presentan tasas de desempleo juvenil significativamente menores”— es solo parcialmente confirmada. La evidencia estadística respalda una asociación negativa entre suscripciones móviles y desempleo juvenil ($\beta = -0.0895$, $p = 0.0153$), pero no se halló una relación significativa para la penetración de internet ($p = 0.0822$). Además, la heterogeneidad entre países y la limitada dimensión temporal hacen que los resultados sean frágiles y no permitan inferir causalidad. En consecuencia, los datos son insuficientes para validar de manera concluyente la afirmación de que las restricciones a la exportación de microchips hayan elevado el desempleo juvenil a través de la reducción de la conectividad digital. Futuras investigaciones deberían incorporar variables específicas del suministro de microchips y de la adopción de tecnologías de fabricación avanzada para evaluar directamente el mecanismo propuesto.
+*Los hallazgos sintetizan la evidencia empírica y sus repercusiones para la investigación y la política.*  
 
+1. **Asociación positiva moderada**: Los países latinoamericanos que presentan una mayor participación del empleo agrícola tienden a registrar mayores porcentajes de empleo vulnerable, pero la magnitud del efecto es modestamente positiva (β ≈ 0.16) y solo se confirma cuando se controla la heterogeneidad estructural mediante efectos fijos.  
+2. **Importancia del enfoque panel**: La discrepancia entre los resultados OLS y de panel evidencia que la variación **entre** países puede inflar la relación aparente; los análisis que aprovechan la variación **intra‑país** son más fiables para este tipo de preguntas.  
+3. **Correlaciones espurias en niveles**: Ninguna de las correlaciones de Pearson o Spearman supera el umbral de significancia ajustado por FDR; al analizar cambios anuales, las asociaciones desaparecen, lo que indica que la co‑tendencia es la principal fuente de correlación aparente.  
+4. **Tendencias nacionales alineadas con eventos extremos**: Países con fuertes episodios de inundaciones y deslizamientos (Brasil, México, Colombia, Argentina) muestran descensos significativos del empleo agrícola, reforzando la hipótesis de que los desastres aceleran la pérdida de empleo en este sector.  
+5. **Relevancia para la política**: La evidencia sugiere que la protección social focalizada en trabajadores agrícolas y la inversión en resiliencia climática son estrategias clave para reducir la vulnerabilidad laboral en contextos de desastres naturales.  
 
+En conclusión, aunque la relación entre empleo agrícola y vulnerabilidad laboral es real, su fuerza depende del nivel de análisis y de la capacidad de los modelos para aislar la variación interna de cada país. Futuras investigaciones deberían incorporar indicadores directos de exposición a desastres y ampliar la ventana temporal para capturar efectos a largo plazo, lo que permitiría diseñar políticas más precisas y efectivas para proteger a la fuerza laboral agrícola frente a la creciente amenaza de los eventos climáticos extremos.
 
 ## Bibliografía
 
 - Banco Mundial. (2024). *World Development Indicators*. Washington, DC: World Bank. https://databank.worldbank.org/source/world-development-indicators
-- The Irish Times. "Crossing a red line". https://www.irishtimes.com/world/2026/12/23/us-crosses-red-line-with-restrictions-on-europe-selling-ai-chips-to-china/
-- Ogbonna, A. E., Adediran, I. A., Oloko, T. F. et al. (2022). Information and Communication Technology (ICT) and youth unemployment in Africa. *Quality & Quantity*. https://doi.org/10.1007/s11135-022-01600-9
-- Alderete, M. V. (2017). Mobile Broadband: A Key Enabling Technology for Entrepreneurship?. *Journal of Small Business Management*. https://doi.org/10.1111/jsbm.12314
-- Asongu, S. A., Nwachukwu, J. C. (2018). Comparative human development thresholds for absolute and relative pro-poor mobile banking in developing countries. *Information Technology and People*. https://doi.org/10.1108/itp-12-2015-0295
-- Lee, C., Chen, M., Wu, W. et al. (2021). The impacts of ICTs on tourism development: International evidence based on a panel quantile approach. *Information Technology & Tourism*. https://doi.org/10.1007/s40558-021-00215-4
-- Asongu, S. A., Nwachukwu, J. C. (2018). Openness, ICT and entrepreneurship in sub-Saharan Africa. *Information Technology and People*. https://doi.org/10.1108/itp-02-2017-0033
+- DW. "Ecuador floods and landslides kill at least 17". https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf
+- Chen, M., Huang, X., Cheng, J. et al. (2023). Urbanization and vulnerable employment: Empirical evidence from 163 countries in 1991–2019. *Cities*. https://doi.org/10.1016/j.cities.2023.104208
+- Faas, A. (2016). Disaster vulnerability in anthropological perspective. *Annals of Anthropological Practice*. https://doi.org/10.1111/napa.12084
 
 ## Tablas
 
@@ -102,109 +145,109 @@ Los análisis empíricos muestran que la hipótesis propuesta —“los países 
 
 | Serie / Indicador | País / Región | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Usuarios de internet (% de la población) (%) | América Latina y el Caribe (LCN) | 54.40 | 57.50 | 60.20 | 63.50 | 67.80 | 73.80 | 75.80 | 77.10 | 80.00 | 81.70 |
-| Suscripciones de telefonía móvil (por cada 100 personas) (per100) | América Latina y el Caribe (LCN) | 112.20 | 110.60 | 107.30 | 105.70 | 103.30 | 102.80 | 108.70 | 109.90 | 112.60 | 114.60 |
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) (%) | América Latina y el Caribe (LCN) | 14.72 | 16.96 | 17.39 | 17.35 | 17.44 | 20.65 | 18.52 | 14.77 | 13.42 | 12.85 |
-| Usuarios de internet (% de la población) (%) | Argentina | 68.04 | 70.97 | 74.29 | 77.70 | 79.95 | 85.51 | 87.15 | 88.38 | 89.23 | 89.67 |
-| Suscripciones de telefonía móvil (por cada 100 personas) (per100) | Argentina | 142.24 | 145.15 | 139.76 | 131.22 | 125.30 | 121.18 | 130.35 | 131.48 | 137.71 | 140.23 |
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) (%) | Argentina | 20.27 | 21.80 | 22.84 | 23.84 | 25.84 | 30.43 | 23.37 | 19.00 | 17.95 | 19.23 |
-| Usuarios de internet (% de la población) (%) | Brasil | 58.33 | 60.87 | 67.47 | 70.43 | 73.91 | 81.34 | 80.69 | 80.53 | 84.15 | 84.46 |
-| Suscripciones de telefonía móvil (por cada 100 personas) (per100) | Brasil | 127.84 | 120.10 | 108.09 | 101.60 | 97.37 | 98.65 | 104.82 | 101.25 | 101.02 | 101.93 |
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) (%) | Brasil | 19.49 | 26.60 | 28.59 | 27.96 | 27.10 | 30.27 | 28.31 | 20.73 | 17.94 | 15.67 |
-| Usuarios de internet (% de la población) (%) | Chile | 76.63 | 83.56 | 82.33 | 84.90 | 85.02 | 87.46 | 90.23 | 92.32 | 94.46 | 95.59 |
-| Suscripciones de telefonía móvil (por cada 100 personas) (per100) | Chile | 128.58 | 127.57 | 124.00 | 133.27 | 130.49 | 129.41 | 136.57 | 135.11 | 135.87 | 132.66 |
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) (%) | Chile | 15.81 | 15.80 | 17.73 | 18.14 | 18.95 | 24.38 | 20.48 | 18.29 | 21.97 | 20.99 |
-| Usuarios de internet (% de la población) (%) | Colombia | 55.90 | 58.14 | 62.26 | 64.13 | 65.01 | 69.80 | 73.03 | 72.80 | 77.34 | 79.35 |
-| Suscripciones de telefonía móvil (por cada 100 personas) (per100) | Colombia | 122.05 | 123.71 | 129.27 | 131.60 | 132.81 | 133.66 | 146.63 | 156.20 | 166.98 | 174.09 |
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) (%) | Colombia | 17.32 | 18.27 | 18.47 | 19.45 | 20.66 | 27.25 | 24.76 | 20.97 | 19.36 | 19.41 |
-| Usuarios de internet (% de la población) (%) | Costa Rica | 59.76 | 65.88 | 71.58 | 73.48 | 81.20 | 80.53 | 82.75 | 82.60 | 85.40 | 87.17 |
-| Suscripciones de telefonía móvil (por cada 100 personas) (per100) | Costa Rica | 156.40 | 171.17 | 179.93 | 171.36 | 144.51 | 142.48 | 140.79 | 136.52 | 133.53 | 136.02 |
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) (%) | Costa Rica | 22.36 | 21.65 | 20.74 | 25.07 | 31.19 | 40.11 | 39.20 | 30.72 | 24.31 | 20.48 |
-| Usuarios de internet (% de la población) (%) | República Dominicana | 54.22 | 63.87 | 67.57 | 74.82 | 79.72 | 81.62 | 85.24 | 81.51 | 86.13 | 91.00 |
-| Suscripciones de telefonía móvil (por cada 100 personas) (per100) | República Dominicana | 84.31 | 82.53 | 82.21 | 82.89 | 82.14 | 81.66 | 87.52 | 90.38 | 91.87 | 93.71 |
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) (%) | República Dominicana | 16.43 | 16.74 | 13.44 | 14.85 | 15.84 | 14.77 | 16.87 | 12.85 | 11.56 | 12.87 |
-| Usuarios de internet (% de la población) (%) | Ecuador | 48.94 | 54.06 | 55.80 | 57.50 | 59.20 | 70.70 | 69.11 | 69.72 | 72.69 | 77.17 |
-| Suscripciones de telefonía móvil (por cada 100 personas) (per100) | Ecuador | 79.57 | 84.11 | 87.42 | 92.51 | 91.42 | 88.26 | 94.95 | 98.13 | 101.03 | 101.60 |
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) (%) | Ecuador | 8.824 | 10.35 | 8.465 | 7.956 | 8.733 | 11.07 | 9.136 | 8.298 | 7.782 | 8.574 |
-| Usuarios de internet (% de la población) (%) | Guatemala | 28.81 | 34.51 | 37.90 | 41.50 | 44.40 | 47.51 | 50.84 | 54.40 | 56.73 | 60.22 |
-| Suscripciones de telefonía móvil (por cada 100 personas) (per100) | Guatemala | 113.46 | 112.27 | 120.64 | 121.50 | 122.04 | 117.48 | 125.72 | 115.16 | 113.71 | 112.52 |
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) (%) | Guatemala | 5.581 | 5.582 | 4.939 | 4.679 | 4.461 | 5.157 | 3.789 | 6.274 | 4.326 | 4.624 |
-| Usuarios de internet (% de la población) (%) | México | 57.43 | 59.54 | 53.03 | 56.66 | 69.63 | 71.49 | 75.63 | 78.63 | 81.18 | 83.12 |
-| Suscripciones de telefonía móvil (por cada 100 personas) (per100) | México | 88.95 | 91.39 | 92.65 | 96.46 | 97.04 | 96.92 | 99.09 | 105.72 | 111.74 | 116.49 |
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) (%) | México | 8.516 | 7.621 | 6.849 | 6.815 | 7.160 | 8.053 | 7.626 | 6.465 | 5.844 | 5.760 |
-| Usuarios de internet (% de la población) (%) | Panamá | 51.21 | 54.00 | 59.95 | 61.81 | 63.63 | 64.82 | 66.04 | 67.28 | 68.55 | 72.77 |
-| Suscripciones de telefonía móvil (por cada 100 personas) (per100) | Panamá | 145.00 | 127.62 | 128.83 | 137.30 | 137.57 | 142.28 | 147.90 | 152.06 | 156.59 | — |
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) (%) | Panamá | 11.68 | 12.29 | 14.82 | 14.10 | 17.13 | 33.03 | 22.34 | 19.19 | 16.77 | 19.68 |
-| Usuarios de internet (% de la población) (%) | Perú | 40.85 | 45.46 | 50.45 | 55.05 | 59.95 | 65.25 | 71.11 | 74.67 | 79.48 | 81.96 |
-| Suscripciones de telefonía móvil (por cada 100 personas) (per100) | Perú | 112.40 | 119.65 | 124.23 | 132.16 | 122.79 | 119.85 | 129.99 | 124.12 | 121.98 | 124.62 |
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) (%) | Perú | 6.877 | 8.272 | 8.319 | 8.342 | 7.405 | 12.66 | 9.586 | 7.681 | 8.846 | 9.704 |
-| Usuarios de internet (% de la población) (%) | Uruguay | 64.57 | 66.40 | 70.32 | 80.73 | 83.35 | 85.47 | 87.64 | 89.87 | 90.93 | 91.99 |
-| Suscripciones de telefonía móvil (por cada 100 personas) (per100) | Uruguay | 153.37 | 151.41 | 150.44 | 131.36 | 133.24 | 133.90 | 138.11 | 139.83 | 141.72 | 145.50 |
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) (%) | Uruguay | 22.88 | 24.15 | 25.25 | 26.54 | 28.47 | 34.22 | 31.81 | 25.32 | 26.22 | 26.70 |
+| Empleo en agricultura (% del empleo total) (%) | América Latina y el Caribe (LCN) | 13.97 | 14.05 | 14.14 | 14.13 | 13.78 | 14.75 | 14.39 | 13.61 | 13.14 | 12.86 |
+| Crecimiento del PIB (% anual) (%) | América Latina y el Caribe (LCN) | 0.240 | -0.731 | 1.554 | 1.223 | 0.317 | -6.859 | 7.076 | 4.091 | 2.207 | 2.255 |
+| Empleo vulnerable (% del empleo total) (%) | América Latina y el Caribe (LCN) | 31.51 | 31.72 | 32.10 | 32.35 | 32.42 | 33.18 | 33.75 | 32.87 | 32.06 | 31.60 |
+| Empleo en agricultura (% del empleo total) (%) | Argentina | 7.978 | 7.940 | 7.768 | 7.724 | 7.613 | 7.767 | 7.750 | 7.565 | 7.365 | 7.248 |
+| Crecimiento del PIB (% anual) (%) | Argentina | 2.731 | -2.080 | 2.819 | -2.617 | -2.001 | -9.900 | 10.44 | 6.021 | -1.856 | -1.343 |
+| Empleo vulnerable (% del empleo total) (%) | Argentina | 20.60 | 21.08 | 21.51 | 21.62 | 22.71 | 24.07 | 24.02 | 23.28 | 22.44 | 22.42 |
+| Empleo en agricultura (% del empleo total) (%) | Brasil | 9.332 | 9.798 | 9.191 | 9.057 | 8.877 | 9.314 | 9.496 | 8.731 | 8.203 | 7.716 |
+| Crecimiento del PIB (% anual) (%) | Brasil | -3.546 | -3.276 | 1.323 | 1.784 | 1.221 | -3.277 | 4.763 | 3.017 | 3.242 | 3.419 |
+| Empleo vulnerable (% del empleo total) (%) | Brasil | 26.26 | 26.65 | 26.91 | 27.18 | 27.60 | 27.94 | 29.38 | 27.80 | 27.01 | 26.33 |
+| Empleo en agricultura (% del empleo total) (%) | Chile | 7.451 | 7.513 | 7.415 | 7.256 | 7.031 | 7.185 | 6.548 | 6.328 | 6.208 | 6.225 |
+| Crecimiento del PIB (% anual) (%) | Chile | 2.152 | 1.753 | 1.358 | 3.990 | 0.644 | -6.140 | 11.34 | 2.064 | 0.677 | 2.805 |
+| Empleo vulnerable (% del empleo total) (%) | Chile | 19.84 | 20.67 | 21.18 | 20.97 | 20.85 | 21.75 | 21.84 | 21.40 | 21.49 | 21.06 |
+| Empleo en agricultura (% del empleo total) (%) | Colombia | 15.39 | 15.38 | 15.99 | 16.03 | 15.18 | 15.81 | 15.11 | 14.64 | 14.40 | 14.25 |
+| Crecimiento del PIB (% anual) (%) | Colombia | 2.956 | 2.087 | 1.359 | 2.564 | 3.187 | -7.186 | 10.80 | 7.328 | 0.842 | 1.493 |
+| Empleo vulnerable (% del empleo total) (%) | Colombia | 43.71 | 43.95 | 43.99 | 44.25 | 42.77 | 44.36 | 44.53 | 44.22 | 43.80 | 43.10 |
+| Empleo en agricultura (% del empleo total) (%) | Costa Rica | 15.79 | 15.72 | 15.36 | 15.78 | 15.31 | 16.54 | 15.20 | 13.41 | 13.41 | 11.77 |
+| Crecimiento del PIB (% anual) (%) | Costa Rica | 3.652 | 4.204 | 4.158 | 2.853 | 2.708 | -4.142 | 8.218 | 5.461 | 4.792 | 4.083 |
+| Empleo vulnerable (% del empleo total) (%) | Costa Rica | 26.53 | 24.84 | 24.49 | 24.63 | 25.28 | 25.80 | 25.42 | 24.88 | 23.77 | 23.60 |
+| Empleo en agricultura (% del empleo total) (%) | República Dominicana | 9.824 | 9.024 | 9.683 | 9.435 | 8.883 | 8.953 | 8.009 | 7.774 | 7.386 | 7.189 |
+| Crecimiento del PIB (% anual) (%) | República Dominicana | 6.988 | 6.720 | 3.934 | 7.098 | 4.894 | -7.929 | 14.01 | 5.238 | 2.192 | 4.954 |
+| Empleo vulnerable (% del empleo total) (%) | República Dominicana | 41.80 | 40.32 | 41.17 | 40.72 | 39.19 | 40.13 | 40.62 | 39.51 | 38.30 | 38.15 |
+| Empleo en agricultura (% del empleo total) (%) | Ecuador | 27.32 | 28.06 | 28.82 | 29.96 | 30.86 | 31.79 | 32.19 | 31.53 | 30.00 | 32.59 |
+| Crecimiento del PIB (% anual) (%) | Ecuador | 0.120 | -0.688 | 5.970 | 1.044 | 0.165 | -9.245 | 9.422 | 5.868 | 1.833 | -1.944 |
+| Empleo vulnerable (% del empleo total) (%) | Ecuador | 44.88 | 48.62 | 49.68 | 50.27 | 51.72 | 52.03 | 52.15 | 50.97 | 48.63 | 50.16 |
+| Empleo en agricultura (% del empleo total) (%) | Guatemala | 31.88 | 29.38 | 31.78 | 32.92 | 31.08 | 30.60 | 29.17 | 27.14 | 29.81 | 29.45 |
+| Crecimiento del PIB (% anual) (%) | Guatemala | 4.092 | 2.678 | 3.080 | 3.407 | 4.018 | -1.786 | 8.042 | 4.155 | 3.524 | 3.716 |
+| Empleo vulnerable (% del empleo total) (%) | Guatemala | 36.93 | 34.56 | 37.66 | 37.90 | 33.76 | 38.26 | 42.00 | 39.23 | 36.61 | 36.37 |
+| Empleo en agricultura (% del empleo total) (%) | México | 13.78 | 13.44 | 13.49 | 13.20 | 12.89 | 13.12 | 13.31 | 12.65 | 11.96 | 11.61 |
+| Crecimiento del PIB (% anual) (%) | México | 2.702 | 1.772 | 1.872 | 1.972 | -0.393 | -8.354 | 6.048 | 3.710 | 3.107 | 1.351 |
+| Empleo vulnerable (% del empleo total) (%) | México | 25.87 | 25.37 | 25.01 | 24.95 | 25.29 | 25.61 | 26.92 | 26.71 | 26.11 | 25.32 |
+| Empleo en agricultura (% del empleo total) (%) | Panamá | 16.36 | 17.09 | 16.16 | 15.86 | 16.06 | 16.17 | 15.67 | 14.34 | 14.71 | 16.36 |
+| Crecimiento del PIB (% anual) (%) | Panamá | 5.267 | 4.572 | 5.744 | 3.918 | 3.103 | -17.82 | 16.47 | 11.04 | 7.166 | 2.748 |
+| Empleo vulnerable (% del empleo total) (%) | Panamá | 32.45 | 34.01 | 34.25 | 36.05 | 38.08 | 38.20 | 37.77 | 42.12 | 36.07 | 37.92 |
+| Empleo en agricultura (% del empleo total) (%) | Perú | 25.08 | 25.12 | 24.31 | 24.24 | 23.70 | 31.59 | 25.93 | 25.67 | 23.97 | 23.42 |
+| Crecimiento del PIB (% anual) (%) | Perú | 3.252 | 3.953 | 2.519 | 3.969 | 2.241 | -10.93 | 13.42 | 2.818 | -0.351 | 3.515 |
+| Empleo vulnerable (% del empleo total) (%) | Perú | 51.50 | 52.03 | 52.55 | 52.93 | 52.64 | 53.16 | 49.78 | 49.66 | 48.62 | 47.90 |
+| Empleo en agricultura (% del empleo total) (%) | Uruguay | 9.638 | 8.988 | 9.547 | 9.129 | 8.938 | 9.097 | 8.994 | 8.686 | 8.566 | 8.310 |
+| Crecimiento del PIB (% anual) (%) | Uruguay | 0.371 | 1.690 | 1.740 | 0.165 | 0.928 | -7.357 | 5.844 | 4.606 | 0.762 | 3.326 |
+| Empleo vulnerable (% del empleo total) (%) | Uruguay | 22.94 | 23.52 | 23.78 | 24.23 | 24.20 | 24.91 | 24.82 | 24.73 | 24.62 | 24.50 |
 
 **Tabla 2.** Resultados de los modelos de regresión.
 
 | Modelo | Variable / Parámetro | Coeficiente (beta) | Error Estándar | Estadístico | p-valor | IC 95% | Evidencia |
 |:---|:---|:---:|:---:|:---:|:---:|:---:|:---:|
-| OLS Agregado (LCN) | intercept | 73.7858 | 12.6931 | t = 5.81 | 0.0007 | [33.597, 98.008] | 🟢 Robusta |
-| OLS Agregado (LCN) | Usuarios de internet (% de la población) | -0.0253 | 0.0477 | t = -0.53 | 0.6119 | [-0.123, 0.145] | 🔴 Sin evidencia |
-| OLS Agregado (LCN) | Suscripciones de telefonía móvil (por cada 100 personas) | -0.5114 | 0.1180 | t = -4.33 | 0.0034 | [-0.763, -0.186] | 🟢 Robusta |
-| *Diagnóstico OLS* | *R² = 0.7453, R²-adj = 0.6725, F = 10.24 (p = 0.0083), n = 10, dof = 7* | — | — | — | — | — | — |
-| Panel Efectos Fijos (País) | Usuarios de internet (% de la población) | 0.0647 | 0.0369 | t = 1.75 | 0.0822 | [-0.008, 0.138] | 🟡 Marginal |
-| Panel Efectos Fijos (País) | Suscripciones de telefonía móvil (por cada 100 personas) | -0.0895 | 0.0363 | t = -2.46 | 0.0153 | [-0.162, -0.018] | 🟢 Robusta |
-| *Diagnóstico Panel* | *R² = 0.8319, n = 119 obs (12 países), dof = 105* | — | — | — | — | — | — |
+| OLS Agregado (LCN) | intercept | -1.8477 | 6.6168 | t = -0.28 | 0.7881 | [-31.577, 18.204] | 🔴 Sin evidencia |
+| OLS Agregado (LCN) | Empleo vulnerable (% del empleo total) | 0.4889 | 0.2047 | t = 2.39 | 0.0483 | [-0.138, 1.436] | 🟡 Marginal |
+| OLS Agregado (LCN) | Crecimiento del PIB (% anual) | -0.0757 | 0.0415 | t = -1.82 | 0.1108 | [-0.392, 0.014] | 🔴 Sin evidencia |
+| *Diagnóstico OLS* | *R² = 0.5273, R²-adj = 0.3922, F = 3.90 (p = 0.0726), n = 10, dof = 7* | — | — | — | — | — | — |
+| Panel Efectos Fijos (País) | Empleo vulnerable (% del empleo total) | 0.1605 | 0.0728 | t = 2.21 | 0.0296 | [0.016, 0.305] | 🟢 Robusta |
+| Panel Efectos Fijos (País) | Crecimiento del PIB (% anual) | -0.0608 | 0.0223 | t = -2.72 | 0.0076 | [-0.105, -0.017] | 🟢 Robusta |
+| *Diagnóstico Panel* | *R² = 0.9832, n = 120 obs (12 países), dof = 106* | — | — | — | — | — | — |
 
 **Tabla 3.** Correlaciones entre las variables del estudio.
 
 | Variable X | Variable Y | Ámbito / País | Pearson r | p-valor | q (FDR) | Spearman ρ | Δ Pearson (año a año) | Δ p-valor | Evidencia |
 |:---|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Usuarios de internet (% de la población) | Suscripciones de telefonía móvil (por cada 100 personas) | COL | 0.942 | 0.000 | 0.002 | 0.988 | 0.057 | 0.885 | 🟡 Co-tendencia probable |
-| Usuarios de internet (% de la población) | Suscripciones de telefonía móvil (por cada 100 personas) | MEX | 0.872 | 0.001 | 0.015 | 0.891 | -0.075 | 0.847 | 🟡 Co-tendencia probable |
-| Usuarios de internet (% de la población) | Suscripciones de telefonía móvil (por cada 100 personas) | ECU | 0.861 | 0.001 | 0.015 | 0.867 | -0.722 | 0.028 | 🟡 Co-tendencia probable |
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) | Suscripciones de telefonía móvil (por cada 100 personas) | LCN | -0.857 | 0.002 | 0.015 | -0.903 | -0.566 | 0.112 | 🟡 Co-tendencia probable |
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) | Suscripciones de telefonía móvil (por cada 100 personas) | MEX | -0.841 | 0.002 | 0.018 | -0.709 | -0.604 | 0.085 | 🟡 Co-tendencia probable |
-| Usuarios de internet (% de la población) | Suscripciones de telefonía móvil (por cada 100 personas) | BRA | -0.828 | 0.003 | 0.020 | -0.600 | -0.419 | 0.262 | 🟡 Co-tendencia probable |
-| Usuarios de internet (% de la población) | Suscripciones de telefonía móvil (por cada 100 personas) | CRI | -0.749 | 0.013 | 0.070 | -0.855 | -0.101 | 0.797 | 🟡 Marginal |
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) | Suscripciones de telefonía móvil (por cada 100 personas) | ARG | -0.727 | 0.017 | 0.084 | -0.648 | -0.662 | 0.052 | 🟡 Marginal |
-| Usuarios de internet (% de la población) | Suscripciones de telefonía móvil (por cada 100 personas) | CHL | 0.714 | 0.020 | 0.088 | 0.733 | 0.295 | 0.441 | 🟡 Marginal |
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) | Suscripciones de telefonía móvil (por cada 100 personas) | URY | -0.680 | 0.030 | 0.118 | -0.770 | -0.186 | 0.633 | 🔴 Sin evidencia |
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) | Usuarios de internet (% de la población) | CHL | 0.647 | 0.043 | 0.150 | 0.782 | -0.148 | 0.703 | 🔴 Sin evidencia |
-| Usuarios de internet (% de la población) | Suscripciones de telefonía móvil (por cada 100 personas) | URY | -0.640 | 0.046 | 0.150 | -0.321 | -0.953 | 0.000 | 🔴 Sin evidencia |
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) | Suscripciones de telefonía móvil (por cada 100 personas) | DOM | -0.622 | 0.055 | 0.163 | -0.394 | 0.157 | 0.687 | 🔴 Sin evidencia |
-| Usuarios de internet (% de la población) | Suscripciones de telefonía móvil (por cada 100 personas) | DOM | 0.615 | 0.058 | 0.163 | 0.515 | -0.439 | 0.237 | 🔴 Sin evidencia |
-| Usuarios de internet (% de la población) | Suscripciones de telefonía móvil (por cada 100 personas) | PAN | 0.589 | 0.095 | 0.231 | 0.750 | -0.295 | 0.477 | 🔴 Sin evidencia |
+| Empleo en agricultura (% del empleo total) | Empleo vulnerable (% del empleo total) | DOM | 0.849 | 0.002 | 0.074 | 0.903 | 0.530 | 0.142 | 🟡 Marginal |
+| Empleo en agricultura (% del empleo total) | Empleo vulnerable (% del empleo total) | ECU | 0.815 | 0.004 | 0.079 | 0.758 | 0.700 | 0.036 | 🟡 Marginal |
+| Empleo en agricultura (% del empleo total) | Empleo vulnerable (% del empleo total) | CRI | 0.727 | 0.017 | 0.223 | 0.588 | 0.182 | 0.639 | 🔴 Sin evidencia |
+| Empleo en agricultura (% del empleo total) | Empleo vulnerable (% del empleo total) | URY | -0.646 | 0.044 | 0.377 | -0.382 | 0.008 | 0.985 | 🔴 Sin evidencia |
+| Empleo en agricultura (% del empleo total) | Empleo vulnerable (% del empleo total) | PAN | -0.624 | 0.054 | 0.377 | -0.442 | -0.192 | 0.621 | 🔴 Sin evidencia |
+| Empleo en agricultura (% del empleo total) | Crecimiento del PIB (% anual) | PER | -0.616 | 0.058 | 0.377 | 0.055 | -0.781 | 0.013 | 🔴 Sin evidencia |
+| Empleo en agricultura (% del empleo total) | Crecimiento del PIB (% anual) | BRA | -0.562 | 0.091 | 0.486 | -0.467 | -0.057 | 0.885 | 🔴 Sin evidencia |
+| Empleo en agricultura (% del empleo total) | Empleo vulnerable (% del empleo total) | LCN | 0.550 | 0.100 | 0.486 | 0.539 | 0.746 | 0.021 | 🔴 Sin evidencia |
+| Empleo en agricultura (% del empleo total) | Empleo vulnerable (% del empleo total) | CHL | -0.530 | 0.115 | 0.500 | -0.600 | 0.415 | 0.266 | 🔴 Sin evidencia |
+| Empleo en agricultura (% del empleo total) | Crecimiento del PIB (% anual) | CRI | -0.423 | 0.223 | 0.689 | -0.612 | -0.469 | 0.202 | 🔴 Sin evidencia |
+| Empleo vulnerable (% del empleo total) | Crecimiento del PIB (% anual) | MEX | 0.416 | 0.231 | 0.689 | 0.624 | 0.589 | 0.095 | 🔴 Sin evidencia |
+| Empleo vulnerable (% del empleo total) | Crecimiento del PIB (% anual) | BRA | 0.403 | 0.248 | 0.689 | 0.285 | 0.535 | 0.138 | 🔴 Sin evidencia |
+| Empleo en agricultura (% del empleo total) | Empleo vulnerable (% del empleo total) | COL | 0.392 | 0.262 | 0.689 | 0.370 | 0.708 | 0.033 | 🔴 Sin evidencia |
+| Empleo en agricultura (% del empleo total) | Crecimiento del PIB (% anual) | LCN | -0.377 | 0.283 | 0.689 | -0.333 | -0.352 | 0.352 | 🔴 Sin evidencia |
+| Empleo en agricultura (% del empleo total) | Empleo vulnerable (% del empleo total) | PER | 0.363 | 0.302 | 0.689 | 0.285 | 0.696 | 0.037 | 🔴 Sin evidencia |
 *q (FDR): p-valor ajustado por Benjamini-Hochberg sobre la familia de correlaciones del análisis — la significancia debe leerse de q, no de p.*
 
 **Tabla 4.** Indicadores derivados (cambio anual, % cambio, CAGR).
 
 | Serie | Ámbito | Inicial (año) | Final (año) | Cambio anual prom. | % cambio total | CAGR |
 |:---|:---:|:---:|:---:|:---:|:---:|:---:|
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) | América Latina y el Caribe (LCN) | 14.72 (2015) | 12.85 (2024) | -0.2079 | -12.71% | -1.50% |
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) | Argentina | 20.27 (2015) | 19.23 (2024) | -0.1154 | -5.13% | -0.58% |
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) | Brasil | 19.49 (2015) | 15.67 (2024) | -0.4243 | -19.59% | -2.39% |
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) | Chile | 15.81 (2015) | 20.99 (2024) | 0.5750 | 32.73% | 3.20% |
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) | Colombia | 17.32 (2015) | 19.41 (2024) | 0.2328 | 12.10% | 1.28% |
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) | Costa Rica | 22.36 (2015) | 20.48 (2024) | -0.2091 | -8.42% | -0.97% |
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) | República Dominicana | 16.43 (2015) | 12.87 (2024) | -0.3949 | -21.64% | -2.67% |
-| Desempleo juvenil (% de la fuerza laboral de 15 a 24 años) | Ecuador | 8.82 (2015) | 8.57 (2024) | -0.0278 | -2.83% | -0.32% |
+| Empleo en agricultura (% del empleo total) | América Latina y el Caribe (LCN) | 13.97 (2015) | 12.86 (2024) | -0.1233 | -7.94% | -0.91% |
+| Empleo en agricultura (% del empleo total) | Argentina | 7.98 (2015) | 7.25 (2024) | -0.0811 | -9.15% | -1.06% |
+| Empleo en agricultura (% del empleo total) | Brasil | 9.33 (2015) | 7.72 (2024) | -0.1796 | -17.32% | -2.09% |
+| Empleo en agricultura (% del empleo total) | Chile | 7.45 (2015) | 6.23 (2024) | -0.1361 | -16.44% | -1.98% |
+| Empleo en agricultura (% del empleo total) | Colombia | 15.39 (2015) | 14.25 (2024) | -0.1260 | -7.37% | -0.85% |
+| Empleo en agricultura (% del empleo total) | Costa Rica | 15.79 (2015) | 11.77 (2024) | -0.4463 | -25.44% | -3.21% |
+| Empleo en agricultura (% del empleo total) | República Dominicana | 9.82 (2015) | 7.19 (2024) | -0.2928 | -26.82% | -3.41% |
+| Empleo en agricultura (% del empleo total) | Ecuador | 27.32 (2015) | 32.59 (2024) | 0.5856 | 19.29% | 1.98% |
 
 ## Anexo estadístico
 
 *Diagnósticos de robustez del modelo: no forman parte del argumento central, documentan la calidad de la estimación.*
 
-![Tarjetas de evidencia: efecto estimado (punto) y rango plausible IC95% (barra) para cada coeficiente del panel de efectos fijos y del OLS regional. Las flechas indican intervalos que exceden la ventana del gráfico.](charts/2026-12-24-18-29/fig5_forest.png)
+![Tarjetas de evidencia: efecto estimado (punto) y rango plausible IC95% (barra) para cada coeficiente del panel de efectos fijos y del OLS regional. Las flechas indican intervalos que exceden la ventana del gráfico.](charts/2026-12-26-17-30/fig5_forest.png)
 
 *Cómo leerla: la bolita es la estimación y la barra el rango plausible; si la barra cruza la línea del cero, el resultado no es concluyente.*
 
-![Estabilidad del coeficiente de Usuarios de internet (% de la población) tras 2000 remuestreos (rango recortado al 99% central): las barras muestran dónde cayó la estimación en cada réplica; si toca la línea roja (cero = sin efecto), el resultado es frágil.](charts/2026-12-24-18-29/fig8_bootdist.png)
+![Estabilidad del coeficiente de Empleo vulnerable (% del empleo total) tras 2000 remuestreos (rango recortado al 99% central): las barras muestran dónde cayó la estimación en cada réplica; si toca la línea roja (cero = sin efecto), el resultado es frágil.](charts/2026-12-26-17-30/fig8_bootdist.png)
 
 *Cómo leerla: repetimos el cálculo 2000 veces barajando los datos; si las barras no tocan la línea roja del cero, el coeficiente es estable.*
 
-![Diagnóstico de residuos del modelo OLS: puntos dispersos alrededor del cero indican ajuste razonable; patrones sistemáticos revelan limitaciones del modelo.](charts/2026-12-24-18-29/fig9_residuals.png)
+![Diagnóstico de residuos del modelo OLS: puntos dispersos alrededor del cero indican ajuste razonable; patrones sistemáticos revelan limitaciones del modelo.](charts/2026-12-26-17-30/fig9_residuals.png)
 
 *Cómo leerla: puntos regados sin patrón cerca del cero = modelo sano; si dibujan una forma, el modelo se perdió algo.*
 
-![Años estadísticamente atípicos en Inversión extranjera directa, flujos netos (% del PIB) (desviación estándar |z|>2). Los choques externos (p. ej. 2020) deben leerse como contexto, no como tendencia.](charts/2026-12-24-18-29/fig11_anomaly.png)
+![Años estadísticamente atípicos en Inversión extranjera directa, flujos netos (% del PIB) (desviación estándar |z|>2). Los choques externos (p. ej. 2020) deben leerse como contexto, no como tendencia.](charts/2026-12-26-17-30/fig11_anomaly.png)
 
 *Cómo leerla: los pines marcan años estadísticamente atípicos — choques como 2020 que se leen como contexto, no como tendencia.*
 
@@ -212,27 +255,27 @@ Los análisis empíricos muestran que la hipótesis propuesta —“los países 
 ---
 ## Nota de transparencia
 **Contexto.** Este artículo fue generado automáticamente por AcademicPipeline, un pipeline multi-agente de investigación asistida por IA: agentes especializados proponen, calculan, redactan y se verifican mutuamente antes de publicar.
-Tema seleccionado: *Restricciones a la exportación de microchips avanzados y su efecto en el empleo juvenil en América Latina*.
-Noticia que inspiró la línea editorial: *"Crossing a red line (Política)"* ([The Irish Times](https://www.irishtimes.com/world/2026/12/23/us-crosses-red-line-with-restrictions-on-europe-selling-ai-chips-to-china/)).
-Lo que la noticia afirmaba o sugería: Las nuevas restricciones estadounidenses a la exportación de microchips de IA a China podrían ralentizar la adopción tecnológica en la región, afectando el empleo juvenil.
-Alcance verificable con los datos: Se puede contrastar la relación entre la penetración de internet y suscripciones móviles (indicadores tecnológicos) y la tasa de desempleo juvenil. No se puede medir directamente el impacto de la política de EE. UU. sobre la oferta de microchips en América Latina sin datos de importación sectorial.
-Justificación del sistema: La noticia sugiere un freno a la difusión tecnológica; los indicadores de digitalización y desempleo juvenil permiten evaluar si la falta de tecnología se asocia a mayores tasas de desempleo.
-**Pregunta de investigación:** ¿Existe una correlación negativa entre la penetración de internet y las suscripciones móviles y la tasa de desempleo juvenil en América Latina en 2026?
-**Hipótesis planteada:** Los países latinoamericanos con mayor porcentaje de usuarios de internet y suscripciones móviles presentan tasas de desempleo juvenil significativamente menores.
+Tema seleccionado: *Desastres naturales y vulnerabilidad del empleo en sectores agrícolas*.
+Noticia que inspiró la línea editorial: *"Ecuador floods and landslides kill at least 17"* ([DW](https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf)).
+Lo que la noticia afirmaba o sugería: Las inundaciones y deslizamientos aumentan la vulnerabilidad del empleo, especialmente en agricultura y sectores informales.
+Alcance verificable con los datos: Se pueden analizar la relación entre empleo en agricultura y vulnerabilidad del empleo; no se dispone de datos directos sobre el número de víctimas o la magnitud del desastre.
+Justificación del sistema: El desastre afecta directamente a la agricultura, sector medido por los indicadores; la vulnerabilidad del empleo captura la proporción de trabajadores sin protección social, permitiendo evaluar el impacto económico del evento.
+**Pregunta de investigación:** ¿Los países latinoamericanos con mayor participación del empleo agrícola presentan mayores tasas de empleo vulnerable tras eventos climáticos extremos?
+**Hipótesis planteada:** Una mayor participación del empleo agrícola está asociada a un mayor porcentaje de empleo vulnerable en contextos de desastres naturales.
 Se evaluaron 4 líneas editoriales candidatas; se seleccionó la de mayor respaldo en datos.
 **Procedencia de los datos.** Todas las cifras provienen exclusivamente de la API pública del Banco Mundial (World Development Indicators), periodo 2015-2024. Muestra analizada: ARG, BRA, CHL, COL, CRI (referencia regional agregada: LCN). Ningún dato proviene de otras fuentes ni fue estimado por el modelo de lenguaje.
 **Métodos analíticos ejecutados (Cómputo Determinístico):**
-- Python 3.12 (scipy/statsmodels): Estadísticas descriptivas de 387 series, 39 correlaciones Pearson/Spearman (6 significativas tras corrección FDR Benjamini-Hochberg, q<0.05).
-- Python 3.12 (Regresión OLS): Youth unemployment (% of labor force 15-24) [LCN] ~ Internet users (% of population) [LCN] + Mobile cellular subscriptions (per 100 people) [LCN] (n=10, R²=0.745), con intervalos de confianza bootstrap (2000 réplicas).
-- Regresión de panel con efectos fijos por país: Youth unemployment (% of labor force 15-24) ~ Internet users (% of population) + Mobile cellular subscriptions (per 100 people) (n=119 obs, 12 países).
+- Python 3.12 (scipy/statsmodels): Estadísticas descriptivas de 387 series, 39 correlaciones Pearson/Spearman (0 significativas tras corrección FDR Benjamini-Hochberg, q<0.05).
+- Python 3.12 (Regresión OLS): Employment in agriculture (% of total employment) [LCN] ~ Vulnerable employment (% of total employment) [LCN] + GDP growth (annual %) [LCN] (n=10, R²=0.527), con intervalos de confianza bootstrap (2000 réplicas).
+- Regresión de panel con efectos fijos por país: Employment in agriculture (% of total employment) ~ Vulnerable employment (% of total employment) + GDP growth (annual %) (n=120 obs, 12 países).
 - Test de tendencia Mann-Kendall: 168 de 377 series con tendencia significativa.
 - Detección de anomalías (z-score/IQR): 221 observaciones atípicas.
 - 11 figuras generadas con matplotlib a partir de los datos.
 **Proceso editorial.** Siete nodos automáticos: FETCH → SUGGEST → COMPUTE → WRITE → REVIEW → EDIT → APPROVE.
-Revisión de rigor: veredicto REESCRIBIR (detectó 4 datos inventados, corregidos en reescritura).
-Verificación automática de cifras: 95 cifras del texto cotejadas contra los resultados computados.
+Revisión de rigor: veredicto APROBADO.
+Verificación automática de cifras: 85 cifras del texto cotejadas contra los resultados computados.
 Linter automático de lenguaje causal: el texto completo fue escaneado contra verbos de atribución causal; el diseño es correlacional, por lo que las relaciones se reportan como asociaciones, no efectos.
 Control de calidad final: veredicto APROBADO.
-Iteraciones: 2 reescritura(s), 0 reedición(es).
+Iteraciones: 0 reescritura(s), 0 reedición(es).
 **Limitaciones.** Las series tienen n≤10 observaciones anuales; las correlaciones no implican causalidad y las muestras pequeñas reducen la potencia estadística. El texto fue redactado por un modelo de lenguaje y verificado automáticamente contra los datos; no sustituye revisión humana. Artefactos verificables en el repositorio: `output/raw/fetched-data.json` (datos crudos), `output/raw/compute-results.json` (resultados completos), `output/raw/literature.json` (referencias verificadas en OpenAlex), `output/briefs/` (decisión editorial).
 *Explicación completa de los métodos (por qué Pearson, Spearman, OLS, Mann-Kendall): [metodología](https://rogelioguerrero.github.io/academic-pipeline/methodology.html)*

@@ -1,5 +1,50 @@
 [
   {
+    "file": "2026-12-26_desastres-naturales-y-vulnerabilidad-del.md",
+    "date": "2026-12-26",
+    "topic": "Desastres naturales y vulnerabilidad del empleo en sectores agrícolas",
+    "nodes": 7,
+    "mode": "suggest",
+    "review": "APROBADO",
+    "qa": "APROBADO",
+    "image": "https://images.pexels.com/photos/14000735/pexels-photo-14000735.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "section": "Internacional",
+    "news_url": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf",
+    "pregunta": "¿Los países latinoamericanos con mayor participación del empleo agrícola presentan mayores tasas de empleo vulnerable tras eventos climáticos extremos?",
+    "editorial": "¿Si las lluvias y deslizamientos que acabaron con la vida de 17 personas en Ecuador también dejan a más trabajadores sin seguridad laboral? Esa pregunta surgió cuando vimos los titulares sobre la tragedia y nos preguntamos si los países de América Latina que dependen más de la agricultura son los que sufren peor cuando el clima se vuelve impredecible.\n\nAl revisar los datos, descubrimos que en la mayoría de los países la relación entre el trabajo agrícola y el empleo vulnerable no es tan clara como se pensaba. En un análisis simple que combinaba todos los países, la cifra que mide el empleo vulnerable parecía subir un poco cuando el empleo agrícola era alto, pero la señal era débil y podía ser solo un giro de la fortuna. Cuando miramos cada país por separado, cambiando el tiempo, la historia cambia: en la mayoría de los casos, cada vez que el empleo agrícola crecía, también aumentaba la cantidad de trabajadores en situación de vulnerabilidad, y cuando la economía crecía, la vulnerabilidad bajaba un poco. Así, la relación se vuelve más fuerte cuando se controla la identidad de cada nación.\n\nEn resumen, no hay una respuesta única. Para los lectores que viven en zonas rurales, la lección es que el riesgo de perder un trabajo seguro aumenta cuando la agricultura domina la economía, y que el crecimiento económico puede ofrecer un respiro. Los números no confirman una regla universal, pero sí nos recuerdan que la seguridad laboral sigue siendo frágil cuando el clima se vuelve extremo.",
+    "charts": "2026-12-26-17-30",
+    "figs": [
+      "fig10_panels.png",
+      "fig11_anomaly.png",
+      "fig1_trends.png",
+      "fig2_correlation.png",
+      "fig3_regression.png",
+      "fig4_countries.png",
+      "fig5_forest.png",
+      "fig6_heatmap.png",
+      "fig7_boxplot.png",
+      "fig8_bootdist.png",
+      "fig9_residuals.png"
+    ],
+    "truncations": [
+      {
+        "stage": "WRITE:analisis_cierre",
+        "model": "openai/gpt-oss-120b",
+        "before": 6612,
+        "after": 4491,
+        "cutChars": 6201
+      },
+      {
+        "stage": "REVIEW",
+        "model": "openai/gpt-oss-120b",
+        "before": 10126,
+        "after": 5374,
+        "cutChars": 14234
+      }
+    ],
+    "ts": "2026-12-26T17:32:53.502Z"
+  },
+  {
     "file": "2026-12-25_restricciones-a-la-exportaci-n-de-microc.md",
     "date": "2026-12-25",
     "topic": "Restricciones a la exportación de microchips avanzados y su efecto en el empleo juvenil en América Latina",

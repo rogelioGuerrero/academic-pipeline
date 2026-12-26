@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T18:38:07+00:00",
+  "generated": "2026-12-26T17:33:00+00:00",
   "window": {
     "from": 2015,
     "to": 2024
@@ -9,7 +9,7 @@
     "countries": 13,
     "series": 387,
     "observations": 3629,
-    "papers": 62
+    "papers": 63
   },
   "countries": [
     {
@@ -66,6 +66,28 @@
     }
   ],
   "papers": [
+    {
+      "date": "2026-12-26",
+      "file": "2026-12-26_desastres-naturales-y-vulnerabilidad-del.md",
+      "topic": "Desastres naturales y vulnerabilidad del empleo en sectores agrícolas",
+      "sample_countries": [
+        "ARG",
+        "BRA",
+        "CHL",
+        "COL",
+        "CRI"
+      ],
+      "sample_indicators": [
+        "Employment in agriculture (% of total employment)",
+        "Vulnerable employment (% of total employment)",
+        "GDP growth (annual %)"
+      ],
+      "indicators": [
+        "Employment in agriculture (% of total employment)",
+        "Vulnerable employment (% of total employment)",
+        "GDP growth (annual %)"
+      ]
+    },
     {
       "date": "2026-12-25",
       "file": "2026-12-25_restricciones-a-la-exportaci-n-de-microc.md",
@@ -127,10 +149,10 @@
         "Foreign direct investment, net inflows (% of GDP)"
       ],
       "indicators": [
+        "GDP growth (annual %)",
         "Foreign direct investment, net inflows (% of GDP)",
         "Trade (% of GDP)",
         "GDP per capita (current US$)",
-        "GDP growth (annual %)",
         "Manufacturing, value added (% of GDP)"
       ]
     },
@@ -195,11 +217,11 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
+        "GDP growth (annual %)",
         "Youth unemployment (% of labor force 15-24)",
         "Internet users (% of population)",
         "Mobile cellular subscriptions (per 100 people)",
-        "GDP per capita (current US$)",
-        "GDP growth (annual %)"
+        "GDP per capita (current US$)"
       ]
     },
     {
@@ -240,10 +262,10 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
+        "GDP growth (annual %)",
         "Internet users (% of population)",
         "Mobile cellular subscriptions (per 100 people)",
-        "GDP per capita (current US$)",
-        "GDP growth (annual %)"
+        "GDP per capita (current US$)"
       ]
     },
     {
@@ -263,9 +285,9 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
+        "GDP growth (annual %)",
         "Foreign direct investment, net inflows (% of GDP)",
-        "Trade (% of GDP)",
-        "GDP growth (annual %)"
+        "Trade (% of GDP)"
       ]
     },
     {
@@ -305,9 +327,9 @@
         "Trade (% of GDP)"
       ],
       "indicators": [
+        "GDP growth (annual %)",
         "Foreign direct investment, net inflows (% of GDP)",
-        "Trade (% of GDP)",
-        "GDP growth (annual %)"
+        "Trade (% of GDP)"
       ]
     },
     {
@@ -327,8 +349,8 @@
         "Gini index"
       ],
       "indicators": [
-        "Youth unemployment (% of labor force 15-24)",
         "GDP growth (annual %)",
+        "Youth unemployment (% of labor force 15-24)",
         "Gini index"
       ]
     },
@@ -539,8 +561,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "Trade (% of GDP)",
-        "GDP growth (annual %)"
+        "GDP growth (annual %)",
+        "Trade (% of GDP)"
       ]
     },
     {
@@ -559,8 +581,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "Trade (% of GDP)",
-        "GDP growth (annual %)"
+        "GDP growth (annual %)",
+        "Trade (% of GDP)"
       ]
     },
     {
@@ -579,8 +601,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "Foreign direct investment, net inflows (% of GDP)",
-        "GDP growth (annual %)"
+        "GDP growth (annual %)",
+        "Foreign direct investment, net inflows (% of GDP)"
       ]
     },
     {
@@ -643,8 +665,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "Foreign direct investment, net inflows (% of GDP)",
-        "GDP growth (annual %)"
+        "GDP growth (annual %)",
+        "Foreign direct investment, net inflows (% of GDP)"
       ]
     },
     {
@@ -730,9 +752,9 @@
         "Trade (% of GDP)"
       ],
       "indicators": [
+        "GDP growth (annual %)",
         "Foreign direct investment, net inflows (% of GDP)",
-        "Trade (% of GDP)",
-        "GDP growth (annual %)"
+        "Trade (% of GDP)"
       ]
     },
     {
@@ -832,8 +854,8 @@
         "Youth unemployment (% of labor force 15-24)"
       ],
       "indicators": [
-        "Youth unemployment (% of labor force 15-24)",
         "GDP growth (annual %)",
+        "Youth unemployment (% of labor force 15-24)",
         "Poverty headcount ratio at $2.15 a day (2017 PPP, % of population)"
       ]
     },
@@ -854,8 +876,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "Internet users (% of population)",
         "GDP growth (annual %)",
+        "Internet users (% of population)",
         "Personal remittances received (current US$)"
       ]
     },
@@ -935,8 +957,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "Trade (% of GDP)",
-        "GDP growth (annual %)"
+        "GDP growth (annual %)",
+        "Trade (% of GDP)"
       ]
     },
     {
@@ -956,9 +978,9 @@
         "Trade (% of GDP)"
       ],
       "indicators": [
+        "GDP growth (annual %)",
         "Trade (% of GDP)",
-        "GDP per capita (current US$)",
-        "GDP growth (annual %)"
+        "GDP per capita (current US$)"
       ]
     },
     {
@@ -1222,8 +1244,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "Trade (% of GDP)",
         "GDP growth (annual %)",
+        "Trade (% of GDP)",
         "Manufacturing, value added (% of GDP)"
       ]
     },
@@ -1298,8 +1320,8 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
-        "Trade (% of GDP)",
         "GDP growth (annual %)",
+        "Trade (% of GDP)",
         "Manufacturing, value added (% of GDP)"
       ]
     },
@@ -1342,9 +1364,9 @@
         "GDP growth (annual %)"
       ],
       "indicators": [
+        "Vulnerable employment (% of total employment)",
         "GDP growth (annual %)",
-        "Total unemployment (% of total labor force)",
-        "Vulnerable employment (% of total employment)"
+        "Total unemployment (% of total labor force)"
       ]
     },
     {
@@ -1364,9 +1386,9 @@
         "Mobile cellular subscriptions (per 100 people)"
       ],
       "indicators": [
+        "Vulnerable employment (% of total employment)",
         "Internet users (% of population)",
-        "Mobile cellular subscriptions (per 100 people)",
-        "Vulnerable employment (% of total employment)"
+        "Mobile cellular subscriptions (per 100 people)"
       ]
     }
   ],
@@ -1419,7 +1441,13 @@
           "year_to": 2024,
           "n_observations": 130,
           "n_observations_expected": 130,
-          "papers": []
+          "papers": [
+            {
+              "date": "2026-12-26",
+              "file": "2026-12-26_desastres-naturales-y-vulnerabilidad-del.md",
+              "topic": "Desastres naturales y vulnerabilidad del empleo en sectores agrícolas"
+            }
+          ]
         },
         {
           "code": "SL.SRV.EMPL.ZS",
@@ -1733,6 +1761,11 @@
           "n_observations_expected": 130,
           "papers": [
             {
+              "date": "2026-12-26",
+              "file": "2026-12-26_desastres-naturales-y-vulnerabilidad-del.md",
+              "topic": "Desastres naturales y vulnerabilidad del empleo en sectores agrícolas"
+            },
+            {
               "date": "2026-09-13",
               "file": "2026-09-13_regulaci-n-de-ia-y-digitalizaci-n--impac.md",
               "topic": "Regulación de IA y digitalización: impacto en el empleo del sector servicios en América Latina"
@@ -2007,6 +2040,11 @@
           "n_observations": 130,
           "n_observations_expected": 130,
           "papers": [
+            {
+              "date": "2026-12-26",
+              "file": "2026-12-26_desastres-naturales-y-vulnerabilidad-del.md",
+              "topic": "Desastres naturales y vulnerabilidad del empleo en sectores agrícolas"
+            },
             {
               "date": "2026-12-22",
               "file": "2026-12-22_relaci-n-entre-la-actividad-tecnol-gica-.md",

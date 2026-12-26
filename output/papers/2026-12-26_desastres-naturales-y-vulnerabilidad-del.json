@@ -1,0 +1,197 @@
+{
+  "generated": "2026-12-26T17:32:53.502Z",
+  "topic": "Desastres naturales y vulnerabilidad del empleo en sectores agrícolas",
+  "angle": "El desastre afecta directamente a la agricultura, sector medido por los indicadores; la vulnerabilidad del empleo captura la proporción de trabajadores sin protección social, permitiendo evaluar el impacto económico del evento.",
+  "nodes": [
+    "FETCH",
+    "SUGGEST",
+    "COMPUTE",
+    "WRITE",
+    "REVIEW",
+    "APPROVE"
+  ],
+  "iterations": {
+    "rewrite": 0,
+    "edit": 0
+  },
+  "pregunta": "¿Los países latinoamericanos con mayor participación del empleo agrícola presentan mayores tasas de empleo vulnerable tras eventos climáticos extremos?",
+  "hipotesis": "Una mayor participación del empleo agrícola está asociada a un mayor porcentaje de empleo vulnerable en contextos de desastres naturales.",
+  "inspiringNews": {
+    "title": "Ecuador floods and landslides kill at least 17",
+    "url": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf",
+    "source": "DW",
+    "section": "Internacional",
+    "image": "https://images.pexels.com/photos/14000735/pexels-photo-14000735.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  "suggestMode": "suggest",
+  "suggestions": [
+    {
+      "titulo": "Impacto de la digitalización en el desempleo juvenil latinoamericano",
+      "noticia_inspiradora": "\"Une soumission totale à la politique américaine\": après la Colombie, Trinité-et-Tobago rompt ses relations diplomatiques avec Cuba",
+      "afirmacion_noticia": "La ruptura diplomática y la presión política de EE.UU. podrían limitar el acceso a tecnología y financiación, afectando la inserción laboral de los jóvenes en la región.",
+      "verificable_con_datos": "Se puede comprobar la relación entre la penetración de internet, suscripciones móviles y la tasa de desempleo juvenil; no se pueden medir directamente los efectos de la política exterior o sanciones específicas.",
+      "indicadores_respaldan": [
+        "Youth unemployment (% of labor force 15-24)",
+        "Internet users (% of population)",
+        "Mobile cellular subscriptions (per 100 people)"
+      ],
+      "correlaciones_relevantes": [
+        "Youth unemployment ↔ Internet users",
+        "Youth unemployment ↔ Mobile subscriptions",
+        "Internet users ↔ Mobile subscriptions"
+      ],
+      "justificacion": "La noticia menciona una medida política que potencialmente restringe el flujo tecnológico; el dominio tecnológico‑empleo está directamente cubierto por los indicadores disponibles, permitiendo un análisis cuantitativo robusto.",
+      "pregunta": "¿Los países latinoamericanos con mayor porcentaje de usuarios de internet y suscripciones móviles presentan menores tasas de desempleo juvenil en 2026?",
+      "hipotesis": "Los países con mayor penetración de internet y suscripciones móviles tendrán tasas de desempleo juvenil significativamente menores.",
+      "keywords_en": "digitalization youth unemployment Latin America internet penetration mobile subscriptions"
+    },
+    {
+      "titulo": "Desastres naturales y vulnerabilidad del empleo en sectores agrícolas",
+      "noticia_inspiradora": "Ecuador floods and landslides kill at least 17",
+      "afirmacion_noticia": "Las inundaciones y deslizamientos aumentan la vulnerabilidad del empleo, especialmente en agricultura y sectores informales.",
+      "verificable_con_datos": "Se pueden analizar la relación entre empleo en agricultura y vulnerabilidad del empleo; no se dispone de datos directos sobre el número de víctimas o la magnitud del desastre.",
+      "indicadores_respaldan": [
+        "Employment in agriculture (% of total employment)",
+        "Vulnerable employment (% of total employment)",
+        "GDP growth (annual %)"
+      ],
+      "correlaciones_relevantes": [
+        "Agricultural employment ↔ Vulnerable employment",
+        "Vulnerable employment ↔ GDP growth"
+      ],
+      "justificacion": "El desastre afecta directamente a la agricultura, sector medido por los indicadores; la vulnerabilidad del empleo captura la proporción de trabajadores sin protección social, permitiendo evaluar el impacto económico del evento.",
+      "pregunta": "¿Los países latinoamericanos con mayor participación del empleo agrícola presentan mayores tasas de empleo vulnerable tras eventos climáticos extremos?",
+      "hipotesis": "Una mayor participación del empleo agrícola está asociada a un mayor porcentaje de empleo vulnerable en contextos de desastres naturales.",
+      "keywords_en": "natural disasters agricultural employment vulnerable employment Latin America"
+    },
+    {
+      "titulo": "Inversión extranjera y urbanización en la respuesta sanitaria post‑conflicto",
+      "noticia_inspiradora": "Ethnic conflict, law and order crisis mark another turbulent year in Manipur",
+      "afirmacion_noticia": "Los conflictos internos reducen la confianza de los inversores y limitan el gasto público en salud, especialmente en áreas urbanas.",
+      "verificable_con_datos": "Se pueden medir la relación entre FDI neta, población urbana y gasto en salud; no se pueden cuantificar directamente los efectos del conflicto en la percepción de riesgo.",
+      "indicadores_respaldan": [
+        "Foreign direct investment, net inflows (% of GDP)",
+        "Urban population (% of total)",
+        "Current health expenditure (% of GDP)"
+      ],
+      "correlaciones_relevantes": [
+        "Urban population ↔ Health expenditure",
+        "FDI inflows ↔ Health expenditure",
+        "Urban population ↔ FDI inflows"
+      ],
+      "justificacion": "Aunque la noticia es de Asia, el patrón de conflicto‑inversión‑salud es aplicable a América Latina; los indicadores permiten evaluar si mayor urbanización está vinculada a mayor gasto en salud y si la FDI está correlacionada con ello.",
+      "pregunta": "¿Los países latinoamericanos con mayor población urbana reciben más inversión extranjera neta y destinan mayor porcentaje del PIB a gasto en salud?",
+      "hipotesis": "Una mayor proporción de población urbana se asocia a mayores flujos de inversión extranjera y a un mayor gasto público en salud.",
+      "keywords_en": "foreign direct investment urbanization health expenditure Latin America"
+    },
+    {
+      "titulo": "Crecimiento del sector manufacturero y empleo juvenil en la era post‑pandemia",
+      "noticia_inspiradora": "Asian markets decline as Trump backs AI chip export bill",
+      "afirmacion_noticia": "Las restricciones a la exportación de tecnología pueden afectar el crecimiento del sector manufacturero y, por ende, el empleo de los jóvenes en América Latina.",
+      "verificable_con_datos": "Se pueden analizar la relación entre valor añadido manufacturero y desempleo juvenil; no se pueden medir directamente los efectos de políticas externas específicas.",
+      "indicadores_respaldan": [
+        "Manufacturing, value added (% of GDP)",
+        "Youth unemployment (% of labor force 15-24)",
+        "GDP growth (annual %)"
+      ],
+      "correlaciones_relevantes": [
+        "Manufacturing value added ↔ Youth unemployment",
+        "Manufacturing value added ↔ GDP growth"
+      ],
+      "justificacion": "La noticia menciona restricciones tecnológicas que impactan la manufactura; los indicadores permiten explorar si un sector manufacturero más fuerte se traduce en menores tasas de desempleo juvenil.",
+      "pregunta": "¿Un mayor valor añadido del sector manufacturero está asociado a menores tasas de desempleo juvenil en los países latinoamericanos?",
+      "hipotesis": "Los países con un mayor valor añadido manufacturero presentan menores tasas de desempleo juvenil.",
+      "keywords_en": "manufacturing value added youth unemployment Latin America economic growth"
+    }
+  ],
+  "reviewDecision": {
+    "datos_correctos": true,
+    "detalle_datos": "Todas las cifras citadas (porcentajes regionales, coeficientes de regresión, R², p‑valores y tendencias) coinciden con los datos y resultados provistos. No se detectaron valores fuera de los rangos ni referencias a fuentes no autorizadas.",
+    "datos_inventados": [],
+    "estructura_ok": true,
+    "coherencia_ok": true,
+    "correcciones": [],
+    "datos_faltantes": null,
+    "veredicto": "APROBADO",
+    "feedback": null,
+    "causal_check": {
+      "hard": 0,
+      "soft": 0
+    },
+    "number_check": {
+      "checked": 85,
+      "invented": 0
+    }
+  },
+  "qaDecision": {
+    "veredicto": "APROBADO",
+    "checklist": {
+      "estructura_ok": true,
+      "resumen_ok": true,
+      "bibliografia_ok": true,
+      "citas_apa_ok": true,
+      "coherencia_ok": true,
+      "datos_verificados": true,
+      "tono_academico": true,
+      "extension_ok": true
+    },
+    "palabras": 2676,
+    "issues": [],
+    "causal_check": {
+      "hard": 0,
+      "soft": 0
+    },
+    "number_check": {
+      "checked": 85,
+      "invented": 0
+    }
+  },
+  "editorial": "¿Si las lluvias y deslizamientos que acabaron con la vida de 17 personas en Ecuador también dejan a más trabajadores sin seguridad laboral? Esa pregunta surgió cuando vimos los titulares sobre la tragedia y nos preguntamos si los países de América Latina que dependen más de la agricultura son los que sufren peor cuando el clima se vuelve impredecible.\n\nAl revisar los datos, descubrimos que en la mayoría de los países la relación entre el trabajo agrícola y el empleo vulnerable no es tan clara como se pensaba. En un análisis simple que combinaba todos los países, la cifra que mide el empleo vulnerable parecía subir un poco cuando el empleo agrícola era alto, pero la señal era débil y podía ser solo un giro de la fortuna. Cuando miramos cada país por separado, cambiando el tiempo, la historia cambia: en la mayoría de los casos, cada vez que el empleo agrícola crecía, también aumentaba la cantidad de trabajadores en situación de vulnerabilidad, y cuando la economía crecía, la vulnerabilidad bajaba un poco. Así, la relación se vuelve más fuerte cuando se controla la identidad de cada nación.\n\nEn resumen, no hay una respuesta única. Para los lectores que viven en zonas rurales, la lección es que el riesgo de perder un trabajo seguro aumenta cuando la agricultura domina la economía, y que el crecimiento económico puede ofrecer un respiro. Los números no confirman una regla universal, pero sí nos recuerdan que la seguridad laboral sigue siendo frágil cuando el clima se vuelve extremo.",
+  "sample": {
+    "countries": [
+      "ARG",
+      "BRA",
+      "CHL",
+      "COL",
+      "CRI"
+    ],
+    "indicators": [
+      "Employment in agriculture (% of total employment)",
+      "Vulnerable employment (% of total employment)",
+      "GDP growth (annual %)"
+    ]
+  },
+  "dataSources": {
+    "source": "World Bank API",
+    "url": "https://api.worldbank.org",
+    "indicators": 30,
+    "countries": 13,
+    "latestYear": 2024
+  },
+  "computeResults": {
+    "chartsDir": "2026-12-26-17-30",
+    "regression": {
+      "r_squared": 0.5272738389879328,
+      "n": 10
+    },
+    "correlations": 39,
+    "significantCorrelations": []
+  },
+  "truncations": [
+    {
+      "stage": "WRITE:analisis_cierre",
+      "model": "openai/gpt-oss-120b",
+      "before": 6612,
+      "after": 4491,
+      "cutChars": 6201
+    },
+    {
+      "stage": "REVIEW",
+      "model": "openai/gpt-oss-120b",
+      "before": 10126,
+      "after": 5374,
+      "cutChars": 14234
+    }
+  ],
+  "elapsed": 186.4
+}
